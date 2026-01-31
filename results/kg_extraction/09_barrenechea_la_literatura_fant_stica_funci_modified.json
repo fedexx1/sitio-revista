@@ -1,0 +1,3543 @@
+{
+  "source_file": "09_Ana María Barrenechea_La literatura fantástica. Función de los códigos socioculturales en la cons.txt",
+  "text_id": "09_barrenechea_la_literatura_fant_stica_funci",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:07.180257",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 20251,
+  "entities": [
+    "materiales",
+    "debate",
+    "contraste",
+    "relatos medievales",
+    "conflicto",
+    "El caso Acteón",
+    "crítica",
+    "campos de lo normal",
+    "género",
+    "fragmentos",
+    "problemática",
+    "literarias",
+    "barro",
+    "absurdo generalizado",
+    "fórmulas literarias",
+    "anormal",
+    "hechos narrados",
+    "comen",
+    "señala",
+    "hechos divinos",
+    "lo simplemente maravilloso",
+    "paraíso",
+    "intervención de la Virgen",
+    "García Márquez",
+    "elaboración",
+    "actantes",
+    "líneas",
+    "testimonio divergente",
+    "trasvasamientos de tiempos",
+    "defecan",
+    "belleza",
+    "causalidad",
+    "legitimidad",
+    "Alegato contra la bañadera desempotrada",
+    "Panteón",
+    "disolución de un yo unificado",
+    "salvación",
+    "acontecimientos",
+    "problema",
+    "azarosa descripción",
+    "reproducción fotográfica",
+    "cielo",
+    "desempeñar",
+    "Borges",
+    "índice",
+    "Occidente",
+    "modos",
+    "levitan",
+    "realidad americana",
+    "materia",
+    "recurso",
+    "siglo XX",
+    "base del género",
+    "acontecimientos narrados",
+    "pautas tradicionales",
+    "contraposición",
+    "naturaleza de los sucesos",
+    "sol",
+    "fascinadas",
+    "hechos anormales",
+    "paralelo",
+    "Las ruinas circulares",
+    "llamar la atención",
+    "hechos",
+    "seguidas anteriormente",
+    "obras particulares",
+    "Anderson Imbert",
+    "forma original",
+    "literarios",
+    "saber",
+    "planteo",
+    "orden parapsíquico",
+    "memoria",
+    "azar",
+    "credulidad",
+    "ambiguos",
+    "fabulación",
+    "libertad",
+    "escena",
+    "modelo cultural",
+    "arbitrarios",
+    "compleja red",
+    "pastel",
+    "nacer",
+    "subversión",
+    "creencias científicas",
+    "concluye",
+    "prácticas mágicas",
+    "fuentes literarias",
+    "apariciones de ultratumba",
+    "lenguaje",
+    "nivel natural",
+    "proceso de cambio",
+    "antologías",
+    "enunciación",
+    "reelaboración libre",
+    "lugar",
+    "acontecimientos sobrenaturales",
+    "vuelco",
+    "historia",
+    "monstruosidades",
+    "grupo social",
+    "espacio",
+    "El comercio",
+    "ensayos",
+    "yegua Alburak",
+    "arte verbal",
+    "coherente",
+    "interés",
+    "narrador",
+    "distintos personajes",
+    "cristiano-medieval",
+    "orden natural físico",
+    "desaparición",
+    "pensión",
+    "narraciones fantásticas",
+    "adjudicación",
+    "creencias míticas",
+    "juegos intertextuales",
+    "menos localizables",
+    "autores",
+    "manejo contrastado",
+    "psíquico",
+    "exigencia genérica",
+    "pseudocientíficos",
+    "respeto",
+    "modos de presentar",
+    "estilo narrativo",
+    "judío errante",
+    "dirección temporal",
+    "aparentemente arbitraria",
+    "análogo",
+    "mago",
+    "época",
+    "soñado",
+    "falta de correlación",
+    "pereza",
+    "temporalidad",
+    "rasgos",
+    "oyente",
+    "Viaje a la semilla",
+    "evolución",
+    "principio",
+    "decisivos",
+    "Cien años de soledad",
+    "regulaciones literarias",
+    "copia",
+    "autonomía",
+    "expectativas",
+    "hechos normales",
+    "relojes",
+    "yuxtaposición",
+    "realidad",
+    "supersticiones",
+    "Mahoma",
+    "hecho cultural",
+    "narraciones míticas",
+    "condicionamientos histórico-culturales",
+    "buque fantasma",
+    "orden",
+    "tradiciones filosóficas",
+    "Cortázar",
+    "cientificidad",
+    "despedazamientos",
+    "refuerzo",
+    "modo de narrar",
+    "ocho meses",
+    "manera de contarlos",
+    "Lejana",
+    "gitanos",
+    "incluir",
+    "explicación",
+    "Bioy Casares",
+    "caen",
+    "confrontación conflictiva",
+    "afirmaciones",
+    "lector implícito",
+    "curas",
+    "ángel",
+    "espectáculo",
+    "alienación",
+    "héroes",
+    "subtítulos",
+    "pedazos",
+    "finalidad",
+    "El parque",
+    "desarrollo",
+    "histórica",
+    "borrarlo",
+    "códigos culturales",
+    "serie extratextual",
+    "acto azaroso",
+    "colecciones",
+    "reglas de verosimilitud",
+    "creencias populares",
+    "creencias religiosas",
+    "analogía",
+    "datos",
+    "tradición islámica",
+    "escritor",
+    "orbe extratextual",
+    "propio género",
+    "ocultismo",
+    "capítulos",
+    "trayectoria histórica",
+    "recuerdo",
+    "categorías",
+    "sociedad",
+    "víctima",
+    "teorías freudianas",
+    "lo demoníaco",
+    "normal",
+    "predicados",
+    "ateo-contemporáneo",
+    "jarra de agua",
+    "desborde imaginativo",
+    "condición de clasificable",
+    "no problemática",
+    "hechos contados",
+    "aceptados",
+    "lo enunciado",
+    "huida de la realidad",
+    "oportunidades",
+    "cuadros",
+    "historia de lo fantástico",
+    "meses",
+    "metamorfoseaba",
+    "leyenda",
+    "relaciones textuales",
+    "milagros de la Virgen",
+    "abanico de explicaciones posibles",
+    "La caída",
+    "casos típicos",
+    "hombre condenado",
+    "patrones",
+    "literatura mítica",
+    "detiene",
+    "pautas culturales",
+    "relatora",
+    "propias categorías",
+    "Godofredo de Viterbo",
+    "creencias de una sociedad",
+    "relaciones comparativas espacio-temporales",
+    "tierra",
+    "ciencias de la naturaleza",
+    "nivel sobrenatural",
+    "títulos",
+    "lugar y tiempo de la lectura",
+    "demás personajes",
+    "Carpentier",
+    "El otro cielo",
+    "regulaciones",
+    "físico",
+    "parapsíquico",
+    "vivir",
+    "divaga",
+    "convenciones extratextuales",
+    "mitos clásicos",
+    "extrañas creencias",
+    "nacimiento",
+    "códigos del lector real",
+    "convergencias",
+    "morir",
+    "armonía",
+    "serie histórica",
+    "lectura",
+    "casa",
+    "reacciones",
+    "lo maravilloso cristiano",
+    "ejemplo nítido",
+    "filosóficos",
+    "bibliografías",
+    "existencia",
+    "orientación",
+    "códigos anteriores",
+    "ficciones",
+    "relativismo",
+    "norma",
+    "obra",
+    "suspicacias",
+    "serie extraliteraria",
+    "contrapunto",
+    "Biblia",
+    "mundos",
+    "vuelan",
+    "Virgilio Piñera",
+    "cuento",
+    "concatenación causal",
+    "variantes",
+    "diseño",
+    "El álbum",
+    "acontecimiento normal",
+    "sueñe",
+    "condición primera",
+    "nivel de lo enunciado",
+    "liberación",
+    "pintor",
+    "gozoso",
+    "campos de lo anormal",
+    "juegos temporales",
+    "álbum",
+    "convivir",
+    "congruentes",
+    "heterodoxos",
+    "distorsión",
+    "tras mundo",
+    "unidad del yo",
+    "horas",
+    "sistema de creencias",
+    "sociedades",
+    "corrientes críticas",
+    "recurso poco científico",
+    "ejercicio del raciocinio",
+    "motivo de creencias contrarias",
+    "divergencias",
+    "cauces",
+    "reglas",
+    "localizable",
+    "siglo XIX",
+    "comercialización",
+    "alusión",
+    "tono neutro",
+    "tiempo invertido",
+    "relaciones extratextuales",
+    "hechos extraordinarios",
+    "entrevistas",
+    "hechos humanos",
+    "grupos culturales",
+    "alfombras",
+    "lector",
+    "Las mil y una noches",
+    "enumeración",
+    "consideraciones intrínsecas",
+    "público lector",
+    "vuelta a la tierra",
+    "fácilmente localizables",
+    "consenso",
+    "teosóficos",
+    "mundo occidental",
+    "verosimilitud",
+    "texto",
+    "La carne",
+    "acciones",
+    "obra como mímesis",
+    "Barthes",
+    "tierra colombiana",
+    "siete siglos",
+    "niveles",
+    "enfrentamiento",
+    "narradores",
+    "trasvasamientos de individualidades",
+    "importancia",
+    "muerte",
+    "peligro",
+    "máxima importancia",
+    "teorías de la relatividad",
+    "La locomotora",
+    "relaciones",
+    "específicos",
+    "códigos particulares",
+    "utilización",
+    "tono de la narración",
+    "secuencia temporal",
+    "contraposición irónica",
+    "elección",
+    "aparición espectacular",
+    "antropofagia",
+    "opuestos",
+    "nimio",
+    "Un señor muy viejo con unas alas enormes",
+    "orbe imaginario",
+    "foto",
+    "distinción normal/anormal",
+    "manipulación",
+    "hechos conflictuales",
+    "código sociocultural",
+    "convivencia",
+    "ángeles",
+    "acontecimientos registrados",
+    "vida",
+    "jefe de prisión",
+    "trasvasamientos de espacios",
+    "saber científico",
+    "hiperbolizar",
+    "sesión",
+    "experiencia de los límites",
+    "leyendas medievales",
+    "vida de los hombres",
+    "mundo de Macondo",
+    "naturaleza de los hechos",
+    "gente",
+    "lector explícito",
+    "tradición mimética",
+    "lo maravilloso",
+    "lógica",
+    "ley",
+    "literatura fantástica",
+    "esclavos africanos",
+    "secuencias",
+    "monje",
+    "apresura",
+    "disolución",
+    "Popol Vuh",
+    "obra literaria",
+    "Vértigos",
+    "milagro",
+    "complace",
+    "boda",
+    "creencias",
+    "noción de antimateria",
+    "comentarios",
+    "creencias del narrador",
+    "conclusiones",
+    "psicológicos",
+    "maravilloso",
+    "nota emocional",
+    "El señor ministro",
+    "teoría literaria",
+    "grupo",
+    "canto",
+    "obras fantásticas",
+    "cuento de hadas",
+    "El conflicto",
+    "mujer",
+    "física newtoniana",
+    "escaparse",
+    "ideas comunes",
+    "convenciones admitidas",
+    "Jacquemart de Hesdin",
+    "manejo de prestidigitador",
+    "mundo imaginario",
+    "mueven",
+    "carcelero",
+    "contemporáneo",
+    "parte de XX",
+    "tradiciones literarias",
+    "instante pretérito",
+    "vuelen",
+    "nivel de la enunciación",
+    "metaforiza",
+    "espectadores",
+    "asuntos sin importancia",
+    "orden sobrenatural",
+    "relato fantástico",
+    "correspondencia",
+    "S/Z",
+    "transformación diacrónica",
+    "elementos",
+    "literatura",
+    "convenciones",
+    "sustentaba",
+    "proyecciones",
+    "realismo",
+    "distribución espacial",
+    "brujería",
+    "Ana María Barrenechea",
+    "personajes",
+    "médico experto",
+    "La invención de Morel",
+    "niño enfermo",
+    "soluciones",
+    "debate interno",
+    "esferas natural y sobrenatural",
+    "La boda",
+    "científicos",
+    "tiempo",
+    "experiencias socioculturales",
+    "función",
+    "futuro",
+    "suspensión",
+    "código de creencias mágicas",
+    "posiciones opuestas",
+    "distribución",
+    "geográficamente",
+    "acallado",
+    "conjunción de lo normal y lo anormal",
+    "actividades cotidianas",
+    "ironía",
+    "El gato de Cheshire",
+    "tono exultante",
+    "disyunción",
+    "creación",
+    "vidas de santos",
+    "grupos más avanzados",
+    "argumentos",
+    "exageración superlativa",
+    "orden natural psíquico",
+    "descripción",
+    "hecho inusitado",
+    "saber popular",
+    "entidades extrínsecas",
+    "alusiones",
+    "resultados",
+    "Oriente",
+    "pájaro",
+    "secuencia esperada",
+    "saltea",
+    "homogeneidad de creencias",
+    "Axolotl",
+    "laberintos terrestres",
+    "truchimanes de feria",
+    "seres",
+    "autor",
+    "extratexto",
+    "relatos",
+    "José Arcadio Buendía",
+    "magia",
+    "teorías de los cuanta",
+    "metafísico",
+    "narratividad",
+    "jóvenes",
+    "temática",
+    "pensionistas",
+    "yermo",
+    "inversión temporal",
+    "puesta entre paréntesis",
+    "experiencia cotidiana",
+    "ámbito sobrenatural"
+  ],
+  "edges": [
+    "se delimita por",
+    "se refiere a",
+    "no dan secuencia esperada en",
+    "es un",
+    "entre",
+    "constituye",
+    "los determinan",
+    "son aportadas por",
+    "es de quien valora positivamente a pesar de ser",
+    "sostienen",
+    "fluya hacia",
+    "subyace a",
+    "hay",
+    "eligen hechos que representan",
+    "incluyen",
+    "no se produce lo que se esperaría en",
+    "crea en",
+    "no son",
+    "son usuales en",
+    "todas esas",
+    "están entre",
+    "viajaba a",
+    "va a",
+    "se sostienen en",
+    "se destaca en contraste con",
+    "se quedan",
+    "es de parte de una sola",
+    "concluye con",
+    "comen",
+    "señala",
+    "se complace en incluir en",
+    "trasladado al",
+    "desde el punto de vista de",
+    "pueden coincidir o no con",
+    "puede estar explotado en",
+    "elaboran",
+    "representa",
+    "contrastan con",
+    "califican como",
+    "provienen de",
+    "juega con",
+    "se intensifica en relato de",
+    "organiza",
+    "corresponde a",
+    "lo inusitado de",
+    "trastorna",
+    "de borrarlo en",
+    "justifican hechos anormales con",
+    "no tienen que ser necesariamente los del",
+    "sumergido en",
+    "surge de",
+    "se producen en",
+    "involucra",
+    "localizables",
+    "vuelan",
+    "oyendo",
+    "tratan sobre",
+    "se nota en muchos",
+    "inscriben en texto",
+    "hace superfluo preguntarse sobre",
+    "no debaten",
+    "lleva a",
+    "tomados de",
+    "alejado por",
+    "pertenecen al",
+    "con respecto a los que rigen en",
+    "no hay que tomar muy en serio",
+    "destruye",
+    "durante",
+    "sueñe",
+    "lo que llama la atención no es que",
+    "operan en",
+    "no concuerdan con",
+    "produce",
+    "es ofrecido por",
+    "viajaba de",
+    "quiere hacerles",
+    "acepta",
+    "no corresponden a",
+    "podría haber servido de",
+    "incluidos",
+    "sobre algunos de",
+    "se metamorfoseaba",
+    "por",
+    "parezca",
+    "plantee",
+    "frente a",
+    "no recurre a",
+    "son",
+    "será leída contrastando con",
+    "popularizada por",
+    "levitan",
+    "insertan",
+    "caracterizan",
+    "puede ser",
+    "requiere que",
+    "nunca totalmente",
+    "es de",
+    "es construido por",
+    "parece dotar a",
+    "en",
+    "rigen",
+    "está en boca del",
+    "ofrece",
+    "cabe dentro de",
+    "metaforiza",
+    "interrumpen",
+    "tendrán en",
+    "parece dotar a cada uno de",
+    "caen del",
+    "es considerado posible por",
+    "del",
+    "hasta",
+    "dejando",
+    "es conflictiva para",
+    "se corta sin",
+    "se va acentuando",
+    "es total de",
+    "es admitida por unos en",
+    "es total del",
+    "está marcada por",
+    "no hay entre",
+    "no parecen responder a",
+    "pueden",
+    "está inscrito en",
+    "no siguen",
+    "están condicionados por",
+    "se habla con",
+    "relativiza",
+    "no es el único",
+    "pueden aceptar o rechazar",
+    "trasladado por",
+    "existe sin",
+    "no caiga en",
+    "en que",
+    "crecen a la derecha de",
+    "suele concluir",
+    "en nivel de",
+    "defecan en",
+    "reescribe",
+    "a",
+    "puede estar configurado con",
+    "cuando corta",
+    "crean",
+    "suben al",
+    "es de quien relata acontecimientos que no lo afectan emocionalmente",
+    "llevan a",
+    "rige",
+    "es",
+    "trastornan",
+    "llevó a cabo",
+    "es de quien se pierde en",
+    "surgen",
+    "no los busca por",
+    "opera en",
+    "contienen",
+    "anula",
+    "se adjudican a",
+    "capta parte de",
+    "guía a",
+    "no podría decirse que es",
+    "no se clasifican entre",
+    "están presentados a través de",
+    "pierde",
+    "señalar con",
+    "estaba más cerca de",
+    "arrebata a",
+    "está determinada en",
+    "aluden a",
+    "como",
+    "le ofrecen",
+    "pueden ser distintas o iguales a las del",
+    "aparecen en",
+    "no suelen ser",
+    "cada vez se han convertido en",
+    "es autora de",
+    "siente",
+    "ya no es posible funcionar con",
+    "va de",
+    "volvió al",
+    "elige buscar",
+    "vuelen en",
+    "proviene de",
+    "rechaza",
+    "lo original es",
+    "rompe",
+    "existen en obras de",
+    "determinan",
+    "estalla hecho",
+    "no se",
+    "de",
+    "aparentemente",
+    "justifican",
+    "no provocan",
+    "son de",
+    "desean separar",
+    "fluya desde",
+    "con",
+    "no dejan de funcionar en constante",
+    "incluye alusión a",
+    "no está regido por",
+    "escribió",
+    "aparece en obras de",
+    "existe en",
+    "al abrir",
+    "presentan hechos a través de",
+    "vivido",
+    "se desarrolló durante",
+    "fácilmente localizables en",
+    "crea",
+    "hace una de las",
+    "queda sustituida por",
+    "resulta anormal para otros en",
+    "concluye tan azarosamente como empezó",
+    "debe estar inscrito cuando",
+    "viven en",
+    "no basar en supuesta",
+    "de esos",
+    "hay que entenderlas como",
+    "usa",
+    "seguidas anteriormente aun en",
+    "vuelca con su pata",
+    "paralelo al de",
+    "habla de",
+    "con que se ha conformado",
+    "cuestionan",
+    "eligen",
+    "contenidas en",
+    "eran al",
+    "está en",
+    "no sólo sorprende que se acepte que",
+    "elabora",
+    "marca",
+    "conectados en",
+    "va acentuando",
+    "construye",
+    "aparece en",
+    "agrega",
+    "saltea",
+    "deben alargarse por",
+    "tiene",
+    "olvidan lo que no sea",
+    "aparece en lo que se narra",
+    "antes de concluirse",
+    "es indispensable para",
+    "son elaborados por",
+    "empieza por",
+    "ha retomado",
+    "insiste en decir que en",
+    "tan gozoso como",
+    "muestra ejemplo de",
+    "resulta fuera de lo aceptado por",
+    "sea",
+    "no sigue",
+    "se detiene",
+    "pertenece a",
+    "totalmente",
+    "lo acercan a",
+    "puede salvar",
+    "ocurre en",
+    "muestra",
+    "de variados",
+    "goza de",
+    "reelaboran",
+    "no explican",
+    "configura categorías con",
+    "no implica necesariamente",
+    "incluye",
+    "llega a",
+    "divaga en",
+    "crea en lector",
+    "los",
+    "tienen",
+    "de hiperbolizar",
+    "incluidas",
+    "sin"
+  ],
+  "relations": [
+    {
+      "subject": "gentes",
+      "predicate": "oyendo",
+      "object": "descripción"
+    },
+    {
+      "subject": "foto",
+      "predicate": "capta parte de",
+      "object": "escena"
+    },
+    {
+      "subject": "acontecimiento normal",
+      "predicate": "es considerado posible por",
+      "object": "grupo"
+    },
+    {
+      "subject": "relaciones textuales",
+      "predicate": "en nivel de",
+      "object": "lo narrado"
+    },
+    {
+      "subject": "refuerzo",
+      "predicate": "incluye",
+      "object": "juegos intertextuales"
+    },
+    {
+      "subject": "enumeración",
+      "predicate": "incluye",
+      "object": "soluciones"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "materia"
+    },
+    {
+      "subject": "arte verbal",
+      "predicate": "es de",
+      "object": "descripción"
+    },
+    {
+      "subject": "nivel de lo enunciado",
+      "predicate": "agrega",
+      "object": "convergencias"
+    },
+    {
+      "subject": "hechos narrados",
+      "predicate": "no se produce lo que se esperaría en",
+      "object": "vida"
+    },
+    {
+      "subject": "lector implícito",
+      "predicate": "es construido por",
+      "object": "texto"
+    },
+    {
+      "subject": "falta de correlación",
+      "predicate": "está en",
+      "object": "hechos contados"
+    },
+    {
+      "subject": "creencias de una sociedad",
+      "predicate": "no suelen ser",
+      "object": "homogeneidad de creencias"
+    },
+    {
+      "subject": "yegua Alburak",
+      "predicate": "arrebata a",
+      "object": "Mahoma"
+    },
+    {
+      "subject": "oportunidades",
+      "predicate": "le ofrecen",
+      "object": "carcelero"
+    },
+    {
+      "subject": "monstruosidades",
+      "predicate": "incluyen",
+      "object": "muerte"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "saber popular"
+    },
+    {
+      "subject": "hechos conflictuales",
+      "predicate": "están presentados a través de",
+      "object": "lector implícito"
+    },
+    {
+      "subject": "código de creencias mágicas",
+      "predicate": "podría haber servido de",
+      "object": "análogo"
+    },
+    {
+      "subject": "nota emocional",
+      "predicate": "se intensifica en relato de",
+      "object": "asuntos sin importancia"
+    },
+    {
+      "subject": "decisivos",
+      "predicate": "en",
+      "object": "orientación"
+    },
+    {
+      "subject": "tradiciones literarias",
+      "predicate": "incluyen",
+      "object": "temática"
+    },
+    {
+      "subject": "fabulación",
+      "predicate": "metaforiza",
+      "object": "disyunción"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "sostienen",
+      "object": "posiciones opuestas"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "magia"
+    },
+    {
+      "subject": "modelo cultural",
+      "predicate": "incluidas",
+      "object": "regulaciones literarias"
+    },
+    {
+      "subject": "foto",
+      "predicate": "contenidas en",
+      "object": "álbum"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "no se",
+      "object": "mueven"
+    },
+    {
+      "subject": "mundo de Macondo",
+      "predicate": "con",
+      "object": "realidad americana"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "cada vez se han convertido en",
+      "object": "heterodoxos"
+    },
+    {
+      "subject": "Virgilio Piñera",
+      "predicate": "muestra ejemplo de",
+      "object": "fabulación"
+    },
+    {
+      "subject": "resultados",
+      "predicate": "son de",
+      "object": "inversión temporal"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "siente",
+      "object": "peligro"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "configura categorías con",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "comercialización",
+      "predicate": "incluye",
+      "object": "bibliografías"
+    },
+    {
+      "subject": "absurdo generalizado",
+      "predicate": "construye",
+      "object": "mundos"
+    },
+    {
+      "subject": "trasvasamientos de espacios",
+      "predicate": "existen en obras de",
+      "object": "Cortázar"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "creencias religiosas"
+    },
+    {
+      "subject": "comercialización",
+      "predicate": "incluye",
+      "object": "obras particulares"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "es de",
+      "object": "foto"
+    },
+    {
+      "subject": "Panteón",
+      "predicate": "es de",
+      "object": "Godofredo de Viterbo"
+    },
+    {
+      "subject": "historia",
+      "predicate": "incluye",
+      "object": "grupos más avanzados"
+    },
+    {
+      "subject": "Un señor muy viejo con unas alas enormes",
+      "predicate": "trastorna",
+      "object": "analogía"
+    },
+    {
+      "subject": "fragmentos",
+      "predicate": "son de",
+      "object": "foto"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "creencias míticas"
+    },
+    {
+      "subject": "sol",
+      "predicate": "va de",
+      "object": "Oriente"
+    },
+    {
+      "subject": "ángeles",
+      "predicate": "caen del",
+      "object": "cielo"
+    },
+    {
+      "subject": "tradiciones literarias",
+      "predicate": "incluyen",
+      "object": "estilo narrativo"
+    },
+    {
+      "subject": "manejo de prestidigitador",
+      "predicate": "de",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "regulaciones",
+      "predicate": "operan en",
+      "object": "sociedad"
+    },
+    {
+      "subject": "corrientes críticas",
+      "predicate": "desean separar",
+      "object": "texto"
+    },
+    {
+      "subject": "subversión",
+      "predicate": "del",
+      "object": "respeto"
+    },
+    {
+      "subject": "suspicacias",
+      "predicate": "de",
+      "object": "demás personajes"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "concluye con",
+      "object": "abanico de explicaciones posibles"
+    },
+    {
+      "subject": "códigos anteriores",
+      "predicate": "incluyen",
+      "object": "disolución de un yo unificado"
+    },
+    {
+      "subject": "códigos particulares",
+      "predicate": "totalmente",
+      "object": "arbitrarios"
+    },
+    {
+      "subject": "arbitrarios",
+      "predicate": "con respecto a los que rigen en",
+      "object": "serie histórica"
+    },
+    {
+      "subject": "contraposición",
+      "predicate": "incluye",
+      "object": "anormal"
+    },
+    {
+      "subject": "obra",
+      "predicate": "no caiga en",
+      "object": "lo simplemente maravilloso"
+    },
+    {
+      "subject": "mundo imaginario",
+      "predicate": "puede estar configurado con",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "experiencia cotidiana",
+      "predicate": "usa",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "ateo-contemporáneo",
+      "predicate": "aparece en",
+      "object": "tono de la narración"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "no tienen que ser necesariamente los del",
+      "object": "escritor"
+    },
+    {
+      "subject": "adjudicación",
+      "predicate": "entre",
+      "object": "distintos personajes"
+    },
+    {
+      "subject": "nivel de lo enunciado",
+      "predicate": "corresponde a",
+      "object": "acontecimientos narrados"
+    },
+    {
+      "subject": "convivencia",
+      "predicate": "puede ser",
+      "object": "problemática"
+    },
+    {
+      "subject": "planteo",
+      "predicate": "sobre algunos de",
+      "object": "modos"
+    },
+    {
+      "subject": "aceptados",
+      "predicate": "sin",
+      "object": "llamar la atención"
+    },
+    {
+      "subject": "monje",
+      "predicate": "trasladado por",
+      "object": "canto"
+    },
+    {
+      "subject": "alusión",
+      "predicate": "se refiere a",
+      "object": "Panteón"
+    },
+    {
+      "subject": "problemática",
+      "predicate": "es conflictiva para",
+      "object": "lector"
+    },
+    {
+      "subject": "alfombras",
+      "predicate": "vuelan",
+      "object": "ángeles"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "no los busca por",
+      "object": "interés"
+    },
+    {
+      "subject": "vuelco",
+      "predicate": "relativiza",
+      "object": "concatenación causal"
+    },
+    {
+      "subject": "fragmentos",
+      "predicate": "son de",
+      "object": "memoria"
+    },
+    {
+      "subject": "barro",
+      "predicate": "volvió al",
+      "object": "barro"
+    },
+    {
+      "subject": "modelo cultural",
+      "predicate": "sea",
+      "object": "coherente"
+    },
+    {
+      "subject": "código sociocultural",
+      "predicate": "son elaborados por",
+      "object": "texto"
+    },
+    {
+      "subject": "proyecciones",
+      "predicate": "tendrán en",
+      "object": "desarrollo"
+    },
+    {
+      "subject": "jóvenes",
+      "predicate": "suben al",
+      "object": "cielo"
+    },
+    {
+      "subject": "creencias del narrador",
+      "predicate": "pueden coincidir o no con",
+      "object": "personajes"
+    },
+    {
+      "subject": "género",
+      "predicate": "va acentuando",
+      "object": "experiencia de los límites"
+    },
+    {
+      "subject": "específicos",
+      "predicate": "de",
+      "object": "propio género"
+    },
+    {
+      "subject": "cuadros",
+      "predicate": "de",
+      "object": "distinción normal/anormal"
+    },
+    {
+      "subject": "fórmulas literarias",
+      "predicate": "son usuales en",
+      "object": "historia de lo fantástico"
+    },
+    {
+      "subject": "época",
+      "predicate": "tienen",
+      "object": "homogeneidad de creencias"
+    },
+    {
+      "subject": "lector implícito",
+      "predicate": "son",
+      "object": "decisivos"
+    },
+    {
+      "subject": "rasgos",
+      "predicate": "caracterizan",
+      "object": "hechos anormales"
+    },
+    {
+      "subject": "leyenda",
+      "predicate": "tratan sobre",
+      "object": "yegua Alburak"
+    },
+    {
+      "subject": "literatura fantástica",
+      "predicate": "se delimita por",
+      "object": "hechos"
+    },
+    {
+      "subject": "títulos",
+      "predicate": "califican como",
+      "object": "literatura fantástica"
+    },
+    {
+      "subject": "norma",
+      "predicate": "resulta anormal para otros en",
+      "object": "ámbito sobrenatural"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "opera en",
+      "object": "nivel sobrenatural"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "no explican",
+      "object": "acontecimientos sobrenaturales"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "escribió",
+      "object": "El gato de Cheshire"
+    },
+    {
+      "subject": "fragmentos",
+      "predicate": "conectados en",
+      "object": "orden"
+    },
+    {
+      "subject": "adjudicación",
+      "predicate": "de",
+      "object": "reacciones"
+    },
+    {
+      "subject": "falta de correlación",
+      "predicate": "está en",
+      "object": "enunciación"
+    },
+    {
+      "subject": "Cien años de soledad",
+      "predicate": "no sólo sorprende que se acepte que",
+      "object": "gitanos"
+    },
+    {
+      "subject": "evolución",
+      "predicate": "incluye",
+      "object": "relato fantástico"
+    },
+    {
+      "subject": "lo maravilloso",
+      "predicate": "incluye",
+      "object": "cuento de hadas"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "concluye tan azarosamente como empezó",
+      "object": "García Márquez"
+    },
+    {
+      "subject": "motivo de creencias contrarias",
+      "predicate": "incluye",
+      "object": "lo demoníaco"
+    },
+    {
+      "subject": "trasvasamientos de individualidades",
+      "predicate": "existen en obras de",
+      "object": "Cortázar"
+    },
+    {
+      "subject": "Viaje a la semilla",
+      "predicate": "incluye",
+      "object": "tradiciones filosóficas"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "fluya hacia",
+      "object": "nacimiento"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "opera en",
+      "object": "nivel natural"
+    },
+    {
+      "subject": "modo de narrar",
+      "predicate": "crea en lector",
+      "object": "expectativas"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "interrumpen",
+      "object": "actividades cotidianas"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "no debaten",
+      "object": "acontecimientos sobrenaturales"
+    },
+    {
+      "subject": "paraíso",
+      "predicate": "reescribe",
+      "object": "milagro"
+    },
+    {
+      "subject": "consideraciones intrínsecas",
+      "predicate": "incluyen",
+      "object": "nivel de lo enunciado"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "se corta sin",
+      "object": "futuro"
+    },
+    {
+      "subject": "puesta entre paréntesis",
+      "predicate": "es total de",
+      "object": "muerte"
+    },
+    {
+      "subject": "disyunción",
+      "predicate": "está en",
+      "object": "absurdo generalizado"
+    },
+    {
+      "subject": "orden",
+      "predicate": "rige",
+      "object": "código sociocultural"
+    },
+    {
+      "subject": "enfrentamiento",
+      "predicate": "incluye",
+      "object": "debate"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "suele concluir",
+      "object": "ensayos"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "incluye",
+      "object": "cristiano-medieval"
+    },
+    {
+      "subject": "enfrentamiento",
+      "predicate": "ocurre en",
+      "object": "creencias religiosas"
+    },
+    {
+      "subject": "serie extratextual",
+      "predicate": "está determinada en",
+      "object": "espacio"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "insiste en decir que en",
+      "object": "tierra colombiana"
+    },
+    {
+      "subject": "capítulos",
+      "predicate": "contrastan con",
+      "object": "tiempo invertido"
+    },
+    {
+      "subject": "manejo de prestidigitador",
+      "predicate": "paralelo al de",
+      "object": "truchimanes de feria"
+    },
+    {
+      "subject": "Viaje a la semilla",
+      "predicate": "incluye",
+      "object": "yuxtaposición"
+    },
+    {
+      "subject": "relaciones textuales",
+      "predicate": "en nivel de",
+      "object": "narración"
+    },
+    {
+      "subject": "función",
+      "predicate": "en",
+      "object": "relatos"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "insertan",
+      "object": "hecho inusitado"
+    },
+    {
+      "subject": "patrones",
+      "predicate": "no corresponden a",
+      "object": "modelo cultural"
+    },
+    {
+      "subject": "reglas de verosimilitud",
+      "predicate": "seguidas anteriormente aun en",
+      "object": "literatura fantástica"
+    },
+    {
+      "subject": "exigencia genérica",
+      "predicate": "requiere que",
+      "object": "convivencia"
+    },
+    {
+      "subject": "Virgilio Piñera",
+      "predicate": "muestra",
+      "object": "lógica"
+    },
+    {
+      "subject": "gitanos",
+      "predicate": "vuelen en",
+      "object": "alfombras"
+    },
+    {
+      "subject": "mundo imaginario",
+      "predicate": "es ofrecido por",
+      "object": "obra"
+    },
+    {
+      "subject": "problema",
+      "predicate": "debe estar inscrito cuando",
+      "object": "texto"
+    },
+    {
+      "subject": "grupo social",
+      "predicate": "los",
+      "object": "sustentaba"
+    },
+    {
+      "subject": "escritor",
+      "predicate": "es",
+      "object": "entidades extrínsecas"
+    },
+    {
+      "subject": "cauces",
+      "predicate": "en que",
+      "object": "género"
+    },
+    {
+      "subject": "reelaboración libre",
+      "predicate": "incluye",
+      "object": "variantes"
+    },
+    {
+      "subject": "convivencia",
+      "predicate": "plantee",
+      "object": "problema"
+    },
+    {
+      "subject": "convivencia",
+      "predicate": "incluye",
+      "object": "hechos normales"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "viven en",
+      "object": "pensión"
+    },
+    {
+      "subject": "suspensión",
+      "predicate": "del",
+      "object": "vivir"
+    },
+    {
+      "subject": "alusión",
+      "predicate": "alejado por",
+      "object": "siete siglos"
+    },
+    {
+      "subject": "debate",
+      "predicate": "involucra",
+      "object": "narradores"
+    },
+    {
+      "subject": "Occidente",
+      "predicate": "representa",
+      "object": "morir"
+    },
+    {
+      "subject": "casos típicos",
+      "predicate": "incluyen",
+      "object": "Virgilio Piñera"
+    },
+    {
+      "subject": "relatos medievales",
+      "predicate": "tratan sobre",
+      "object": "lo maravilloso cristiano"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "usa",
+      "object": "contraposición irónica"
+    },
+    {
+      "subject": "orden",
+      "predicate": "estalla hecho",
+      "object": "pedazos"
+    },
+    {
+      "subject": "reglas",
+      "predicate": "rigen",
+      "object": "mundos"
+    },
+    {
+      "subject": "transformación diacrónica",
+      "predicate": "se va acentuando",
+      "object": "proceso de cambio"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "orden sobrenatural"
+    },
+    {
+      "subject": "debate",
+      "predicate": "marca",
+      "object": "conflicto"
+    },
+    {
+      "subject": "hechos conflictuales",
+      "predicate": "están presentados a través de",
+      "object": "lector explícito"
+    },
+    {
+      "subject": "mundo occidental",
+      "predicate": "en",
+      "object": "siglo XX"
+    },
+    {
+      "subject": "Cortázar",
+      "predicate": "escribió",
+      "object": "Lejana"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "no los busca por",
+      "object": "secuencia temporal"
+    },
+    {
+      "subject": "teorías de la relatividad",
+      "predicate": "pertenece a",
+      "object": "ciencias de la naturaleza"
+    },
+    {
+      "subject": "leyenda",
+      "predicate": "popularizada por",
+      "object": "Borges"
+    },
+    {
+      "subject": "hechos anormales",
+      "predicate": "no provocan",
+      "object": "debate interno"
+    },
+    {
+      "subject": "nimio",
+      "predicate": "hasta",
+      "object": "máxima importancia"
+    },
+    {
+      "subject": "códigos anteriores",
+      "predicate": "incluyen",
+      "object": "verosimilitud"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "fácilmente localizables en",
+      "object": "grupo social"
+    },
+    {
+      "subject": "relato fantástico",
+      "predicate": "hace superfluo preguntarse sobre",
+      "object": "pautas culturales"
+    },
+    {
+      "subject": "conflicto",
+      "predicate": "surge de",
+      "object": "conjunción de lo normal y lo anormal"
+    },
+    {
+      "subject": "cientificidad",
+      "predicate": "podría haber servido de",
+      "object": "análogo"
+    },
+    {
+      "subject": "trayectoria histórica",
+      "predicate": "incluye",
+      "object": "género"
+    },
+    {
+      "subject": "sociedades",
+      "predicate": "tienen",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "elabora",
+      "object": "texto"
+    },
+    {
+      "subject": "debate",
+      "predicate": "involucra",
+      "object": "actantes"
+    },
+    {
+      "subject": "código sociocultural",
+      "predicate": "incluidos",
+      "object": "específicos"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "aparece en",
+      "object": "La boda"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "comen",
+      "object": "lugar"
+    },
+    {
+      "subject": "patrones",
+      "predicate": "rigen",
+      "object": "credulidad"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "elaboran",
+      "object": "categorías"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "se nota en muchos",
+      "object": "subversión"
+    },
+    {
+      "subject": "disolución de un yo unificado",
+      "predicate": "aparece en",
+      "object": "teorías freudianas"
+    },
+    {
+      "subject": "homogeneidad de creencias",
+      "predicate": "produce",
+      "object": "consenso"
+    },
+    {
+      "subject": "El caso Acteón",
+      "predicate": "habla de",
+      "object": "monstruosidades"
+    },
+    {
+      "subject": "credulidad",
+      "predicate": "de",
+      "object": "José Arcadio Buendía"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "no los busca por",
+      "object": "belleza"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "justifican hechos anormales con",
+      "object": "explicación"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "incluye",
+      "object": "resultados"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "incluye",
+      "object": "ateo-contemporáneo"
+    },
+    {
+      "subject": "tono neutro",
+      "predicate": "es de quien relata acontecimientos que no lo afectan emocionalmente",
+      "object": "víctima"
+    },
+    {
+      "subject": "género",
+      "predicate": "se desarrolló durante",
+      "object": "siglo XIX"
+    },
+    {
+      "subject": "tradiciones literarias",
+      "predicate": "pertenecen al",
+      "object": "género"
+    },
+    {
+      "subject": "Cortázar",
+      "predicate": "escribió",
+      "object": "El otro cielo"
+    },
+    {
+      "subject": "Viaje a la semilla",
+      "predicate": "es de",
+      "object": "Carpentier"
+    },
+    {
+      "subject": "grupos más avanzados",
+      "predicate": "incluyen",
+      "object": "psicológicos"
+    },
+    {
+      "subject": "literatura fantástica",
+      "predicate": "se delimita por",
+      "object": "modos de presentar"
+    },
+    {
+      "subject": "relativismo",
+      "predicate": "se refiere a",
+      "object": "saber"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "en",
+      "object": "entrevistas"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "están condicionados por",
+      "object": "lugar"
+    },
+    {
+      "subject": "gitanos",
+      "predicate": "parezca",
+      "object": "recurso poco científico"
+    },
+    {
+      "subject": "testimonio divergente",
+      "predicate": "proviene de",
+      "object": "personajes"
+    },
+    {
+      "subject": "dirección temporal",
+      "predicate": "está marcada por",
+      "object": "sol"
+    },
+    {
+      "subject": "categorías",
+      "predicate": "incluyen",
+      "object": "anormal"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "parece dotar a cada uno de",
+      "object": "héroes"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "no los busca por",
+      "object": "finalidad"
+    },
+    {
+      "subject": "nivel de la enunciación",
+      "predicate": "agrega",
+      "object": "convergencias"
+    },
+    {
+      "subject": "argumentos",
+      "predicate": "provienen de",
+      "object": "leyendas medievales"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "no tienen que ser necesariamente los del",
+      "object": "público lector"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "juega con",
+      "object": "manejo contrastado"
+    },
+    {
+      "subject": "vuelco",
+      "predicate": "destruye",
+      "object": "concatenación causal"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "hace una de las",
+      "object": "pensionistas"
+    },
+    {
+      "subject": "códigos",
+      "predicate": "con que se ha conformado",
+      "object": "lector implícito"
+    },
+    {
+      "subject": "contrapunto",
+      "predicate": "nunca totalmente",
+      "object": "acallado"
+    },
+    {
+      "subject": "Oriente",
+      "predicate": "representa",
+      "object": "nacer"
+    },
+    {
+      "subject": "obra",
+      "predicate": "crea",
+      "object": "propias categorías"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "ha retomado",
+      "object": "argumentos"
+    },
+    {
+      "subject": "falta de correlación",
+      "predicate": "está en",
+      "object": "lo enunciado"
+    },
+    {
+      "subject": "recurso poco científico",
+      "predicate": "anula",
+      "object": "código de creencias mágicas"
+    },
+    {
+      "subject": "canto",
+      "predicate": "es de",
+      "object": "pájaro"
+    },
+    {
+      "subject": "autores",
+      "predicate": "pueden aceptar o rechazar",
+      "object": "tradiciones literarias"
+    },
+    {
+      "subject": "física newtoniana",
+      "predicate": "frente a",
+      "object": "noción de antimateria"
+    },
+    {
+      "subject": "comercialización",
+      "predicate": "incluye",
+      "object": "antologías"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "durante",
+      "object": "meses"
+    },
+    {
+      "subject": "liberación",
+      "predicate": "por",
+      "object": "ejercicio del raciocinio"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "brujería"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "causalidad"
+    },
+    {
+      "subject": "conjunción de lo normal y lo anormal",
+      "predicate": "no es el único",
+      "object": "recurso"
+    },
+    {
+      "subject": "índice",
+      "predicate": "señala",
+      "object": "foto"
+    },
+    {
+      "subject": "condicionamientos histórico-culturales",
+      "predicate": "rigen",
+      "object": "creación"
+    },
+    {
+      "subject": "refuerzo",
+      "predicate": "incluye",
+      "object": "ironía"
+    },
+    {
+      "subject": "motivo de creencias contrarias",
+      "predicate": "incluye",
+      "object": "apariciones de ultratumba"
+    },
+    {
+      "subject": "proceso de cambio",
+      "predicate": "en",
+      "object": "utilización"
+    },
+    {
+      "subject": "distribución",
+      "predicate": "de",
+      "object": "rasgos"
+    },
+    {
+      "subject": "comentarios",
+      "predicate": "puede ser",
+      "object": "filosóficos"
+    },
+    {
+      "subject": "obra literaria",
+      "predicate": "no implica necesariamente",
+      "object": "alienación"
+    },
+    {
+      "subject": "serie extratextual",
+      "predicate": "está determinada en",
+      "object": "tiempo"
+    },
+    {
+      "subject": "intervención de la Virgen",
+      "predicate": "puede salvar",
+      "object": "niño enfermo"
+    },
+    {
+      "subject": "esferas natural y sobrenatural",
+      "predicate": "contienen",
+      "object": "acontecimiento normal"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "tras mundo"
+    },
+    {
+      "subject": "función",
+      "predicate": "quiere hacerles",
+      "object": "desempeñar"
+    },
+    {
+      "subject": "Carpentier",
+      "predicate": "llevó a cabo",
+      "object": "descripción"
+    },
+    {
+      "subject": "alusión",
+      "predicate": "es",
+      "object": "contemporáneo"
+    },
+    {
+      "subject": "azar",
+      "predicate": "guía a",
+      "object": "relatora"
+    },
+    {
+      "subject": "experiencias socioculturales",
+      "predicate": "localizables",
+      "object": "geográficamente"
+    },
+    {
+      "subject": "texto",
+      "predicate": "goza de",
+      "object": "libertad"
+    },
+    {
+      "subject": "barro",
+      "predicate": "dejando",
+      "object": "yermo"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "defecan en",
+      "object": "lugar"
+    },
+    {
+      "subject": "códigos anteriores",
+      "predicate": "incluyen",
+      "object": "realismo"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "están condicionados por",
+      "object": "tiempo"
+    },
+    {
+      "subject": "subtítulos",
+      "predicate": "califican como",
+      "object": "literatura fantástica"
+    },
+    {
+      "subject": "La carne",
+      "predicate": "habla de",
+      "object": "monstruosidades"
+    },
+    {
+      "subject": "propias categorías",
+      "predicate": "por",
+      "object": "compleja red"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "orden natural psíquico"
+    },
+    {
+      "subject": "planteo",
+      "predicate": "surgen",
+      "object": "conclusiones"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "aparece en",
+      "object": "El parque"
+    },
+    {
+      "subject": "monstruosidades",
+      "predicate": "se habla con",
+      "object": "tono neutro"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "saltea",
+      "object": "señala"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "empieza por",
+      "object": "acto azaroso"
+    },
+    {
+      "subject": "confrontación conflictiva",
+      "predicate": "constituye",
+      "object": "base del género"
+    },
+    {
+      "subject": "mago",
+      "predicate": "aparece en",
+      "object": "Las ruinas circulares"
+    },
+    {
+      "subject": "fórmulas literarias",
+      "predicate": "eligen",
+      "object": "motivo de creencias contrarias"
+    },
+    {
+      "subject": "Viaje a la semilla",
+      "predicate": "incluye",
+      "object": "alusiones"
+    },
+    {
+      "subject": "lugar",
+      "predicate": "tienen",
+      "object": "homogeneidad de creencias"
+    },
+    {
+      "subject": "armonía",
+      "predicate": "no hay entre",
+      "object": "naturaleza de los sucesos"
+    },
+    {
+      "subject": "experiencias socioculturales",
+      "predicate": "localizables",
+      "object": "histórica"
+    },
+    {
+      "subject": "público lector",
+      "predicate": "es",
+      "object": "entidades extrínsecas"
+    },
+    {
+      "subject": "elaboración",
+      "predicate": "con",
+      "object": "desborde imaginativo"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "se quedan",
+      "object": "fascinadas"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "lo original es",
+      "object": "distribución"
+    },
+    {
+      "subject": "líneas",
+      "predicate": "aluden a",
+      "object": "prácticas mágicas"
+    },
+    {
+      "subject": "rasgos",
+      "predicate": "caracterizan",
+      "object": "seres"
+    },
+    {
+      "subject": "texto",
+      "predicate": "no se clasifican entre",
+      "object": "literatura mítica"
+    },
+    {
+      "subject": "manipulación",
+      "predicate": "de",
+      "object": "convenciones"
+    },
+    {
+      "subject": "secuencias",
+      "predicate": "no siguen",
+      "object": "pautas tradicionales"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "trastornan",
+      "object": "ideas comunes"
+    },
+    {
+      "subject": "noción de antimateria",
+      "predicate": "pertenece a",
+      "object": "ciencias de la naturaleza"
+    },
+    {
+      "subject": "sol",
+      "predicate": "viajaba de",
+      "object": "Oriente"
+    },
+    {
+      "subject": "horas",
+      "predicate": "llevan a",
+      "object": "muerte"
+    },
+    {
+      "subject": "heterodoxos",
+      "predicate": "en",
+      "object": "manipulación"
+    },
+    {
+      "subject": "suspensión",
+      "predicate": "queda sustituida por",
+      "object": "arte verbal"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "escribió",
+      "object": "paraíso"
+    },
+    {
+      "subject": "afirmaciones",
+      "predicate": "no hay que tomar muy en serio",
+      "object": "crítica"
+    },
+    {
+      "subject": "Un señor muy viejo con unas alas enormes",
+      "predicate": "no sigue",
+      "object": "cauces"
+    },
+    {
+      "subject": "problemática",
+      "predicate": "es conflictiva para",
+      "object": "personajes"
+    },
+    {
+      "subject": "leyenda",
+      "predicate": "es de",
+      "object": "tradición islámica"
+    },
+    {
+      "subject": "creencias populares",
+      "predicate": "incluyen",
+      "object": "ocultismo"
+    },
+    {
+      "subject": "códigos del lector real",
+      "predicate": "no dejan de funcionar en constante",
+      "object": "contrapunto"
+    },
+    {
+      "subject": "narraciones míticas",
+      "predicate": "incluyen",
+      "object": "Popol Vuh"
+    },
+    {
+      "subject": "literatura fantástica",
+      "predicate": "es un",
+      "object": "género"
+    },
+    {
+      "subject": "yegua Alburak",
+      "predicate": "vuelca con su pata",
+      "object": "jarra de agua"
+    },
+    {
+      "subject": "temática",
+      "predicate": "incluye",
+      "object": "juegos temporales"
+    },
+    {
+      "subject": "consideraciones intrínsecas",
+      "predicate": "incluyen",
+      "object": "nivel de la enunciación"
+    },
+    {
+      "subject": "opuestos",
+      "predicate": "como",
+      "object": "problema"
+    },
+    {
+      "subject": "yuxtaposición",
+      "predicate": "incluye",
+      "object": "capítulos"
+    },
+    {
+      "subject": "forma original",
+      "predicate": "de hiperbolizar",
+      "object": "diseño"
+    },
+    {
+      "subject": "adjudicación",
+      "predicate": "de",
+      "object": "creencias"
+    },
+    {
+      "subject": "sol",
+      "predicate": "va a",
+      "object": "Occidente"
+    },
+    {
+      "subject": "reacciones",
+      "predicate": "son de",
+      "object": "espectadores"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "muestra",
+      "object": "convivencia"
+    },
+    {
+      "subject": "modelo cultural",
+      "predicate": "sea",
+      "object": "localizable"
+    },
+    {
+      "subject": "texto",
+      "predicate": "reelaboran",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "modos",
+      "predicate": "en que",
+      "object": "narraciones fantásticas"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "supersticiones"
+    },
+    {
+      "subject": "acontecimiento normal",
+      "predicate": "cabe dentro de",
+      "object": "regulaciones"
+    },
+    {
+      "subject": "acontecimientos",
+      "predicate": "se adjudican a",
+      "object": "campos de lo anormal"
+    },
+    {
+      "subject": "texto",
+      "predicate": "no recurre a",
+      "object": "debate"
+    },
+    {
+      "subject": "correspondencia",
+      "predicate": "del",
+      "object": "mundo de Macondo"
+    },
+    {
+      "subject": "subversión",
+      "predicate": "de",
+      "object": "tradición mimética"
+    },
+    {
+      "subject": "credulidad",
+      "predicate": "de",
+      "object": "demás personajes"
+    },
+    {
+      "subject": "manipulación",
+      "predicate": "de",
+      "object": "datos"
+    },
+    {
+      "subject": "consenso",
+      "predicate": "está inscrito en",
+      "object": "relatos"
+    },
+    {
+      "subject": "copia",
+      "predicate": "es de",
+      "object": "instante pretérito"
+    },
+    {
+      "subject": "corrientes críticas",
+      "predicate": "desean separar",
+      "object": "orbe extratextual"
+    },
+    {
+      "subject": "narradores",
+      "predicate": "sostienen",
+      "object": "posiciones opuestas"
+    },
+    {
+      "subject": "orientación",
+      "predicate": "de",
+      "object": "lectura"
+    },
+    {
+      "subject": "médico experto",
+      "predicate": "puede salvar",
+      "object": "niño enfermo"
+    },
+    {
+      "subject": "hombre condenado",
+      "predicate": "aparece en",
+      "object": "El conflicto"
+    },
+    {
+      "subject": "narradores",
+      "predicate": "de",
+      "object": "códigos particulares"
+    },
+    {
+      "subject": "armonía",
+      "predicate": "no hay entre",
+      "object": "manera de contarlos"
+    },
+    {
+      "subject": "espectáculo",
+      "predicate": "de",
+      "object": "truchimanes de feria"
+    },
+    {
+      "subject": "monstruosidades",
+      "predicate": "incluyen",
+      "object": "despedazamientos"
+    },
+    {
+      "subject": "aparición espectacular",
+      "predicate": "aparentemente",
+      "object": "arbitraria"
+    },
+    {
+      "subject": "comentarios",
+      "predicate": "puede ser",
+      "object": "pseudocientíficos"
+    },
+    {
+      "subject": "experiencia de los límites",
+      "predicate": "incluye",
+      "object": "relativismo"
+    },
+    {
+      "subject": "cristiano-medieval",
+      "predicate": "aparece en lo que se narra",
+      "object": "tono de la narración"
+    },
+    {
+      "subject": "lo maravilloso cristiano",
+      "predicate": "incluye",
+      "object": "vidas de santos"
+    },
+    {
+      "subject": "convenciones",
+      "predicate": "del",
+      "object": "extratexto"
+    },
+    {
+      "subject": "convivencia",
+      "predicate": "puede ser",
+      "object": "no problemática"
+    },
+    {
+      "subject": "oportunidades",
+      "predicate": "le ofrecen",
+      "object": "mujer"
+    },
+    {
+      "subject": "La invención de Morel",
+      "predicate": "es de",
+      "object": "Bioy Casares"
+    },
+    {
+      "subject": "hechos",
+      "predicate": "no dan secuencia esperada en",
+      "object": "El señor ministro"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "sumergido en",
+      "object": "lenguaje"
+    },
+    {
+      "subject": "contraste",
+      "predicate": "puede estar explotado en",
+      "object": "texto"
+    },
+    {
+      "subject": "lo simplemente maravilloso",
+      "predicate": "incluye",
+      "object": "lo maravilloso cristiano"
+    },
+    {
+      "subject": "distorsión",
+      "predicate": "de esos",
+      "object": "patrones"
+    },
+    {
+      "subject": "falta de correlación",
+      "predicate": "está en",
+      "object": "relaciones"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "cada vez se han convertido en",
+      "object": "menos localizables"
+    },
+    {
+      "subject": "afirmaciones",
+      "predicate": "hay que entenderlas como",
+      "object": "elaboración"
+    },
+    {
+      "subject": "nivel de la enunciación",
+      "predicate": "corresponde a",
+      "object": "narrador"
+    },
+    {
+      "subject": "comercialización",
+      "predicate": "incluye",
+      "object": "colecciones"
+    },
+    {
+      "subject": "hechos conflictuales",
+      "predicate": "están presentados a través de",
+      "object": "creencias del narrador"
+    },
+    {
+      "subject": "física newtoniana",
+      "predicate": "frente a",
+      "object": "teorías de los cuanta"
+    },
+    {
+      "subject": "elementos",
+      "predicate": "tomados de",
+      "object": "fuentes literarias"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "antes de concluirse",
+      "object": "sesión"
+    },
+    {
+      "subject": "pautas culturales",
+      "predicate": "eligen hechos que representan",
+      "object": "campos de lo anormal"
+    },
+    {
+      "subject": "convivencia",
+      "predicate": "incluye",
+      "object": "hechos anormales"
+    },
+    {
+      "subject": "analogía",
+      "predicate": "con",
+      "object": "convenciones extratextuales"
+    },
+    {
+      "subject": "tono exultante",
+      "predicate": "es de quien valora positivamente a pesar de ser",
+      "object": "víctima"
+    },
+    {
+      "subject": "teorías de los cuanta",
+      "predicate": "pertenece a",
+      "object": "ciencias de la naturaleza"
+    },
+    {
+      "subject": "creencias del narrador",
+      "predicate": "pueden ser distintas o iguales a las del",
+      "object": "sociedad"
+    },
+    {
+      "subject": "física newtoniana",
+      "predicate": "frente a",
+      "object": "teorías de la relatividad"
+    },
+    {
+      "subject": "códigos anteriores",
+      "predicate": "incluyen",
+      "object": "obra como mímesis"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "es de parte de una sola",
+      "object": "foto"
+    },
+    {
+      "subject": "desarrollo",
+      "predicate": "de",
+      "object": "historia"
+    },
+    {
+      "subject": "códigos anteriores",
+      "predicate": "incluyen",
+      "object": "física newtoniana"
+    },
+    {
+      "subject": "creencias del narrador",
+      "predicate": "pueden ser distintas o iguales a las del",
+      "object": "lector"
+    },
+    {
+      "subject": "hechos extraordinarios",
+      "predicate": "no son",
+      "object": "aceptados"
+    },
+    {
+      "subject": "puesta entre paréntesis",
+      "predicate": "es total de",
+      "object": "temporalidad"
+    },
+    {
+      "subject": "monje",
+      "predicate": "trasladado al",
+      "object": "paraíso"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "se detiene",
+      "object": "apresura"
+    },
+    {
+      "subject": "instante pretérito",
+      "predicate": "vivido",
+      "object": "azar"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "aparece en obras de",
+      "object": "Carpentier"
+    },
+    {
+      "subject": "problemática",
+      "predicate": "produce",
+      "object": "literatura fantástica"
+    },
+    {
+      "subject": "secuencias",
+      "predicate": "desde el punto de vista de",
+      "object": "narratividad"
+    },
+    {
+      "subject": "La caída",
+      "predicate": "habla de",
+      "object": "monstruosidades"
+    },
+    {
+      "subject": "ejercicio del raciocinio",
+      "predicate": "lleva a",
+      "object": "salvación"
+    },
+    {
+      "subject": "alusiones",
+      "predicate": "se refiere a",
+      "object": "disolución"
+    },
+    {
+      "subject": "realismo",
+      "predicate": "pertenece a",
+      "object": "literatura"
+    },
+    {
+      "subject": "relatos medievales",
+      "predicate": "se producen en",
+      "object": "lugar"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "espacio"
+    },
+    {
+      "subject": "casa",
+      "predicate": "se metamorfoseaba",
+      "object": "condición primera"
+    },
+    {
+      "subject": "monstruosidades",
+      "predicate": "se habla con",
+      "object": "tono exultante"
+    },
+    {
+      "subject": "hechos conflictuales",
+      "predicate": "están presentados a través de",
+      "object": "personajes"
+    },
+    {
+      "subject": "Las ruinas circulares",
+      "predicate": "es de",
+      "object": "Borges"
+    },
+    {
+      "subject": "forma original",
+      "predicate": "de borrarlo en",
+      "object": "aparición espectacular"
+    },
+    {
+      "subject": "texto",
+      "predicate": "crea",
+      "object": "reglas"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "no parecen responder a",
+      "object": "experiencias socioculturales"
+    },
+    {
+      "subject": "congruentes",
+      "predicate": "con",
+      "object": "función"
+    },
+    {
+      "subject": "hechos",
+      "predicate": "no concuerdan con",
+      "object": "reacciones"
+    },
+    {
+      "subject": "acontecimientos",
+      "predicate": "se adjudican a",
+      "object": "campos de lo normal"
+    },
+    {
+      "subject": "adjudicación",
+      "predicate": "lo inusitado de",
+      "object": "proyecciones"
+    },
+    {
+      "subject": "hecho inusitado",
+      "predicate": "existe sin",
+      "object": "explicación"
+    },
+    {
+      "subject": "Carpentier",
+      "predicate": "llevó a cabo",
+      "object": "vuelco"
+    },
+    {
+      "subject": "Cortázar",
+      "predicate": "escribió",
+      "object": "Axolotl"
+    },
+    {
+      "subject": "compleja red",
+      "predicate": "de",
+      "object": "relaciones extratextuales"
+    },
+    {
+      "subject": "capítulos",
+      "predicate": "tienen",
+      "object": "dirección temporal"
+    },
+    {
+      "subject": "leyenda",
+      "predicate": "del",
+      "object": "buque fantasma"
+    },
+    {
+      "subject": "elementos",
+      "predicate": "tomados de",
+      "object": "creencias populares"
+    },
+    {
+      "subject": "Un señor muy viejo con unas alas enormes",
+      "predicate": "rompe",
+      "object": "cuadros"
+    },
+    {
+      "subject": "escena",
+      "predicate": "cuando corta",
+      "object": "pastel"
+    },
+    {
+      "subject": "extrañas creencias",
+      "predicate": "pueden",
+      "object": "convivir"
+    },
+    {
+      "subject": "respeto",
+      "predicate": "a",
+      "object": "reglas de verosimilitud"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "fácilmente localizables en",
+      "object": "espacio"
+    },
+    {
+      "subject": "comentarios",
+      "predicate": "puede ser",
+      "object": "teosóficos"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "llega a",
+      "object": "morir"
+    },
+    {
+      "subject": "género",
+      "predicate": "se desarrolló durante",
+      "object": "parte de XX"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "opera en",
+      "object": "parapsíquico"
+    },
+    {
+      "subject": "rasgos",
+      "predicate": "caracterizan",
+      "object": "hechos normales"
+    },
+    {
+      "subject": "curas",
+      "predicate": "levitan",
+      "object": "alfombras"
+    },
+    {
+      "subject": "código sociocultural",
+      "predicate": "es indispensable para",
+      "object": "género"
+    },
+    {
+      "subject": "horas",
+      "predicate": "deben alargarse por",
+      "object": "pereza"
+    },
+    {
+      "subject": "gente",
+      "predicate": "crea en",
+      "object": "curas"
+    },
+    {
+      "subject": "argumentos",
+      "predicate": "provienen de",
+      "object": "mitos clásicos"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "resulta fuera de lo aceptado por",
+      "object": "grupo"
+    },
+    {
+      "subject": "escena",
+      "predicate": "es de",
+      "object": "boda"
+    },
+    {
+      "subject": "texto",
+      "predicate": "no se clasifican entre",
+      "object": "lo maravilloso cristiano"
+    },
+    {
+      "subject": "tierra colombiana",
+      "predicate": "todas esas",
+      "object": "extrañas creencias"
+    },
+    {
+      "subject": "fuentes literarias",
+      "predicate": "incluyen",
+      "object": "Biblia"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "en",
+      "object": "elección"
+    },
+    {
+      "subject": "elaboración",
+      "predicate": "de variados",
+      "object": "elementos"
+    },
+    {
+      "subject": "Ana María Barrenechea",
+      "predicate": "es autora de",
+      "object": "La literatura fantástica. Función de los códigos socioculturales en la constitución de un género"
+    },
+    {
+      "subject": "fuentes literarias",
+      "predicate": "incluyen",
+      "object": "leyenda"
+    },
+    {
+      "subject": "peligro",
+      "predicate": "es de quien se pierde en",
+      "object": "laberintos terrestres"
+    },
+    {
+      "subject": "Un señor muy viejo con unas alas enormes",
+      "predicate": "no podría decirse que es",
+      "object": "maravilloso"
+    },
+    {
+      "subject": "creación",
+      "predicate": "produce",
+      "object": "obra literaria"
+    },
+    {
+      "subject": "hombre condenado",
+      "predicate": "rechaza",
+      "object": "oportunidades"
+    },
+    {
+      "subject": "cuento",
+      "predicate": "es",
+      "object": "Un señor muy viejo con unas alas enormes"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "tan gozoso como",
+      "object": "espectáculo"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "eran al",
+      "object": "principio"
+    },
+    {
+      "subject": "creencias populares",
+      "predicate": "incluyen",
+      "object": "magia"
+    },
+    {
+      "subject": "categorías",
+      "predicate": "incluyen",
+      "object": "normal"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "opera en",
+      "object": "metafísico"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "por",
+      "object": "ocho meses"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "incluyen",
+      "object": "La invención de Morel"
+    },
+    {
+      "subject": "descripción",
+      "predicate": "divaga en",
+      "object": "recuerdo"
+    },
+    {
+      "subject": "compleja red",
+      "predicate": "de",
+      "object": "relaciones textuales"
+    },
+    {
+      "subject": "códigos particulares",
+      "predicate": "totalmente",
+      "object": "congruentes"
+    },
+    {
+      "subject": "pautas culturales",
+      "predicate": "eligen hechos que representan",
+      "object": "campos de lo normal"
+    },
+    {
+      "subject": "orbe imaginario",
+      "predicate": "acepta",
+      "object": "existencia"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "orden parapsíquico"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "son",
+      "object": "hecho cultural"
+    },
+    {
+      "subject": "distribución espacial",
+      "predicate": "en",
+      "object": "reproducción fotográfica"
+    },
+    {
+      "subject": "Vértigos",
+      "predicate": "reescribe",
+      "object": "milagro"
+    },
+    {
+      "subject": "lo simplemente maravilloso",
+      "predicate": "incluye",
+      "object": "cuento de hadas"
+    },
+    {
+      "subject": "relatos medievales",
+      "predicate": "se producen en",
+      "object": "época"
+    },
+    {
+      "subject": "mundo occidental",
+      "predicate": "ofrece",
+      "object": "historia"
+    },
+    {
+      "subject": "fuentes literarias",
+      "predicate": "incluyen",
+      "object": "historia"
+    },
+    {
+      "subject": "acto azaroso",
+      "predicate": "señalar con",
+      "object": "índice"
+    },
+    {
+      "subject": "paraíso",
+      "predicate": "incluye",
+      "object": "alusión"
+    },
+    {
+      "subject": "alusión",
+      "predicate": "está en boca del",
+      "object": "ángel"
+    },
+    {
+      "subject": "suspicacias",
+      "predicate": "de",
+      "object": "José Arcadio Buendía"
+    },
+    {
+      "subject": "elaboración",
+      "predicate": "con",
+      "object": "exageración superlativa"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "olvidan lo que no sea",
+      "object": "azarosa descripción"
+    },
+    {
+      "subject": "específicos",
+      "predicate": "de",
+      "object": "tradiciones literarias"
+    },
+    {
+      "subject": "gente",
+      "predicate": "crea en",
+      "object": "jóvenes"
+    },
+    {
+      "subject": "Virgilio Piñera",
+      "predicate": "muestra",
+      "object": "falta de correlación"
+    },
+    {
+      "subject": "trasvasamientos de tiempos",
+      "predicate": "existen en obras de",
+      "object": "Cortázar"
+    },
+    {
+      "subject": "Barthes",
+      "predicate": "escribió",
+      "object": "S/Z"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "orden natural físico"
+    },
+    {
+      "subject": "gentes",
+      "predicate": "hay",
+      "object": "puesta entre paréntesis"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "suele concluir",
+      "object": "ficciones"
+    },
+    {
+      "subject": "lo maravilloso cristiano",
+      "predicate": "incluye",
+      "object": "milagros de la Virgen"
+    },
+    {
+      "subject": "obra como mímesis",
+      "predicate": "pertenece a",
+      "object": "literatura"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "es",
+      "object": "ejemplo nítido"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "fluya desde",
+      "object": "muerte"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "aparece en",
+      "object": "El comercio"
+    },
+    {
+      "subject": "hombre condenado",
+      "predicate": "elige buscar",
+      "object": "liberación"
+    },
+    {
+      "subject": "laberintos terrestres",
+      "predicate": "aparecen en",
+      "object": "La locomotora"
+    },
+    {
+      "subject": "oportunidades",
+      "predicate": "le ofrecen",
+      "object": "jefe de prisión"
+    },
+    {
+      "subject": "foto",
+      "predicate": "es",
+      "object": "copia"
+    },
+    {
+      "subject": "héroes",
+      "predicate": "de",
+      "object": "códigos particulares"
+    },
+    {
+      "subject": "contraposición",
+      "predicate": "incluye",
+      "object": "normal"
+    },
+    {
+      "subject": "acto azaroso",
+      "predicate": "al abrir",
+      "object": "álbum"
+    },
+    {
+      "subject": "explicación",
+      "predicate": "se destaca en contraste con",
+      "object": "sistema de creencias"
+    },
+    {
+      "subject": "monje",
+      "predicate": "tiene",
+      "object": "vuelta a la tierra"
+    },
+    {
+      "subject": "horas",
+      "predicate": "crecen a la derecha de",
+      "object": "relojes"
+    },
+    {
+      "subject": "regulaciones",
+      "predicate": "rigen",
+      "object": "hechos humanos"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "mundos"
+    },
+    {
+      "subject": "Viaje a la semilla",
+      "predicate": "agrega",
+      "object": "líneas"
+    },
+    {
+      "subject": "puesta entre paréntesis",
+      "predicate": "es total del",
+      "object": "vivir"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "parece dotar a",
+      "object": "narradores"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "usa",
+      "object": "reelaboración libre"
+    },
+    {
+      "subject": "comentarios",
+      "predicate": "inscriben en texto",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "orbe extratextual",
+      "predicate": "subyace a",
+      "object": "lectura"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "unidad del yo"
+    },
+    {
+      "subject": "soluciones",
+      "predicate": "son aportadas por",
+      "object": "relatos"
+    },
+    {
+      "subject": "grupos más avanzados",
+      "predicate": "incluyen",
+      "object": "literarios"
+    },
+    {
+      "subject": "sol",
+      "predicate": "viajaba a",
+      "object": "Occidente"
+    },
+    {
+      "subject": "comentarios",
+      "predicate": "se sostienen en",
+      "object": "creencias populares"
+    },
+    {
+      "subject": "narraciones fantásticas",
+      "predicate": "crean",
+      "object": "categorías"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "opera en",
+      "object": "psíquico"
+    },
+    {
+      "subject": "obra literaria",
+      "predicate": "no implica necesariamente",
+      "object": "huida de la realidad"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "no los busca por",
+      "object": "distribución espacial"
+    },
+    {
+      "subject": "nivel de lo enunciado",
+      "predicate": "agrega",
+      "object": "divergencias"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "incluye",
+      "object": "relaciones comparativas espacio-temporales"
+    },
+    {
+      "subject": "debate",
+      "predicate": "tratan sobre",
+      "object": "legitimidad"
+    },
+    {
+      "subject": "crítica",
+      "predicate": "no basar en supuesta",
+      "object": "correspondencia"
+    },
+    {
+      "subject": "conjunción",
+      "predicate": "incluye",
+      "object": "opuestos"
+    },
+    {
+      "subject": "espectadores",
+      "predicate": "aparecen en",
+      "object": "El álbum"
+    },
+    {
+      "subject": "ideas comunes",
+      "predicate": "incluyen",
+      "object": "tiempo"
+    },
+    {
+      "subject": "grupos más avanzados",
+      "predicate": "cuestionan",
+      "object": "códigos anteriores"
+    },
+    {
+      "subject": "casa",
+      "predicate": "estaba más cerca de",
+      "object": "tierra"
+    },
+    {
+      "subject": "predicados",
+      "predicate": "los determinan",
+      "object": "adjudicación"
+    },
+    {
+      "subject": "recurso poco científico",
+      "predicate": "anula",
+      "object": "cientificidad"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "se complace en incluir en",
+      "object": "relatos"
+    },
+    {
+      "subject": "enfrentamiento",
+      "predicate": "ocurre en",
+      "object": "creencias científicas"
+    },
+    {
+      "subject": "patrones",
+      "predicate": "rigen",
+      "object": "suspicacias"
+    },
+    {
+      "subject": "relaciones",
+      "predicate": "están entre",
+      "object": "niveles"
+    },
+    {
+      "subject": "elección",
+      "predicate": "incluye",
+      "object": "fragmentos"
+    },
+    {
+      "subject": "El álbum",
+      "predicate": "incluye",
+      "object": "gentes"
+    },
+    {
+      "subject": "norma",
+      "predicate": "es admitida por unos en",
+      "object": "ámbito sobrenatural"
+    },
+    {
+      "subject": "monstruosidades",
+      "predicate": "incluyen",
+      "object": "antropofagia"
+    },
+    {
+      "subject": "anormal",
+      "predicate": "opera en",
+      "object": "físico"
+    },
+    {
+      "subject": "fórmulas literarias",
+      "predicate": "presentan hechos a través de",
+      "object": "testimonio divergente"
+    },
+    {
+      "subject": "nivel de la enunciación",
+      "predicate": "agrega",
+      "object": "divergencias"
+    },
+    {
+      "subject": "función",
+      "predicate": "justifican",
+      "object": "acciones"
+    },
+    {
+      "subject": "obra",
+      "predicate": "organiza",
+      "object": "mundo imaginario"
+    },
+    {
+      "subject": "fuentes literarias",
+      "predicate": "incluyen",
+      "object": "Las mil y una noches"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "cada vez se han convertido en",
+      "object": "ambiguos"
+    },
+    {
+      "subject": "verosimilitud",
+      "predicate": "pertenece a",
+      "object": "literatura"
+    },
+    {
+      "subject": "regulaciones",
+      "predicate": "rigen",
+      "object": "hechos divinos"
+    },
+    {
+      "subject": "no problemática",
+      "predicate": "produce",
+      "object": "lo maravilloso"
+    },
+    {
+      "subject": "mundos",
+      "predicate": "ya no es posible funcionar con",
+      "object": "contraposición"
+    },
+    {
+      "subject": "existencia",
+      "predicate": "incluye",
+      "object": "hechos anormales"
+    },
+    {
+      "subject": "pintor",
+      "predicate": "es",
+      "object": "Jacquemart de Hesdin"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "fácilmente localizables en",
+      "object": "tiempo"
+    },
+    {
+      "subject": "asuntos sin importancia",
+      "predicate": "aparecen en",
+      "object": "Alegato contra la bañadera desempotrada"
+    },
+    {
+      "subject": "García Márquez",
+      "predicate": "lo que llama la atención no es que",
+      "object": "gente"
+    },
+    {
+      "subject": "distorsión",
+      "predicate": "lo acercan a",
+      "object": "manejo de prestidigitador"
+    },
+    {
+      "subject": "hechos conflictuales",
+      "predicate": "están presentados a través de",
+      "object": "oyente"
+    },
+    {
+      "subject": "grupos más avanzados",
+      "predicate": "incluyen",
+      "object": "científicos"
+    },
+    {
+      "subject": "creencias",
+      "predicate": "incluyen",
+      "object": "saber científico"
+    },
+    {
+      "subject": "motivo de creencias contrarias",
+      "predicate": "existe en",
+      "object": "grupos culturales"
+    },
+    {
+      "subject": "secuencia temporal",
+      "predicate": "de",
+      "object": "acontecimientos registrados"
+    },
+    {
+      "subject": "Vértigos",
+      "predicate": "incluye alusión a",
+      "object": "pintor"
+    },
+    {
+      "subject": "orden",
+      "predicate": "no está regido por",
+      "object": "ley"
+    },
+    {
+      "subject": "máxima importancia",
+      "predicate": "pierde",
+      "object": "condición de clasificable"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "escribió",
+      "object": "Vértigos"
+    },
+    {
+      "subject": "Vértigos",
+      "predicate": "incluye",
+      "object": "leyenda"
+    },
+    {
+      "subject": "falta de correlación",
+      "predicate": "está en",
+      "object": "convenciones admitidas"
+    },
+    {
+      "subject": "obra literaria",
+      "predicate": "crea",
+      "object": "código sociocultural"
+    },
+    {
+      "subject": "manejo contrastado",
+      "predicate": "incluye",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "códigos culturales",
+      "predicate": "determinan",
+      "object": "vida de los hombres"
+    },
+    {
+      "subject": "mago",
+      "predicate": "sueñe",
+      "object": "soñado"
+    },
+    {
+      "subject": "relaciones extratextuales",
+      "predicate": "con",
+      "object": "materiales"
+    },
+    {
+      "subject": "milagro",
+      "predicate": "incluye",
+      "object": "monje"
+    },
+    {
+      "subject": "Anderson Imbert",
+      "predicate": "agrega",
+      "object": "refuerzo"
+    },
+    {
+      "subject": "Viaje a la semilla",
+      "predicate": "incluye",
+      "object": "tradiciones literarias"
+    },
+    {
+      "subject": "historia",
+      "predicate": "del",
+      "object": "judío errante"
+    },
+    {
+      "subject": "sistema de creencias",
+      "predicate": "pertenece a",
+      "object": "lector implícito"
+    },
+    {
+      "subject": "mundo imaginario",
+      "predicate": "será leída contrastando con",
+      "object": "lugar y tiempo de la lectura"
+    },
+    {
+      "subject": "convenciones extratextuales",
+      "predicate": "incluidas",
+      "object": "literarias"
+    },
+    {
+      "subject": "obras",
+      "predicate": "incluyen",
+      "object": "comentarios"
+    },
+    {
+      "subject": "testimonio divergente",
+      "predicate": "proviene de",
+      "object": "narradores"
+    },
+    {
+      "subject": "prácticas mágicas",
+      "predicate": "son de",
+      "object": "esclavos africanos"
+    },
+    {
+      "subject": "forma original",
+      "predicate": "de borrarlo en",
+      "object": "desaparición"
+    },
+    {
+      "subject": "utilización",
+      "predicate": "de",
+      "object": "códigos culturales"
+    },
+    {
+      "subject": "relatora",
+      "predicate": "no los busca por",
+      "object": "importancia"
+    },
+    {
+      "subject": "transformación diacrónica",
+      "predicate": "del",
+      "object": "género"
+    },
+    {
+      "subject": "materiales",
+      "predicate": "de",
+      "object": "código sociocultural"
+    }
+  ],
+  "stats": {
+    "num_entities": 518,
+    "num_edge_types": 276,
+    "num_relations": 546
+  }
+}

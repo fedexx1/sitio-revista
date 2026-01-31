@@ -1,0 +1,1558 @@
+[
+  {
+    "community_id": 0,
+    "size": 46,
+    "members": [
+      {
+        "id": "john_locke",
+        "name": "John Locke"
+      },
+      {
+        "id": "montesquieu",
+        "name": "Charles-Louis Montesquieu"
+      },
+      {
+        "id": "maimonides",
+        "name": "Maimónides"
+      },
+      {
+        "id": "tomas_moro",
+        "name": "Tomás Moro"
+      },
+      {
+        "id": "jose_antonio_maravall",
+        "name": "José Maravall"
+      },
+      {
+        "id": "protagoras",
+        "name": "Protágoras"
+      },
+      {
+        "id": "alcibiades",
+        "name": "Alcibíades"
+      },
+      {
+        "id": "thomas_carlyle",
+        "name": "Thomas Carlyle"
+      },
+      {
+        "id": "rousseau",
+        "name": "Jean-Jacques Rousseau"
+      },
+      {
+        "id": "maquiavelo",
+        "name": "Niccolò Machiavelli"
+      },
+      {
+        "id": "socrates",
+        "name": "Sócrates"
+      },
+      {
+        "id": "spinoza",
+        "name": "Baruch Spinoza"
+      },
+      {
+        "id": "leopoldo_lugones",
+        "name": "Leopoldo Lugones"
+      },
+      {
+        "id": "aristoteles",
+        "name": "Aristóteles"
+      },
+      {
+        "id": "jorge_jinkis",
+        "name": "Jorge Jinkis"
+      },
+      {
+        "id": "kant",
+        "name": "Immanuel Kant"
+      },
+      {
+        "id": "rene_descartes",
+        "name": "René Descartes"
+      },
+      {
+        "id": "william_lecky",
+        "name": "William Lecky"
+      },
+      {
+        "id": "christian_wolff",
+        "name": "Christian Wolff"
+      },
+      {
+        "id": "eusebio_de_cesarea",
+        "name": "de Cesarea Eusebio"
+      },
+      {
+        "id": "hilail_gildin",
+        "name": "Hilail Gildin"
+      },
+      {
+        "id": "tucidides",
+        "name": "Tucídides"
+      },
+      {
+        "id": "george_sabine",
+        "name": "George Sabine"
+      },
+      {
+        "id": "edward_gibbon",
+        "name": "Edward Gibbon"
+      },
+      {
+        "id": "gotthold_lessing",
+        "name": "Gotthold Lessing"
+      },
+      {
+        "id": "homero",
+        "name": "Homero"
+      },
+      {
+        "id": "jean_bodin",
+        "name": "Jean Bodin"
+      },
+      {
+        "id": "averroes",
+        "name": "Averroes"
+      },
+      {
+        "id": "pierre_bayle",
+        "name": "Pierre Bayle"
+      },
+      {
+        "id": "avicena",
+        "name": "Avicena"
+      },
+      {
+        "id": "edmund_burke",
+        "name": "Edmund Burke"
+      },
+      {
+        "id": "thomas_hobbes",
+        "name": "Thomas Hobbes"
+      },
+      {
+        "id": "martin_lutero",
+        "name": "Martín Lutero"
+      },
+      {
+        "id": "parmenides",
+        "name": "de Elea Parménides"
+      },
+      {
+        "id": "ernest_renan",
+        "name": "Joseph Renan"
+      },
+      {
+        "id": "edelstein",
+        "name": "Ludwig Edelstein"
+      },
+      {
+        "id": "xenofon",
+        "name": "Jenofonte"
+      },
+      {
+        "id": "john_donne",
+        "name": "John Donne"
+      },
+      {
+        "id": "leo_strauss",
+        "name": "Leo Strauss"
+      },
+      {
+        "id": "voltaire",
+        "name": "Voltaire"
+      },
+      {
+        "id": "nicolas_condorcet",
+        "name": "Nicolas Condorcet"
+      },
+      {
+        "id": "anaxagoras",
+        "name": "Anaxágoras"
+      },
+      {
+        "id": "grotius",
+        "name": "Hugo Grotius"
+      },
+      {
+        "id": "james_shotwell",
+        "name": "James Shotwell"
+      },
+      {
+        "id": "platon",
+        "name": "Platón"
+      },
+      {
+        "id": "laboulaye",
+        "name": "Édouard Laboulaye"
+      }
+    ]
+  },
+  {
+    "community_id": 1,
+    "size": 44,
+    "members": [
+      {
+        "id": "michel_leiris",
+        "name": "Michel Leiris"
+      },
+      {
+        "id": "luciano_samosata",
+        "name": "de Samósata Luciano"
+      },
+      {
+        "id": "gilbert_dubois",
+        "name": "Claude-Gilbert Dubois"
+      },
+      {
+        "id": "james_joyce",
+        "name": "James Joyce"
+      },
+      {
+        "id": "bocaccio",
+        "name": "Giovanni Boccaccio"
+      },
+      {
+        "id": "petrarca",
+        "name": "Francesco Petrarca"
+      },
+      {
+        "id": "simonides",
+        "name": "de Ceos Simónides"
+      },
+      {
+        "id": "miguel_saenz",
+        "name": "Miguel Sáenz"
+      },
+      {
+        "id": "gunter_grass",
+        "name": "Günter Grass"
+      },
+      {
+        "id": "du_bellay",
+        "name": "Joachim Du Bellay"
+      },
+      {
+        "id": "montaigne",
+        "name": "Michel Montaigne"
+      },
+      {
+        "id": "ciceron",
+        "name": "Marco Cicerón"
+      },
+      {
+        "id": "bajtin",
+        "name": "Mijaíl Bajtín"
+      },
+      {
+        "id": "bosco",
+        "name": "Hieronymus Bosch"
+      },
+      {
+        "id": "eduardo_gruner",
+        "name": "Eduardo Grüner"
+      },
+      {
+        "id": "ts_eliot",
+        "name": "T. Eliot"
+      },
+      {
+        "id": "louis_ferdinand_celine",
+        "name": "Louis-Ferdinand Céline"
+      },
+      {
+        "id": "romero_martinez",
+        "name": "Miguel Romero Martínez"
+      },
+      {
+        "id": "friedrich_nietzsche",
+        "name": "Friedrich Nietzsche"
+      },
+      {
+        "id": "de_dieguez",
+        "name": "Manuel Diéguez"
+      },
+      {
+        "id": "william_faulkner",
+        "name": "William Faulkner"
+      },
+      {
+        "id": "soren_kierkegaard",
+        "name": "Søren Kierkegaard"
+      },
+      {
+        "id": "quintiliano",
+        "name": "Marco Quintiliano"
+      },
+      {
+        "id": "erich_auerbach",
+        "name": "Erich Auerbach"
+      },
+      {
+        "id": "arcimboldo",
+        "name": "Giuseppe Arcimboldo"
+      },
+      {
+        "id": "maurice_blanchot",
+        "name": "Maurice Blanchot"
+      },
+      {
+        "id": "simmias",
+        "name": "de Tebas Simmias"
+      },
+      {
+        "id": "fermat",
+        "name": "Pierre Fermat"
+      },
+      {
+        "id": "ernst_curtius",
+        "name": "Ernst Curtius"
+      },
+      {
+        "id": "maurits_escher",
+        "name": "Maurits Escher"
+      },
+      {
+        "id": "harold_bloom",
+        "name": "Harold Bloom"
+      },
+      {
+        "id": "nicolas_copernico",
+        "name": "Nicolás Copérnico"
+      },
+      {
+        "id": "hermes_trismegisto",
+        "name": "Trismegisto Hermes"
+      },
+      {
+        "id": "della_mirandola",
+        "name": "Giovanni Pico della Mirandola"
+      },
+      {
+        "id": "horacio",
+        "name": "Quinto Horacio"
+      },
+      {
+        "id": "pierre_ronsard",
+        "name": "Pierre Ronsard"
+      },
+      {
+        "id": "edgar_allan_poe",
+        "name": "Edgar Poe"
+      },
+      {
+        "id": "spitzer",
+        "name": "Leo Spitzer"
+      },
+      {
+        "id": "rabelais",
+        "name": "François Rabelais"
+      },
+      {
+        "id": "andres_vesalio",
+        "name": "Andrés Vesalio"
+      },
+      {
+        "id": "martin_heidegger",
+        "name": "Martin Heidegger"
+      },
+      {
+        "id": "merleau_ponty",
+        "name": "Maurice Merleau-Ponty"
+      },
+      {
+        "id": "miguel_d_ors",
+        "name": "Miguel d'Ors"
+      },
+      {
+        "id": "kafka",
+        "name": "Franz Kafka"
+      }
+    ]
+  },
+  {
+    "community_id": 2,
+    "size": 31,
+    "members": [
+      {
+        "id": "john_milton",
+        "name": "John Milton"
+      },
+      {
+        "id": "ezra_pound",
+        "name": "Ezra Pound"
+      },
+      {
+        "id": "schleiermacher",
+        "name": "Friedrich Schleiermacher"
+      },
+      {
+        "id": "valery_larbaud",
+        "name": "Valery Larbaud"
+      },
+      {
+        "id": "edward_said",
+        "name": "Edward Said"
+      },
+      {
+        "id": "beatriz_castillo",
+        "name": "beatriz_castillo"
+      },
+      {
+        "id": "stefan_george",
+        "name": "Stefan George"
+      },
+      {
+        "id": "august_schlegel",
+        "name": "August Schlegel"
+      },
+      {
+        "id": "esteban_echeverria",
+        "name": "Esteban Echeverría"
+      },
+      {
+        "id": "armand_robin",
+        "name": "Armand Robin"
+      },
+      {
+        "id": "gerard_nerval",
+        "name": "Gérard Nerval"
+      },
+      {
+        "id": "gaston_bachelard",
+        "name": "Gaston Bachelard"
+      },
+      {
+        "id": "luis_gusman",
+        "name": "Luis Gusmán"
+      },
+      {
+        "id": "pieter_hooft",
+        "name": "Pieter Hooft"
+      },
+      {
+        "id": "mallarme",
+        "name": "Stéphane Mallarmé"
+      },
+      {
+        "id": "wilhelm_von_humboldt",
+        "name": "Wilhelm Humboldt"
+      },
+      {
+        "id": "cervantes",
+        "name": "Miguel Cervantes"
+      },
+      {
+        "id": "holderlin",
+        "name": "Johann Hölderlin"
+      },
+      {
+        "id": "walter_benjamin",
+        "name": "Walter Benjamin"
+      },
+      {
+        "id": "andre_gide",
+        "name": "André Gide"
+      },
+      {
+        "id": "leonard_forster",
+        "name": "Leonard Forster"
+      },
+      {
+        "id": "paul_celan",
+        "name": "Paul Celan"
+      },
+      {
+        "id": "novalis",
+        "name": "Novalis"
+      },
+      {
+        "id": "johann_herder",
+        "name": "Johann Herder"
+      },
+      {
+        "id": "rilke",
+        "name": "Rainer Rilke"
+      },
+      {
+        "id": "franz_rosenzweig",
+        "name": "Franz Rosenzweig"
+      },
+      {
+        "id": "antoine_berman",
+        "name": "Antoine Berman"
+      },
+      {
+        "id": "henri_meschonnic",
+        "name": "Henri Meschonnic"
+      },
+      {
+        "id": "goethe",
+        "name": "Johann Goethe"
+      },
+      {
+        "id": "samuel_beckett",
+        "name": "Samuel Beckett"
+      },
+      {
+        "id": "george_steiner",
+        "name": "George Steiner"
+      }
+    ]
+  },
+  {
+    "community_id": 3,
+    "size": 44,
+    "members": [
+      {
+        "id": "antonioni",
+        "name": "Michelangelo Antonioni"
+      },
+      {
+        "id": "sergei_eisenstein",
+        "name": "Sergei Eisenstein"
+      },
+      {
+        "id": "orson_welles",
+        "name": "Orson Welles"
+      },
+      {
+        "id": "tarkovsky",
+        "name": "Andrei Tarkovsky"
+      },
+      {
+        "id": "ralph_goings",
+        "name": "Ralph Goings"
+      },
+      {
+        "id": "dino_buzzati",
+        "name": "Dino Buzzati"
+      },
+      {
+        "id": "pascal_bonitzer",
+        "name": "Pascal Bonitzer"
+      },
+      {
+        "id": "oscar_masotta",
+        "name": "Óscar Masotta"
+      },
+      {
+        "id": "erwin_panofsky",
+        "name": "Erwin Panofsky"
+      },
+      {
+        "id": "fritz_lang",
+        "name": "Fritz Lang"
+      },
+      {
+        "id": "adolfo_aristarain",
+        "name": "Adolfo Aristarain"
+      },
+      {
+        "id": "jean_pierre_oudart",
+        "name": "Jean-Pierre Oudart"
+      },
+      {
+        "id": "andrzej_wajda",
+        "name": "Andrzej Wajda"
+      },
+      {
+        "id": "monory",
+        "name": "Jacques Monory"
+      },
+      {
+        "id": "velazquez",
+        "name": "Diego Velázquez"
+      },
+      {
+        "id": "carl_dreyer",
+        "name": "Carl Dreyer"
+      },
+      {
+        "id": "king_vidor",
+        "name": "King Vidor"
+      },
+      {
+        "id": "jean_luc_godard",
+        "name": "Jean-Luc Godard"
+      },
+      {
+        "id": "valerio_adami",
+        "name": "Valerio Adami"
+      },
+      {
+        "id": "mizoguchi",
+        "name": "Kenji Mizoguchi"
+      },
+      {
+        "id": "luis_bunuel",
+        "name": "Luis Buñuel"
+      },
+      {
+        "id": "john_cassavetes",
+        "name": "John Cassavetes"
+      },
+      {
+        "id": "andre_bazin",
+        "name": "André Bazin"
+      },
+      {
+        "id": "avedon",
+        "name": "Richard Avedon"
+      },
+      {
+        "id": "gilles_deleuze",
+        "name": "Gilles Deleuze"
+      },
+      {
+        "id": "alain_resnais",
+        "name": "Alain Resnais"
+      },
+      {
+        "id": "louis_althusser",
+        "name": "Louis Althusser"
+      },
+      {
+        "id": "francois_truffaut",
+        "name": "François Truffaut"
+      },
+      {
+        "id": "straub",
+        "name": "Jean-Marie Straub"
+      },
+      {
+        "id": "alfred_hitchcock",
+        "name": "Alfred Hitchcock"
+      },
+      {
+        "id": "antonello_da_messina",
+        "name": "da Messina Antonello"
+      },
+      {
+        "id": "bacon",
+        "name": "Francis Bacon"
+      },
+      {
+        "id": "mario_levin",
+        "name": "Mario Levin"
+      },
+      {
+        "id": "duras",
+        "name": "Marguerite Duras"
+      },
+      {
+        "id": "claire_parnet",
+        "name": "Claire Parnet"
+      },
+      {
+        "id": "felipeiv",
+        "name": "IV Felipe"
+      },
+      {
+        "id": "jean_eustache",
+        "name": "Jean Eustache"
+      },
+      {
+        "id": "robert_bresson",
+        "name": "Robert Bresson"
+      },
+      {
+        "id": "lacan",
+        "name": "Jacques Lacan"
+      },
+      {
+        "id": "carlos_saura",
+        "name": "Carlos Saura"
+      },
+      {
+        "id": "helmut_newton",
+        "name": "Helmut Newton"
+      },
+      {
+        "id": "alex_barbier",
+        "name": "Alex Barbier"
+      },
+      {
+        "id": "durero",
+        "name": "Alberto Durero"
+      },
+      {
+        "id": "cremonini",
+        "name": "Leonardo Cremonini"
+      }
+    ]
+  },
+  {
+    "community_id": 4,
+    "size": 5,
+    "members": [
+      {
+        "id": "michel_foucault",
+        "name": "Michel Foucault"
+      },
+      {
+        "id": "silvina_ocampo",
+        "name": "Silvina Ocampo"
+      },
+      {
+        "id": "roland_barthes",
+        "name": "Roland Barthes"
+      },
+      {
+        "id": "henry_james",
+        "name": "Henry James"
+      },
+      {
+        "id": "enrique_pezzoni",
+        "name": "Enrique Pezzoni"
+      }
+    ]
+  },
+  {
+    "community_id": 5,
+    "size": 16,
+    "members": [
+      {
+        "id": "cabrera_infante",
+        "name": "Guillermo Cabrera Infante"
+      },
+      {
+        "id": "emir_rodriguez_monegal",
+        "name": "Emir Rodríguez Monegal"
+      },
+      {
+        "id": "robert_montgomery",
+        "name": "Robert Montgomery"
+      },
+      {
+        "id": "luis_chitarroni",
+        "name": "Luis Chitarroni"
+      },
+      {
+        "id": "ken_russell",
+        "name": "Ken Russell"
+      },
+      {
+        "id": "severo_sarduy",
+        "name": "Severo Sarduy"
+      },
+      {
+        "id": "joseph_conrad",
+        "name": "Joseph Conrad"
+      },
+      {
+        "id": "marcel_duchamp",
+        "name": "Marcel Duchamp"
+      },
+      {
+        "id": "jose_donoso",
+        "name": "José Donoso"
+      },
+      {
+        "id": "shakespeare",
+        "name": "William Shakespeare"
+      },
+      {
+        "id": "vladimir_nabokov",
+        "name": "Vladimir Nabokov"
+      },
+      {
+        "id": "laurence_sterne",
+        "name": "Laurence Sterne"
+      },
+      {
+        "id": "jose_marti",
+        "name": "José Martí"
+      },
+      {
+        "id": "juan_goytisolo",
+        "name": "Juan Goytisolo"
+      },
+      {
+        "id": "alfred_korzybski",
+        "name": "Alfred Korzybski"
+      },
+      {
+        "id": "jose_valverde",
+        "name": "José Valverde"
+      }
+    ]
+  },
+  {
+    "community_id": 6,
+    "size": 41,
+    "members": [
+      {
+        "id": "anderson_imbert",
+        "name": "Enrique Anderson Imbert"
+      },
+      {
+        "id": "plinio",
+        "name": "el Viejo Plinio"
+      },
+      {
+        "id": "klossowski",
+        "name": "Pierre Klossowski"
+      },
+      {
+        "id": "georges_bataille",
+        "name": "Georges Bataille"
+      },
+      {
+        "id": "todorov",
+        "name": "Tzvetan Todorov"
+      },
+      {
+        "id": "godofredo_viterbo",
+        "name": "de Viterbo Godofredo"
+      },
+      {
+        "id": "juan_garcia_ponce",
+        "name": "Juan García Ponce"
+      },
+      {
+        "id": "jonathan_swift",
+        "name": "Jonathan Swift"
+      },
+      {
+        "id": "bioy_casares",
+        "name": "Adolfo Bioy Casares"
+      },
+      {
+        "id": "henry_newman",
+        "name": "John Newman"
+      },
+      {
+        "id": "freud",
+        "name": "Sigmund Freud"
+      },
+      {
+        "id": "marcel_proust",
+        "name": "Marcel Proust"
+      },
+      {
+        "id": "roberto_echavarren",
+        "name": "Roberto Echavarren"
+      },
+      {
+        "id": "virgilio_piniera",
+        "name": "Virgilio Piñera"
+      },
+      {
+        "id": "theophile_gautier",
+        "name": "Théophile Gautier"
+      },
+      {
+        "id": "felisberto_hernandez",
+        "name": "Felisberto Hernández"
+      },
+      {
+        "id": "gilbert_ryle",
+        "name": "Gilbert Ryle"
+      },
+      {
+        "id": "zenon",
+        "name": "de Elea Zenón"
+      },
+      {
+        "id": "zaratustra",
+        "name": "Zaratustra"
+      },
+      {
+        "id": "jacquemart_de_hesdin",
+        "name": "Jacquemart Hesdin"
+      },
+      {
+        "id": "alejo_carpentier",
+        "name": "Alejo Carpentier"
+      },
+      {
+        "id": "witold_gombrowicz",
+        "name": "Witold Gombrowicz"
+      },
+      {
+        "id": "garcia_marquez",
+        "name": "Gabriel García Márquez"
+      },
+      {
+        "id": "robert_musil",
+        "name": "Robert Musil"
+      },
+      {
+        "id": "borges",
+        "name": "Jorge Borges"
+      },
+      {
+        "id": "pedro_alvarado",
+        "name": "Pedro Alvarado"
+      },
+      {
+        "id": "luis_thonis",
+        "name": "Luis Thonis"
+      },
+      {
+        "id": "manuel_duran",
+        "name": "Manuel Durán"
+      },
+      {
+        "id": "george_sale",
+        "name": "George Sale"
+      },
+      {
+        "id": "cecilia_de_benedetti",
+        "name": "Cecilia Benedit de Debenedetti"
+      },
+      {
+        "id": "ciro_grande",
+        "name": "II Ciro"
+      },
+      {
+        "id": "ana_barrenechea",
+        "name": "Ana Barrenechea"
+      },
+      {
+        "id": "alfonso_sabio",
+        "name": "X Alfonso"
+      },
+      {
+        "id": "mahoma",
+        "name": "Mahoma"
+      },
+      {
+        "id": "ernesto_sabato",
+        "name": "Ernesto Sabato"
+      },
+      {
+        "id": "macedonio_fernandez",
+        "name": "Macedonio Fernández"
+      },
+      {
+        "id": "julio_cesar",
+        "name": "Julio César"
+      },
+      {
+        "id": "edmund_husserl",
+        "name": "Edmund Husserl"
+      },
+      {
+        "id": "henri_bergson",
+        "name": "Henri Bergson"
+      },
+      {
+        "id": "bellemin_noel",
+        "name": "Jean Bellemin-Noël"
+      },
+      {
+        "id": "julio_cortazar",
+        "name": "Julio Cortázar"
+      }
+    ]
+  },
+  {
+    "community_id": 7,
+    "size": 130,
+    "members": [
+      {
+        "id": "ramon_alcalde",
+        "name": "Ramón Alcalde"
+      },
+      {
+        "id": "ronald_reagan",
+        "name": "Ronald Reagan"
+      },
+      {
+        "id": "alberto_gerchunoff",
+        "name": "Alberto Gerchunoff"
+      },
+      {
+        "id": "edmond_goncourt jules_goncourt",
+        "name": "edmond_goncourt jules_goncourt"
+      },
+      {
+        "id": "james_rothschild",
+        "name": "James Rothschild"
+      },
+      {
+        "id": "emile_zola",
+        "name": "Émile Zola"
+      },
+      {
+        "id": "jules_isaac",
+        "name": "Jules Isaac"
+      },
+      {
+        "id": "san_jorge",
+        "name": "San Jorge"
+      },
+      {
+        "id": "san_agustin",
+        "name": "de Hipona Agustín"
+      },
+      {
+        "id": "jose_uriburu",
+        "name": "José Uriburu"
+      },
+      {
+        "id": "bonnieres",
+        "name": "Robert Bonnières"
+      },
+      {
+        "id": "san_juan_persona",
+        "name": "San Juan"
+      },
+      {
+        "id": "jean_martin_charcot",
+        "name": "Jean-Martin Charcot"
+      },
+      {
+        "id": "paul_verlaine",
+        "name": "Paul Verlaine"
+      },
+      {
+        "id": "moses_hadas",
+        "name": "Moses Hadas"
+      },
+      {
+        "id": "poncio_pilatos",
+        "name": "Poncio Pilato"
+      },
+      {
+        "id": "hugo_wast",
+        "name": "Hugo Wast"
+      },
+      {
+        "id": "alfred_dreyfus",
+        "name": "Alfred Dreyfus"
+      },
+      {
+        "id": "dante_alighieri",
+        "name": "Dante Alighieri"
+      },
+      {
+        "id": "alejandroii",
+        "name": "II Alejandro"
+      },
+      {
+        "id": "fiodor_dostoyevski",
+        "name": "Fiódor Dostoyevski"
+      },
+      {
+        "id": "jean_paul_sartre",
+        "name": "Jean-Paul Sartre"
+      },
+      {
+        "id": "jules_michelet",
+        "name": "Jules Michelet"
+      },
+      {
+        "id": "edouard_drumont",
+        "name": "Édouard Drumont"
+      },
+      {
+        "id": "san_pablo_persona",
+        "name": "de Tarso Pablo"
+      },
+      {
+        "id": "victor_manuel2",
+        "name": "II Víctor Manuel"
+      },
+      {
+        "id": "adam_smith",
+        "name": "Adam Smith"
+      },
+      {
+        "id": "geoffroy_saint_hilaire",
+        "name": "Isidore Geoffroy Saint-Hilaire"
+      },
+      {
+        "id": "chaucer",
+        "name": "Geoffrey Chaucer"
+      },
+      {
+        "id": "jose_bianco",
+        "name": "José Bianco"
+      },
+      {
+        "id": "balzac",
+        "name": "Honoré Balzac"
+      },
+      {
+        "id": "san_pedro_persona",
+        "name": "San Pedro"
+      },
+      {
+        "id": "creso",
+        "name": "Creso"
+      },
+      {
+        "id": "horangel",
+        "name": "Horacio Tirigall"
+      },
+      {
+        "id": "francois_zola",
+        "name": "François Zola"
+      },
+      {
+        "id": "arthur_meyer",
+        "name": "Arthur Meyer"
+      },
+      {
+        "id": "adolphe_cremieux",
+        "name": "Adolphe Crémieux"
+      },
+      {
+        "id": "george_gilder",
+        "name": "George Gilder"
+      },
+      {
+        "id": "plauto",
+        "name": "Plauto"
+      },
+      {
+        "id": "robert_misrahi",
+        "name": "Robert Misrahi"
+      },
+      {
+        "id": "chaim_weizmann",
+        "name": "Chaim Weizmann"
+      },
+      {
+        "id": "hubert_colleye",
+        "name": "Hubert Colleye"
+      },
+      {
+        "id": "uzanne",
+        "name": "Octave Uzanne"
+      },
+      {
+        "id": "otto_von_bismarck",
+        "name": "Otto Bismarck"
+      },
+      {
+        "id": "leon_bloy",
+        "name": "Léon Bloy"
+      },
+      {
+        "id": "maupassant",
+        "name": "Guy Maupassant"
+      },
+      {
+        "id": "paulo_iv",
+        "name": "IV Paulo"
+      },
+      {
+        "id": "herodias",
+        "name": "Herodías"
+      },
+      {
+        "id": "federico_barbarroja",
+        "name": "I Federico"
+      },
+      {
+        "id": "johann_lavater",
+        "name": "Johann Lavater"
+      },
+      {
+        "id": "mauricio_hirsch",
+        "name": "Mauricio Hirsch"
+      },
+      {
+        "id": "eugene_bontoux",
+        "name": "Eugène Bontoux"
+      },
+      {
+        "id": "karl_marx",
+        "name": "Karl Marx"
+      },
+      {
+        "id": "georges_bernanos",
+        "name": "Georges Bernanos"
+      },
+      {
+        "id": "jacob_brafman",
+        "name": "Jacob Brafman"
+      },
+      {
+        "id": "theodor_herzl",
+        "name": "Theodor Herzl"
+      },
+      {
+        "id": "coronel_henry",
+        "name": "Hubert-Joseph Henry"
+      },
+      {
+        "id": "charles_journet",
+        "name": "Charles Journet"
+      },
+      {
+        "id": "pascal",
+        "name": "Blaise Pascal"
+      },
+      {
+        "id": "silvina_bullrich",
+        "name": "Silvina Bullrich"
+      },
+      {
+        "id": "cecile_delhorbe",
+        "name": "Cécile Delhorbe"
+      },
+      {
+        "id": "carlos_moyano_llerena",
+        "name": "Carlos Moyano Llerena"
+      },
+      {
+        "id": "melville",
+        "name": "Herman Melville"
+      },
+      {
+        "id": "joan_miro",
+        "name": "Joan Miró"
+      },
+      {
+        "id": "hippolyte_taine",
+        "name": "Hippolyte Taine"
+      },
+      {
+        "id": "morris_rosenfeld",
+        "name": "Morris Rosenfeld"
+      },
+      {
+        "id": "paul_bourget",
+        "name": "Paul Bourget"
+      },
+      {
+        "id": "isaac_pereire",
+        "name": "Isaac Pereire"
+      },
+      {
+        "id": "joseph_bollery",
+        "name": "Joseph Bollery"
+      },
+      {
+        "id": "ptolomeo",
+        "name": "I Ptolomeo"
+      },
+      {
+        "id": "jesus",
+        "name": "de Nazaret Jesús"
+      },
+      {
+        "id": "ernest_hello",
+        "name": "Ernest Hello"
+      },
+      {
+        "id": "felipe_augusto",
+        "name": "II Felipe"
+      },
+      {
+        "id": "esterhazy",
+        "name": "Ferdinand Esterhazy"
+      },
+      {
+        "id": "champfleury",
+        "name": "Jules Champfleury"
+      },
+      {
+        "id": "fournel",
+        "name": "Victor Fournel"
+      },
+      {
+        "id": "la_fontaine",
+        "name": "Jean La Fontaine"
+      },
+      {
+        "id": "edmond_goncourt",
+        "name": "Edmond Goncourt"
+      },
+      {
+        "id": "sainte_beuve",
+        "name": "Charles Sainte-Beuve"
+      },
+      {
+        "id": "santa_brigida",
+        "name": "de Suecia Brígida"
+      },
+      {
+        "id": "george_eliot",
+        "name": "George Eliot"
+      },
+      {
+        "id": "platelle",
+        "name": "Henri Platelle"
+      },
+      {
+        "id": "gustave_flaubert",
+        "name": "Gustave Flaubert"
+      },
+      {
+        "id": "huysmans",
+        "name": "Joris-Karl Huysmans"
+      },
+      {
+        "id": "juarez_celman",
+        "name": "Miguel Juárez Celman"
+      },
+      {
+        "id": "emile_pereire",
+        "name": "Émile Pereire"
+      },
+      {
+        "id": "bernard_lazare",
+        "name": "Bernard Lazare"
+      },
+      {
+        "id": "scholl",
+        "name": "Aurélien Scholl"
+      },
+      {
+        "id": "leon_xiii",
+        "name": "XIII León"
+      },
+      {
+        "id": "julian_martel",
+        "name": "Julián Martel"
+      },
+      {
+        "id": "san_jose",
+        "name": "San José"
+      },
+      {
+        "id": "san_bernardo",
+        "name": "de Claraval Bernardo"
+      },
+      {
+        "id": "louis_blanc",
+        "name": "Louis Blanc"
+      },
+      {
+        "id": "juan_alemann",
+        "name": "Juan Alemann"
+      },
+      {
+        "id": "raissa_umansof",
+        "name": "Raïssa Oumançoff"
+      },
+      {
+        "id": "anatole_france",
+        "name": "Anatole France"
+      },
+      {
+        "id": "august_rohling",
+        "name": "August Rohling"
+      },
+      {
+        "id": "adolf_stoecker",
+        "name": "Adolf Stoecker"
+      },
+      {
+        "id": "mussolini",
+        "name": "Benito Mussolini"
+      },
+      {
+        "id": "san_lucas",
+        "name": "San Lucas"
+      },
+      {
+        "id": "jules_goncourt",
+        "name": "Jules Goncourt"
+      },
+      {
+        "id": "jeanne_molbech",
+        "name": "Jeanne Molbech"
+      },
+      {
+        "id": "jacques_maritain",
+        "name": "Jacques Maritain"
+      },
+      {
+        "id": "george_sand",
+        "name": "George Sand"
+      },
+      {
+        "id": "edmond_rothschild",
+        "name": "Edmond Rothschild"
+      },
+      {
+        "id": "midas",
+        "name": "Midas"
+      },
+      {
+        "id": "albert_beguin",
+        "name": "Albert Béguin"
+      },
+      {
+        "id": "gustav_janouch",
+        "name": "Gustav Janouch"
+      },
+      {
+        "id": "rf_byrnes",
+        "name": "Robert Francis Byrnes"
+      },
+      {
+        "id": "adolf_hitler",
+        "name": "Adolf Hitler"
+      },
+      {
+        "id": "charles_peguy",
+        "name": "Charles Péguy"
+      },
+      {
+        "id": "agustin_justo",
+        "name": "Agustín Justo"
+      },
+      {
+        "id": "alphonse_daudet",
+        "name": "Alphonse Daudet"
+      },
+      {
+        "id": "adolphe_thiers",
+        "name": "Adolphe Thiers"
+      },
+      {
+        "id": "hugo_savino",
+        "name": "Hugo Savino"
+      },
+      {
+        "id": "stendhal",
+        "name": "Stendhal"
+      },
+      {
+        "id": "walter_scott",
+        "name": "Walter Scott"
+      },
+      {
+        "id": "charles_dickens",
+        "name": "Charles Dickens"
+      },
+      {
+        "id": "antioco",
+        "name": "IV Antíoco"
+      },
+      {
+        "id": "ismar_elbogen",
+        "name": "Ismar Elbogen"
+      },
+      {
+        "id": "ludovico_halevy",
+        "name": "Ludovic Halévy"
+      },
+      {
+        "id": "lev_urusof",
+        "name": "Lev Urusov"
+      },
+      {
+        "id": "san_francisco_asis",
+        "name": "de Asís Francisco"
+      },
+      {
+        "id": "franz_bopp",
+        "name": "Franz Bopp"
+      },
+      {
+        "id": "claretie",
+        "name": "Jules Claretie"
+      },
+      {
+        "id": "marcial",
+        "name": "Marco Marcial"
+      },
+      {
+        "id": "charles_darwin",
+        "name": "Charles Darwin"
+      },
+      {
+        "id": "stanislas_fumet",
+        "name": "Stanislas Fumet"
+      },
+      {
+        "id": "marie_joseph_lory",
+        "name": "Marie-Joseph Lory"
+      },
+      {
+        "id": "geza_onody",
+        "name": "Géza Onody"
+      }
+    ]
+  },
+  {
+    "community_id": 8,
+    "size": 16,
+    "members": [
+      {
+        "id": "paul_valery",
+        "name": "Ambroise Valéry"
+      },
+      {
+        "id": "jose_maria_heredia",
+        "name": "José Heredia"
+      },
+      {
+        "id": "juan_valera",
+        "name": "Juan Valera"
+      },
+      {
+        "id": "estrada_cabrera",
+        "name": "Manuel Estrada Cabrera"
+      },
+      {
+        "id": "sylvia_molloy",
+        "name": "Sylvia Molloy"
+      },
+      {
+        "id": "lezama_lima",
+        "name": "José Lezama Lima"
+      },
+      {
+        "id": "pedro_salinas",
+        "name": "Pedro Salinas"
+      },
+      {
+        "id": "octavio_paz",
+        "name": "Octavio Paz"
+      },
+      {
+        "id": "cornelio_agrippa",
+        "name": "Heinrich Agrippa"
+      },
+      {
+        "id": "da_vinci",
+        "name": "Leonardo Vinci"
+      },
+      {
+        "id": "baudelaire",
+        "name": "Charles Baudelaire"
+      },
+      {
+        "id": "henriquez_urenia",
+        "name": "Pedro Henríquez Ureña"
+      },
+      {
+        "id": "ruben_dario",
+        "name": "Rubén Darío"
+      },
+      {
+        "id": "victor_hugo",
+        "name": "Victor Hugo"
+      },
+      {
+        "id": "felix_guattari",
+        "name": "Félix Guattari"
+      },
+      {
+        "id": "jose_joaquin_olmedo",
+        "name": "José Olmedo"
+      }
+    ]
+  },
+  {
+    "community_id": 9,
+    "size": 1,
+    "members": [
+      {
+        "id": "omar_borre",
+        "name": "omar_borre"
+      }
+    ]
+  }
+]

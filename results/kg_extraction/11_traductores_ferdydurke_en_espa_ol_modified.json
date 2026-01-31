@@ -1,0 +1,392 @@
+{
+  "source_file": "11_Los traductores_Ferdydurke en español.txt",
+  "text_id": "11_traductores_ferdydurke_en_espa_ol",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:20.009266",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 4713,
+  "entities": [
+    "palabras polacas",
+    "martes",
+    "Prefacio",
+    "podermiento",
+    "español",
+    "madre",
+    "tial",
+    "traducción",
+    "piernal",
+    "hija",
+    "palabra en bruto",
+    "infantilización",
+    "lengua",
+    "primera mano",
+    "alba",
+    "invención",
+    "pacientes buscadores del verbo",
+    "palabras",
+    "lectura",
+    "retraducción",
+    "propiedad idiomática",
+    "traductores",
+    "cara",
+    "locuciones",
+    "lenguaje",
+    "polaca",
+    "madrugada",
+    "culeito",
+    "género",
+    "española",
+    "título",
+    "protestas",
+    "frase",
+    "obra",
+    "técnica",
+    "autor",
+    "ingusto",
+    "barbarismo",
+    "dieciséis años",
+    "cocinal",
+    "narración",
+    "pasajes",
+    "facha",
+    "nopodermiento",
+    "tiobagatela",
+    "hora inanimada",
+    "colaboradores",
+    "sabor arcaico",
+    "versión final",
+    "farra fachal",
+    "academicismo",
+    "noche",
+    "creación",
+    "equivalente",
+    "neologismo",
+    "encantos",
+    "fachalfarra",
+    "muslano",
+    "lector polaco",
+    "purismo idiomáticos",
+    "lector español",
+    "español literario",
+    "idioma",
+    "Ferdydurke",
+    "lectores",
+    "polaco",
+    "treinta"
+  ],
+  "edges": [
+    "son autores de",
+    "es",
+    "gusta más de",
+    "presidió",
+    "crearon",
+    "colaboraron en",
+    "es creación del",
+    "disfruta",
+    "podrían desconcertar a",
+    "está en",
+    "era medio",
+    "presentó",
+    "es usada en",
+    "significa",
+    "tiene",
+    "simboliza",
+    "inventó palabras de",
+    "creó",
+    "trabajaron en",
+    "se aparta de",
+    "precede a",
+    "maneja de manera insólita",
+    "ofreció sorpresas a",
+    "propone nueva forma de",
+    "tomaron como norma",
+    "son llaves en",
+    "inventó",
+    "tiene todos los",
+    "no tienen",
+    "podría creer que",
+    "está lejos de",
+    "explica",
+    "se llevó a",
+    "hizo",
+    "existe en",
+    "no tiene"
+  ],
+  "relations": [
+    {
+      "subject": "traductores",
+      "predicate": "crearon",
+      "object": "neologismo"
+    },
+    {
+      "subject": "obra",
+      "predicate": "maneja de manera insólita",
+      "object": "idioma"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "no tienen",
+      "object": "equivalente"
+    },
+    {
+      "subject": "fachalfarra",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "piernal",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "técnica",
+      "predicate": "presidió",
+      "object": "retraducción"
+    },
+    {
+      "subject": "autor",
+      "predicate": "creó",
+      "object": "locuciones"
+    },
+    {
+      "subject": "martes",
+      "predicate": "tiene",
+      "object": "hora inanimada"
+    },
+    {
+      "subject": "culeito",
+      "predicate": "simboliza",
+      "object": "infantilización"
+    },
+    {
+      "subject": "podermiento",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es usada en",
+      "object": "Ferdydurke"
+    },
+    {
+      "subject": "autor",
+      "predicate": "presentó",
+      "object": "primera mano"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "podrían desconcertar a",
+      "object": "lectores"
+    },
+    {
+      "subject": "noche",
+      "predicate": "precede a",
+      "object": "madrugada"
+    },
+    {
+      "subject": "cocinal",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "obra",
+      "predicate": "ofreció sorpresas a",
+      "object": "lector polaco"
+    },
+    {
+      "subject": "nopodermiento",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "pasajes",
+      "predicate": "no tienen",
+      "object": "sabor arcaico"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "propone nueva forma de",
+      "object": "lectura"
+    },
+    {
+      "subject": "lector español",
+      "predicate": "podría creer que",
+      "object": "Ferdydurke"
+    },
+    {
+      "subject": "ingusto",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "traductores",
+      "predicate": "crearon",
+      "object": "barbarismo"
+    },
+    {
+      "subject": "palabra en bruto",
+      "predicate": "era medio",
+      "object": "polaca"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "está lejos de",
+      "object": "purismo idiomáticos"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "está en",
+      "object": "español"
+    },
+    {
+      "subject": "autor",
+      "predicate": "inventó palabras de",
+      "object": "palabras polacas"
+    },
+    {
+      "subject": "Prefacio",
+      "predicate": "explica",
+      "object": "traducción"
+    },
+    {
+      "subject": "palabra en bruto",
+      "predicate": "era medio",
+      "object": "española"
+    },
+    {
+      "subject": "muslano",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "traductores",
+      "predicate": "tomaron como norma",
+      "object": "español literario"
+    },
+    {
+      "subject": "traductores",
+      "predicate": "son autores de",
+      "object": "Ferdydurke"
+    },
+    {
+      "subject": "facha",
+      "predicate": "significa",
+      "object": "cara"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "está lejos de",
+      "object": "academicismo"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "se aparta de",
+      "object": "idioma"
+    },
+    {
+      "subject": "farra fachal",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "no tiene",
+      "object": "género"
+    },
+    {
+      "subject": "autor",
+      "predicate": "inventó",
+      "object": "palabras"
+    },
+    {
+      "subject": "palabra en bruto",
+      "predicate": "se llevó a",
+      "object": "propiedad idiomática"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "son llaves en",
+      "object": "narración"
+    },
+    {
+      "subject": "noche",
+      "predicate": "precede a",
+      "object": "alba"
+    },
+    {
+      "subject": "técnica",
+      "predicate": "presidió",
+      "object": "versión final"
+    },
+    {
+      "subject": "género",
+      "predicate": "existe en",
+      "object": "polaco"
+    },
+    {
+      "subject": "técnica",
+      "predicate": "presidió",
+      "object": "traducción"
+    },
+    {
+      "subject": "madre",
+      "predicate": "gusta más de",
+      "object": "hija"
+    },
+    {
+      "subject": "título",
+      "predicate": "es",
+      "object": "invención"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "tiene todos los",
+      "object": "género"
+    },
+    {
+      "subject": "tial",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "autor",
+      "predicate": "creó",
+      "object": "título"
+    },
+    {
+      "subject": "tiobagatela",
+      "predicate": "es creación del",
+      "object": "autor"
+    },
+    {
+      "subject": "pacientes buscadores del verbo",
+      "predicate": "colaboraron en",
+      "object": "traducción"
+    },
+    {
+      "subject": "hija",
+      "predicate": "tiene",
+      "object": "encantos"
+    },
+    {
+      "subject": "autor",
+      "predicate": "hizo",
+      "object": "creación"
+    },
+    {
+      "subject": "colaboradores",
+      "predicate": "trabajaron en",
+      "object": "traducción"
+    },
+    {
+      "subject": "madre",
+      "predicate": "disfruta",
+      "object": "encantos"
+    }
+  ],
+  "stats": {
+    "num_entities": 67,
+    "num_edge_types": 36,
+    "num_relations": 54
+  }
+}

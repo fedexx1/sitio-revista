@@ -1,0 +1,526 @@
+{
+  "source_file": "24_Leo Strauss_Escribir entre lineas un arte olvidado.txt",
+  "text_id": "24_Leo Strauss_Escribir entre lineas un arte olvidado",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-12T15:00:18.526171",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 35871,
+  "entities": [
+    "Political Science",
+    "Wolff",
+    "Avicena",
+    "Homero",
+    "Lessing",
+    "tradición racionalista",
+    "T. Moro",
+    "Hilail Gildin",
+    "On Tyranny: An Interpretation of Xenophon's Hiero",
+    "Montesquieu",
+    "Schocken",
+    "Averroes",
+    "Socrates and Aristophanes",
+    "Chicago",
+    "Bayle",
+    "Holanda",
+    "L. Edelstein",
+    "Schleiermacher",
+    "Maquiavelo",
+    "Grotius",
+    "Francia",
+    "Descartes",
+    "Locke",
+    "Univ. of Chicago Press",
+    "W. E. H. Lecky",
+    "John Donne",
+    "Rousseau",
+    "Condorcet",
+    "Houyhnhums",
+    "Gulliver",
+    "Platón",
+    "Spinoza",
+    "Tucídides",
+    "Kant",
+    "Persecution and the Art of Writing",
+    "Ulises",
+    "J.A. Maravall",
+    "Basic Books",
+    "G.H. Sabine",
+    "Aristóteles",
+    "Parménides",
+    "Protágoras",
+    "Renan",
+    "Espíritu de las leyes",
+    "Leo Strauss",
+    "Inquisición española",
+    "Estados Unidos",
+    "Liberalism Ancient and Modern",
+    "Biathanatos",
+    "Atenas",
+    "Burke",
+    "Dios",
+    "Alemania",
+    "Bodin",
+    "Carlyle",
+    "Alcibíades",
+    "ductus obliquus",
+    "Political Philosophy. Six Essays by Leo Strauss",
+    "Inglaterra",
+    "Xenofón",
+    "Hobbes",
+    "Banquete",
+    "Jorge Jinkis",
+    "Eusebio",
+    "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer",
+    "Espinoza",
+    "Berlín",
+    "Borges",
+    "Voltaire",
+    "J.T. Shotwell",
+    "Free Press",
+    "Nueva York",
+    "Maimónides",
+    "Anaxágoras",
+    "Laboulaye",
+    "The Argument and the Action of Plato's Laws",
+    "Sócrates",
+    "Historia eclesiástica",
+    "Gibbon",
+    "Glencoe",
+    "positivismo"
+  ],
+  "edges": [
+    "made famous declarations about",
+    "compared",
+    "wrote introductory note for",
+    "read",
+    "believed in",
+    "wrote",
+    "combated the idea that",
+    "appears in",
+    "was considered hostile to",
+    "lived in",
+    "influenced",
+    "was",
+    "used term",
+    "wrote about",
+    "affirmed thesis of unity of",
+    "translated",
+    "was published in",
+    "believed obscurity of",
+    "edited",
+    "represents",
+    "died in",
+    "published",
+    "criticized",
+    "was born in",
+    "was considered",
+    "authored"
+  ],
+  "relations": [
+    {
+      "subject": "Schleiermacher",
+      "predicate": "affirmed thesis of unity of",
+      "object": "enseñanza platónica"
+    },
+    {
+      "subject": "Laboulaye",
+      "predicate": "believed obscurity of",
+      "object": "Espíritu de las leyes"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Tucídides"
+    },
+    {
+      "subject": "Political Science",
+      "predicate": "published",
+      "object": "On Tyranny: An Interpretation of Xenophon's Hiero"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "authored",
+      "object": "Liberalism Ancient and Modern"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Maquiavelo"
+    },
+    {
+      "subject": "J.T. Shotwell",
+      "predicate": "criticized",
+      "object": "Gibbon"
+    },
+    {
+      "subject": "Rousseau",
+      "predicate": "lived in",
+      "object": "Francia"
+    },
+    {
+      "subject": "Renan",
+      "predicate": "combated the idea that",
+      "object": "Averroes"
+    },
+    {
+      "subject": "Bodin",
+      "predicate": "made famous declarations about",
+      "object": "pensamiento político moderno"
+    },
+    {
+      "subject": "Lessing",
+      "predicate": "believed in",
+      "object": "enseñanza exotérica"
+    },
+    {
+      "subject": "Espinoza",
+      "predicate": "lived in",
+      "object": "Holanda"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Sócrates"
+    },
+    {
+      "subject": "Alcibíades",
+      "predicate": "appears in",
+      "object": "Banquete"
+    },
+    {
+      "subject": "Persecution and the Art of Writing",
+      "predicate": "was published in",
+      "object": "Glencoe"
+    },
+    {
+      "subject": "Montesquieu",
+      "predicate": "authored",
+      "object": "Espíritu de las leyes"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Hobbes"
+    },
+    {
+      "subject": "Univ. of Chicago Press",
+      "predicate": "published",
+      "object": "The Argument and the Action of Plato's Laws"
+    },
+    {
+      "subject": "Eusebio",
+      "predicate": "authored",
+      "object": "Historia eclesiástica"
+    },
+    {
+      "subject": "Sócrates",
+      "predicate": "appears in",
+      "object": "Banquete"
+    },
+    {
+      "subject": "Hobbes",
+      "predicate": "was considered",
+      "object": "ateo"
+    },
+    {
+      "subject": "The Argument and the Action of Plato's Laws",
+      "predicate": "was published in",
+      "object": "Chicago"
+    },
+    {
+      "subject": "L. Edelstein",
+      "predicate": "wrote about",
+      "object": "médicos hipocráticos"
+    },
+    {
+      "subject": "Voltaire",
+      "predicate": "lived in",
+      "object": "Francia"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote",
+      "object": "Escribir entre líneas, un arte olvidado"
+    },
+    {
+      "subject": "Hobbes",
+      "predicate": "made famous declarations about",
+      "object": "pensamiento político moderno"
+    },
+    {
+      "subject": "G.H. Sabine",
+      "predicate": "criticized",
+      "object": "Espíritu de las leyes"
+    },
+    {
+      "subject": "Schleiermacher",
+      "predicate": "was",
+      "object": "teólogo"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "authored",
+      "object": "Persecution and the Art of Writing"
+    },
+    {
+      "subject": "Descartes",
+      "predicate": "lived in",
+      "object": "Holanda"
+    },
+    {
+      "subject": "Parménides",
+      "predicate": "was",
+      "object": "filósofo"
+    },
+    {
+      "subject": "Ulises",
+      "predicate": "was",
+      "object": "astuto"
+    },
+    {
+      "subject": "Sócrates",
+      "predicate": "lived in",
+      "object": "Atenas"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "authored",
+      "object": "The Argument and the Action of Plato's Laws"
+    },
+    {
+      "subject": "Kant",
+      "predicate": "lived in",
+      "object": "Alemania"
+    },
+    {
+      "subject": "Locke",
+      "predicate": "lived in",
+      "object": "Inglaterra"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Platón"
+    },
+    {
+      "subject": "Platón",
+      "predicate": "authored",
+      "object": "Banquete"
+    },
+    {
+      "subject": "Montesquieu",
+      "predicate": "lived in",
+      "object": "Francia"
+    },
+    {
+      "subject": "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer",
+      "predicate": "was published in",
+      "object": "Berlín"
+    },
+    {
+      "subject": "On Tyranny: An Interpretation of Xenophon's Hiero",
+      "predicate": "was published in",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "T. Moro",
+      "predicate": "used term",
+      "object": "ductus obliquus"
+    },
+    {
+      "subject": "Jorge Jinkis",
+      "predicate": "wrote introductory note for",
+      "object": "Escribir entre líneas, un arte olvidado"
+    },
+    {
+      "subject": "Basic Books",
+      "predicate": "published",
+      "object": "Socrates and Aristophanes"
+    },
+    {
+      "subject": "Inquisición española",
+      "predicate": "represents",
+      "object": "persecución"
+    },
+    {
+      "subject": "Protágoras",
+      "predicate": "lived in",
+      "object": "Atenas"
+    },
+    {
+      "subject": "Burke",
+      "predicate": "made famous declarations about",
+      "object": "pensamiento político moderno"
+    },
+    {
+      "subject": "Lessing",
+      "predicate": "believed in",
+      "object": "enseñanza esotérica"
+    },
+    {
+      "subject": "Grotius",
+      "predicate": "lived in",
+      "object": "Holanda"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "was born in",
+      "object": "Alemania"
+    },
+    {
+      "subject": "J.A. Maravall",
+      "predicate": "translated",
+      "object": "Escribir entre líneas, un arte olvidado"
+    },
+    {
+      "subject": "Basic Books",
+      "predicate": "published",
+      "object": "Liberalism Ancient and Modern"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "died in",
+      "object": "Estados Unidos"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "authored",
+      "object": "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer"
+    },
+    {
+      "subject": "Lessing",
+      "predicate": "was",
+      "object": "humanista"
+    },
+    {
+      "subject": "tradición racionalista",
+      "predicate": "influenced",
+      "object": "positivismo"
+    },
+    {
+      "subject": "Liberalism Ancient and Modern",
+      "predicate": "was published in",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "Lessing",
+      "predicate": "lived in",
+      "object": "Alemania"
+    },
+    {
+      "subject": "Condorcet",
+      "predicate": "made famous declarations about",
+      "object": "pensamiento político moderno"
+    },
+    {
+      "subject": "Platón",
+      "predicate": "lived in",
+      "object": "Atenas"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Spinoza"
+    },
+    {
+      "subject": "Gibbon",
+      "predicate": "wrote about",
+      "object": "Eusebio"
+    },
+    {
+      "subject": "Alcibíades",
+      "predicate": "compared",
+      "object": "Sócrates"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "wrote about",
+      "object": "Aristóteles"
+    },
+    {
+      "subject": "Free Press",
+      "predicate": "published",
+      "object": "Persecution and the Art of Writing"
+    },
+    {
+      "subject": "Aristóteles",
+      "predicate": "lived in",
+      "object": "Atenas"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "read",
+      "object": "Biathanatos"
+    },
+    {
+      "subject": "Houyhnhums",
+      "predicate": "appears in",
+      "object": "Gulliver"
+    },
+    {
+      "subject": "Hilail Gildin",
+      "predicate": "edited",
+      "object": "Political Philosophy. Six Essays by Leo Strauss"
+    },
+    {
+      "subject": "Xenofón",
+      "predicate": "lived in",
+      "object": "Atenas"
+    },
+    {
+      "subject": "Carlyle",
+      "predicate": "was",
+      "object": "historiador"
+    },
+    {
+      "subject": "Socrates and Aristophanes",
+      "predicate": "was published in",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "Hobbes",
+      "predicate": "lived in",
+      "object": "Inglaterra"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "authored",
+      "object": "On Tyranny: An Interpretation of Xenophon's Hiero"
+    },
+    {
+      "subject": "Anaxágoras",
+      "predicate": "lived in",
+      "object": "Atenas"
+    },
+    {
+      "subject": "John Donne",
+      "predicate": "authored",
+      "object": "Biathanatos"
+    },
+    {
+      "subject": "Schocken",
+      "predicate": "published",
+      "object": "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer"
+    },
+    {
+      "subject": "Political Philosophy. Six Essays by Leo Strauss",
+      "predicate": "was published in",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "authored",
+      "object": "Socrates and Aristophanes"
+    },
+    {
+      "subject": "Averroes",
+      "predicate": "was considered hostile to",
+      "object": "religión"
+    }
+  ],
+  "stats": {
+    "num_entities": 81,
+    "num_edge_types": 26,
+    "num_relations": 80
+  }
+}

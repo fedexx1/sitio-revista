@@ -1,0 +1,702 @@
+{
+  "source_file": "18_Luis Gusmán_ESTEBAN ECHEVERRIA _ Páginas autobiográficas Buenos Aires , EUDEBA.txt",
+  "text_id": "18_gusmán_esteban_echeverria_p_ginas_aut",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:51.918922",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 6170,
+  "entities": [
+    "EUDEBA",
+    "armas mortales",
+    "losa",
+    "fantasía",
+    "madre",
+    "metáfora",
+    "sonoridad",
+    "afectos",
+    "fuego",
+    "pistolas",
+    "Luis Gusmán",
+    "septiembre de 1835",
+    "justos",
+    "existencia",
+    "lágrimas",
+    "congoja",
+    "figura",
+    "punto céntrico",
+    "almas de fuego",
+    "felicidad",
+    "vida terrestre",
+    "Afectos Íntimos",
+    "palabra",
+    "foco",
+    "esferas",
+    "cama",
+    "eco",
+    "cielo",
+    "potencias",
+    "dolor",
+    "estética romántica",
+    "retórica",
+    "caracteres indelebles",
+    "palabra sagrada",
+    "pasión",
+    "pasiones",
+    "Jehová",
+    "corazón",
+    "cerebro",
+    "correspondencia",
+    "imagen",
+    "cartas",
+    "fastidio",
+    "saciedad",
+    "corazón indomable",
+    "voz impersonal",
+    "vida celeste",
+    "Esteban Echeverría",
+    "alma",
+    "aliento",
+    "fantasmas",
+    "destino",
+    "corazón sangrante",
+    "vitalidad",
+    "hiel",
+    "espíritus celestes",
+    "cuerpo",
+    "virtud",
+    "errores",
+    "recompensa",
+    "amargura",
+    "corazón ulcerado",
+    "resto",
+    "órgano",
+    "eternidad",
+    "sentimiento",
+    "texto",
+    "hijo",
+    "corazón dolorido",
+    "sangre",
+    "almas vulgares",
+    "corazón soberbio",
+    "seno de la tierra",
+    "sepulcro",
+    "juventud",
+    "muerte",
+    "voces",
+    "papel",
+    "vértigo",
+    "anhelos faústicos",
+    "voces exteriores",
+    "deseos impetuosos",
+    "armonías",
+    "cadena",
+    "mortaja",
+    "corazón gangrenado",
+    "amigo",
+    "universo",
+    "peregrinaje",
+    "monólogo interior",
+    "sentidos",
+    "galardón",
+    "morada de los justos",
+    "velo",
+    "tierra",
+    "afección",
+    "hermanas",
+    "hossana",
+    "estupor",
+    "ideas",
+    "obras",
+    "Buenos Aires",
+    "conciencia",
+    "mano",
+    "ojos",
+    "voz",
+    "herida",
+    "padecimientos",
+    "escritura",
+    "parlamentos fantásticos"
+  ],
+  "edges": [
+    "forma parte de",
+    "echa",
+    "se hinco sobre",
+    "penetraba",
+    "tomó",
+    "contiene",
+    "es en alabanza de",
+    "es",
+    "salva al",
+    "cubre",
+    "responde en",
+    "está grabada en",
+    "se remonta al",
+    "quedó",
+    "fue escrita a",
+    "está solo en",
+    "incluyen",
+    "estaban en",
+    "está cubierta por",
+    "está en",
+    "cayeron en",
+    "se transforman en voces del",
+    "habló sobre",
+    "debe conservar puro",
+    "van desde voz de",
+    "se convierte en",
+    "es de",
+    "sólo puede ser detenido por",
+    "pronunció",
+    "recibirá",
+    "segrega",
+    "entonaban",
+    "se expande a lo largo del",
+    "tiene",
+    "era como",
+    "salva de",
+    "buscó a",
+    "bajó del",
+    "debe ser cumplida por",
+    "cayó en",
+    "representa",
+    "relata agonía de",
+    "relata",
+    "separaba de",
+    "cayeron de",
+    "se desplegó ante",
+    "ardía con alma de",
+    "absorbe",
+    "arrasará",
+    "necesitó sacrificar",
+    "no sienten como",
+    "desborda límite de",
+    "es autor de",
+    "se presentaron de",
+    "retorna desde",
+    "pertenece a",
+    "aplicó al",
+    "hacían retemblar",
+    "heló",
+    "no era",
+    "pone en",
+    "debe emplearse en",
+    "está",
+    "estalla dentro del",
+    "alcanza",
+    "chupa",
+    "responde del",
+    "encuentra lógica entre",
+    "avanza en",
+    "fue escrita en",
+    "escribió",
+    "increparon",
+    "gravita"
+  ],
+  "relations": [
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "tomó",
+      "object": "pistolas"
+    },
+    {
+      "subject": "espíritus celestes",
+      "predicate": "entonaban",
+      "object": "hossana"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "es",
+      "object": "punto céntrico"
+    },
+    {
+      "subject": "virtud",
+      "predicate": "recibirá",
+      "object": "galardón"
+    },
+    {
+      "subject": "voz",
+      "predicate": "salva al",
+      "object": "hijo"
+    },
+    {
+      "subject": "imagen",
+      "predicate": "tiene",
+      "object": "caracteres indelebles"
+    },
+    {
+      "subject": "correspondencia",
+      "predicate": "relata",
+      "object": "muerte"
+    },
+    {
+      "subject": "Afectos Íntimos",
+      "predicate": "responde en",
+      "object": "eco"
+    },
+    {
+      "subject": "imagen",
+      "predicate": "segrega",
+      "object": "voz"
+    },
+    {
+      "subject": "texto",
+      "predicate": "encuentra lógica entre",
+      "object": "corazón"
+    },
+    {
+      "subject": "texto",
+      "predicate": "encuentra lógica entre",
+      "object": "alma"
+    },
+    {
+      "subject": "voz",
+      "predicate": "responde del",
+      "object": "seno de la tierra"
+    },
+    {
+      "subject": "voz",
+      "predicate": "bajó del",
+      "object": "cielo"
+    },
+    {
+      "subject": "imagen",
+      "predicate": "está grabada en",
+      "object": "corazón"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "contiene",
+      "object": "pasiones"
+    },
+    {
+      "subject": "voces",
+      "predicate": "incluyen",
+      "object": "voces exteriores"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "quedó",
+      "object": "deshecho"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "está",
+      "object": "gangrenado"
+    },
+    {
+      "subject": "punto céntrico",
+      "predicate": "gravita",
+      "object": "ideas"
+    },
+    {
+      "subject": "sentimiento",
+      "predicate": "heló",
+      "object": "lágrimas"
+    },
+    {
+      "subject": "voces",
+      "predicate": "van desde voz de",
+      "object": "conciencia"
+    },
+    {
+      "subject": "alma",
+      "predicate": "ardía con alma de",
+      "object": "madre"
+    },
+    {
+      "subject": "armas mortales",
+      "predicate": "cayeron de",
+      "object": "mano"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "está",
+      "object": "dolorido"
+    },
+    {
+      "subject": "eternidad",
+      "predicate": "separaba de",
+      "object": "madre"
+    },
+    {
+      "subject": "Afectos Íntimos",
+      "predicate": "fue escrita en",
+      "object": "septiembre de 1835"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "contiene",
+      "object": "deseos impetuosos"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "es",
+      "object": "indomable"
+    },
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "está solo en",
+      "object": "universo"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "absorbe",
+      "object": "vitalidad"
+    },
+    {
+      "subject": "vértigo",
+      "predicate": "sólo puede ser detenido por",
+      "object": "muerte"
+    },
+    {
+      "subject": "vida celeste",
+      "predicate": "es",
+      "object": "recompensa"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "está",
+      "object": "enfermo"
+    },
+    {
+      "subject": "punto céntrico",
+      "predicate": "gravita",
+      "object": "afectos"
+    },
+    {
+      "subject": "dolor",
+      "predicate": "chupa",
+      "object": "sangre"
+    },
+    {
+      "subject": "voces",
+      "predicate": "incluyen",
+      "object": "voz impersonal"
+    },
+    {
+      "subject": "vida terrestre",
+      "predicate": "es",
+      "object": "peregrinaje"
+    },
+    {
+      "subject": "herida",
+      "predicate": "alcanza",
+      "object": "alma"
+    },
+    {
+      "subject": "mortaja",
+      "predicate": "cubre",
+      "object": "universo"
+    },
+    {
+      "subject": "eternidad",
+      "predicate": "se desplegó ante",
+      "object": "fantasía"
+    },
+    {
+      "subject": "fuego",
+      "predicate": "necesitó sacrificar",
+      "object": "corazón"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "estalla dentro del",
+      "object": "cuerpo"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "contiene",
+      "object": "fastidio"
+    },
+    {
+      "subject": "foco",
+      "predicate": "contiene",
+      "object": "padecimientos"
+    },
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "buscó a",
+      "object": "madre"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "es",
+      "object": "soberbio"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "es",
+      "object": "foco"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "desborda límite de",
+      "object": "estética romántica"
+    },
+    {
+      "subject": "fantasmas",
+      "predicate": "se presentaron de",
+      "object": "juventud"
+    },
+    {
+      "subject": "fuego",
+      "predicate": "arrasará",
+      "object": "órgano"
+    },
+    {
+      "subject": "madre",
+      "predicate": "pronunció",
+      "object": "palabra sagrada"
+    },
+    {
+      "subject": "herida",
+      "predicate": "alcanza",
+      "object": "órgano"
+    },
+    {
+      "subject": "voz",
+      "predicate": "es",
+      "object": "resto"
+    },
+    {
+      "subject": "armonías",
+      "predicate": "hacían retemblar",
+      "object": "esferas"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "cayó en",
+      "object": "tierra"
+    },
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "pone en",
+      "object": "papel"
+    },
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "se hinco sobre",
+      "object": "losa"
+    },
+    {
+      "subject": "correspondencia",
+      "predicate": "relata agonía de",
+      "object": "madre"
+    },
+    {
+      "subject": "congoja",
+      "predicate": "echa",
+      "object": "mortaja"
+    },
+    {
+      "subject": "madre",
+      "predicate": "está en",
+      "object": "cielo"
+    },
+    {
+      "subject": "Afectos Íntimos",
+      "predicate": "forma parte de",
+      "object": "cadena"
+    },
+    {
+      "subject": "lágrimas",
+      "predicate": "estaban en",
+      "object": "ojos"
+    },
+    {
+      "subject": "hijo",
+      "predicate": "debe conservar puro",
+      "object": "corazón"
+    },
+    {
+      "subject": "voz",
+      "predicate": "retorna desde",
+      "object": "eternidad"
+    },
+    {
+      "subject": "imagen",
+      "predicate": "está cubierta por",
+      "object": "velo"
+    },
+    {
+      "subject": "voces",
+      "predicate": "se transforman en voces del",
+      "object": "destino"
+    },
+    {
+      "subject": "alma",
+      "predicate": "era como",
+      "object": "hermanas"
+    },
+    {
+      "subject": "palabra sagrada",
+      "predicate": "se convierte en",
+      "object": "escritura"
+    },
+    {
+      "subject": "madre",
+      "predicate": "habló sobre",
+      "object": "vida terrestre"
+    },
+    {
+      "subject": "palabra sagrada",
+      "predicate": "debe ser cumplida por",
+      "object": "hijo"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "contiene",
+      "object": "saciedad"
+    },
+    {
+      "subject": "justos",
+      "predicate": "entonaban",
+      "object": "hossana"
+    },
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "escribió",
+      "object": "correspondencia"
+    },
+    {
+      "subject": "Esteban Echeverría",
+      "predicate": "escribió",
+      "object": "cartas"
+    },
+    {
+      "subject": "vitalidad",
+      "predicate": "pertenece a",
+      "object": "órgano"
+    },
+    {
+      "subject": "losa",
+      "predicate": "cubre",
+      "object": "sepulcro"
+    },
+    {
+      "subject": "punto céntrico",
+      "predicate": "gravita",
+      "object": "pasiones"
+    },
+    {
+      "subject": "fuego",
+      "predicate": "arrasará",
+      "object": "figura"
+    },
+    {
+      "subject": "voz",
+      "predicate": "salva de",
+      "object": "muerte"
+    },
+    {
+      "subject": "existencia",
+      "predicate": "debe emplearse en",
+      "object": "obras"
+    },
+    {
+      "subject": "herida",
+      "predicate": "avanza en",
+      "object": "corazón sangrante"
+    },
+    {
+      "subject": "almas de fuego",
+      "predicate": "no sienten como",
+      "object": "almas vulgares"
+    },
+    {
+      "subject": "pistolas",
+      "predicate": "aplicó al",
+      "object": "cerebro"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "está",
+      "object": "ulcerado"
+    },
+    {
+      "subject": "imagen",
+      "predicate": "está grabada en",
+      "object": "potencias"
+    },
+    {
+      "subject": "madre",
+      "predicate": "penetraba",
+      "object": "pensamientos"
+    },
+    {
+      "subject": "alma",
+      "predicate": "no era",
+      "object": "vulgar"
+    },
+    {
+      "subject": "metáfora",
+      "predicate": "representa",
+      "object": "pasión"
+    },
+    {
+      "subject": "voces",
+      "predicate": "incluyen",
+      "object": "monólogo interior"
+    },
+    {
+      "subject": "madre",
+      "predicate": "estaban en",
+      "object": "sepulcro"
+    },
+    {
+      "subject": "hiel",
+      "predicate": "es de",
+      "object": "amargura"
+    },
+    {
+      "subject": "sentidos",
+      "predicate": "cayeron en",
+      "object": "estupor"
+    },
+    {
+      "subject": "sonoridad",
+      "predicate": "se expande a lo largo del",
+      "object": "texto"
+    },
+    {
+      "subject": "madre",
+      "predicate": "estaban en",
+      "object": "cielo"
+    },
+    {
+      "subject": "hossana",
+      "predicate": "es en alabanza de",
+      "object": "Jehová"
+    },
+    {
+      "subject": "correspondencia",
+      "predicate": "fue escrita a",
+      "object": "amigo"
+    },
+    {
+      "subject": "fuego",
+      "predicate": "es",
+      "object": "metáfora"
+    },
+    {
+      "subject": "Luis Gusmán",
+      "predicate": "es autor de",
+      "object": "ESTEBAN ECHEVERRIA : Páginas autobiográficas Buenos Aires , EUDEBA"
+    },
+    {
+      "subject": "afección",
+      "predicate": "se remonta al",
+      "object": "corazón"
+    },
+    {
+      "subject": "fantasmas",
+      "predicate": "increparon",
+      "object": "errores"
+    }
+  ],
+  "stats": {
+    "num_entities": 110,
+    "num_edge_types": 73,
+    "num_relations": 100
+  }
+}

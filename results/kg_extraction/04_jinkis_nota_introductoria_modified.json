@@ -1,0 +1,493 @@
+{
+  "source_file": "04_Jorge Jinkis_Nota introductoria.txt",
+  "text_id": "04_jinkis_nota_introductoria",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:05:48.029140",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 3654,
+  "entities": [
+    "Basic Books",
+    "Persecution and the Art of Writing",
+    "estructuralista",
+    "Chicago",
+    "verdad",
+    "Leo Strauss",
+    "Nueva York",
+    "positivista",
+    "Aristophanes",
+    "Borges",
+    "Tucídides",
+    "Maimónides",
+    "autocensura",
+    "Aristóteles",
+    "Glencoe",
+    "Alemania",
+    "racionalista",
+    "Jorge Jinkis",
+    "inglés",
+    "universo",
+    "romántico",
+    "Biathanatos",
+    "religión",
+    "Platón",
+    "On Tyranny: An Interpretation of Xenophon's Hiero",
+    "Free Press",
+    "Maquiavelo",
+    "Schocken",
+    "sociedad",
+    "Liberalism Ancient and Modern",
+    "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer",
+    "Hilail Gildin",
+    "fenomenólogo",
+    "Antiguos",
+    "Spinoza",
+    "patíbulo",
+    "ciudad",
+    "opinión",
+    "Political Science",
+    "University of Chicago Press",
+    "Hobbes",
+    "Xenophon",
+    "pensadores judíos",
+    "historicista",
+    "ciencia",
+    "arte de escribir",
+    "Political Philosophy. Six Essays by Leo Strauss",
+    "censura",
+    "Sócrates",
+    "Socrates and Aristophanes",
+    "John Donne",
+    "modernidad",
+    "enseñanza esotérica",
+    "The Argument and the Action of Plato's Laws",
+    "política",
+    "conocimiento",
+    "persecución",
+    "crimen",
+    "odio",
+    "Edad Media",
+    "Berlín",
+    "marxista",
+    "Estados Unidos",
+    "enseñanza exotérica",
+    "Dios",
+    "Hiero",
+    "pensadores árabes",
+    "comentarios de textos",
+    "suicidio",
+    "alemán",
+    "filosofía",
+    "historia de la filosofía"
+  ],
+  "edges": [
+    "murió en",
+    "lee",
+    "es",
+    "regresa en",
+    "ha engendrado",
+    "puede prohibirse pero no",
+    "se distingue de",
+    "contiene bibliografía completa de",
+    "es elemento de",
+    "no es",
+    "fue publicado en",
+    "busca",
+    "es inherente a todo decir",
+    "tiene finalidad exotérica de paliar",
+    "habría fabricado",
+    "nació en",
+    "regresa por sesgo político de",
+    "puede doblar",
+    "se ocupa de",
+    "hace retornar preguntas de",
+    "es práctica entre",
+    "es autor de",
+    "tiene incompatibilidad con",
+    "escribió sobre",
+    "es obra de",
+    "escribe en",
+    "son de",
+    "es extraño a",
+    "trata sobre",
+    "es soporte para situar vigencia de reflexión sobre",
+    "trata sobre obra de",
+    "fue editado por",
+    "preguntaban sobre relaciones entre",
+    "es interpretación de obra de",
+    "no es ajena a",
+    "es tentativa de disolver elemento de",
+    "es tentativa de reemplazar"
+  ],
+  "relations": [
+    {
+      "subject": "Dios",
+      "predicate": "habría fabricado",
+      "object": "universo"
+    },
+    {
+      "subject": "crimen",
+      "predicate": "es soporte para situar vigencia de reflexión sobre",
+      "object": "política"
+    },
+    {
+      "subject": "The Argument and the Action of Plato's Laws",
+      "predicate": "fue publicado en",
+      "object": "Chicago"
+    },
+    {
+      "subject": "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer",
+      "predicate": "fue publicado en",
+      "object": "Berlín"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "hace retornar preguntas de",
+      "object": "Antiguos"
+    },
+    {
+      "subject": "opinión",
+      "predicate": "es elemento de",
+      "object": "sociedad"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Hobbes"
+    },
+    {
+      "subject": "censura",
+      "predicate": "es",
+      "object": "autocensura"
+    },
+    {
+      "subject": "Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer",
+      "predicate": "fue editado por",
+      "object": "Schocken"
+    },
+    {
+      "subject": "pregunta filosófica",
+      "predicate": "regresa por sesgo político de",
+      "object": "comentarios de textos"
+    },
+    {
+      "subject": "política",
+      "predicate": "puede prohibirse pero no",
+      "object": "censura"
+    },
+    {
+      "subject": "Biathanatos",
+      "predicate": "es obra de",
+      "object": "John Donne"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "no es",
+      "object": "fenomenólogo"
+    },
+    {
+      "subject": "Jorge Jinkis",
+      "predicate": "es autor de",
+      "object": "Nota introductoria"
+    },
+    {
+      "subject": "filosofía",
+      "predicate": "es tentativa de disolver elemento de",
+      "object": "sociedad"
+    },
+    {
+      "subject": "Dios",
+      "predicate": "habría fabricado",
+      "object": "patíbulo"
+    },
+    {
+      "subject": "enseñanza exotérica",
+      "predicate": "es",
+      "object": "socialmente útil"
+    },
+    {
+      "subject": "Socrates and Aristophanes",
+      "predicate": "trata sobre",
+      "object": "Aristophanes"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "nació en",
+      "object": "Alemania"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "murió en",
+      "object": "Estados Unidos"
+    },
+    {
+      "subject": "filosofía",
+      "predicate": "es tentativa de reemplazar",
+      "object": "opinión"
+    },
+    {
+      "subject": "filosofía",
+      "predicate": "tiene incompatibilidad con",
+      "object": "sociedad"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "se ocupa de",
+      "object": "pensadores árabes"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Aristóteles"
+    },
+    {
+      "subject": "Political Philosophy. Six Essays by Leo Strauss",
+      "predicate": "fue editado por",
+      "object": "Hilail Gildin"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "es extraño a",
+      "object": "modernidad"
+    },
+    {
+      "subject": "pensadores judíos",
+      "predicate": "son de",
+      "object": "Edad Media"
+    },
+    {
+      "subject": "On Tyranny: An Interpretation of Xenophon's Hiero",
+      "predicate": "es interpretación de obra de",
+      "object": "Xenophon"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribe en",
+      "object": "inglés"
+    },
+    {
+      "subject": "Political Philosophy. Six Essays by Leo Strauss",
+      "predicate": "contiene bibliografía completa de",
+      "object": "Leo Strauss"
+    },
+    {
+      "subject": "persecución",
+      "predicate": "puede doblar",
+      "object": "censura"
+    },
+    {
+      "subject": "ciencia",
+      "predicate": "busca",
+      "object": "conocimiento"
+    },
+    {
+      "subject": "política",
+      "predicate": "no es ajena a",
+      "object": "verdad"
+    },
+    {
+      "subject": "suicidio",
+      "predicate": "es soporte para situar vigencia de reflexión sobre",
+      "object": "política"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Spinoza"
+    },
+    {
+      "subject": "Biathanatos",
+      "predicate": "tiene finalidad exotérica de paliar",
+      "object": "suicidio"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Maquiavelo"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Tucídides"
+    },
+    {
+      "subject": "On Tyranny: An Interpretation of Xenophon's Hiero",
+      "predicate": "fue editado por",
+      "object": "Political Science"
+    },
+    {
+      "subject": "The Argument and the Action of Plato's Laws",
+      "predicate": "trata sobre obra de",
+      "object": "Platón"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "no es",
+      "object": "historicista"
+    },
+    {
+      "subject": "pensadores árabes",
+      "predicate": "son de",
+      "object": "Edad Media"
+    },
+    {
+      "subject": "política",
+      "predicate": "es práctica entre",
+      "object": "filosofía"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "lee",
+      "object": "Biathanatos"
+    },
+    {
+      "subject": "Political Philosophy. Six Essays by Leo Strauss",
+      "predicate": "fue publicado en",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "no es",
+      "object": "positivista"
+    },
+    {
+      "subject": "Liberalism Ancient and Modern",
+      "predicate": "fue publicado en",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "incompatibilidad",
+      "predicate": "ha engendrado",
+      "object": "arte de escribir"
+    },
+    {
+      "subject": "censura",
+      "predicate": "es inherente a todo decir",
+      "object": "verdad"
+    },
+    {
+      "subject": "pregunta filosófica",
+      "predicate": "regresa en",
+      "object": "historia de la filosofía"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "no es",
+      "object": "marxista"
+    },
+    {
+      "subject": "Liberalism Ancient and Modern",
+      "predicate": "fue editado por",
+      "object": "Basic Books"
+    },
+    {
+      "subject": "On Tyranny: An Interpretation of Xenophon's Hiero",
+      "predicate": "fue publicado en",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "política",
+      "predicate": "es práctica entre",
+      "object": "sociedad"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribe en",
+      "object": "alemán"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Platón"
+    },
+    {
+      "subject": "Hiero",
+      "predicate": "es obra de",
+      "object": "Xenophon"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "no es",
+      "object": "estructuralista"
+    },
+    {
+      "subject": "filosofía",
+      "predicate": "busca",
+      "object": "conocimiento"
+    },
+    {
+      "subject": "religión",
+      "predicate": "es soporte para situar vigencia de reflexión sobre",
+      "object": "política"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "se ocupa de",
+      "object": "pensadores judíos"
+    },
+    {
+      "subject": "Persecution and the Art of Writing",
+      "predicate": "fue editado por",
+      "object": "Free Press"
+    },
+    {
+      "subject": "Persecution and the Art of Writing",
+      "predicate": "fue publicado en",
+      "object": "Glencoe"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "no es",
+      "object": "romántico"
+    },
+    {
+      "subject": "Antiguos",
+      "predicate": "preguntaban sobre relaciones entre",
+      "object": "ciudad"
+    },
+    {
+      "subject": "Socrates and Aristophanes",
+      "predicate": "fue publicado en",
+      "object": "Nueva York"
+    },
+    {
+      "subject": "The Argument and the Action of Plato's Laws",
+      "predicate": "fue editado por",
+      "object": "University of Chicago Press"
+    },
+    {
+      "subject": "Socrates and Aristophanes",
+      "predicate": "trata sobre",
+      "object": "Sócrates"
+    },
+    {
+      "subject": "odio",
+      "predicate": "es soporte para situar vigencia de reflexión sobre",
+      "object": "política"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "escribió sobre",
+      "object": "Sócrates"
+    },
+    {
+      "subject": "enseñanza esotérica",
+      "predicate": "se distingue de",
+      "object": "enseñanza exotérica"
+    },
+    {
+      "subject": "ciencia",
+      "predicate": "es tentativa de reemplazar",
+      "object": "opinión"
+    },
+    {
+      "subject": "Socrates and Aristophanes",
+      "predicate": "fue editado por",
+      "object": "Basic Books"
+    }
+  ],
+  "stats": {
+    "num_entities": 72,
+    "num_edge_types": 37,
+    "num_relations": 73
+  }
+}

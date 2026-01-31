@@ -1,0 +1,2787 @@
+{
+  "summary": {
+    "total_texts": 20,
+    "total_blanchotian_vocabulary": 573,
+    "explicit_blanchot_mentions": 2,
+    "vocabulary_to_mention_ratio": 286.5,
+    "key_concepts_total": 201
+  },
+  "concept_frequencies": {
+    "escritura": 114,
+    "muerte": 51,
+    "ausencia": 16,
+    "afuera": 17,
+    "neutro": 3,
+    "desastre": 3,
+    "fragmento": 5,
+    "imposible": 45,
+    "noche": 13,
+    "silencio": 12,
+    "desaparición": 4,
+    "obra": 58,
+    "espacio": 0,
+    "infinito": 6,
+    "olvido": 46,
+    "errancia": 14,
+    "pasividad": 0,
+    "fascinación": 4,
+    "imagen": 23,
+    "mirada": 48,
+    "soledad": 15,
+    "lectura": 76
+  },
+  "per_contributor": {
+    "gruner": {
+      "escritura": 8,
+      "muerte": 1,
+      "ausencia": 2,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 2,
+      "noche": 0,
+      "silencio": 1,
+      "desaparición": 0,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 2,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 3,
+      "mirada": 0,
+      "soledad": 0,
+      "lectura": 0
+    },
+    "gusman": {
+      "escritura": 4,
+      "muerte": 2,
+      "ausencia": 0,
+      "afuera": 2,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 2,
+      "noche": 0,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 1,
+      "errancia": 1,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 1,
+      "mirada": 1,
+      "soledad": 0,
+      "lectura": 3
+    },
+    "jinkis": {
+      "escritura": 5,
+      "muerte": 0,
+      "ausencia": 0,
+      "afuera": 3,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 1,
+      "imposible": 2,
+      "noche": 0,
+      "silencio": 1,
+      "desaparición": 0,
+      "obra": 2,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 1,
+      "errancia": 2,
+      "pasividad": 0,
+      "fascinación": 1,
+      "imagen": 0,
+      "mirada": 1,
+      "soledad": 2,
+      "lectura": 2
+    },
+    "Jorge Jinkis": {
+      "escritura": 6,
+      "muerte": 0,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 1,
+      "noche": 1,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 1,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 0,
+      "mirada": 1,
+      "soledad": 0,
+      "lectura": 2
+    },
+    "Pascal Bonitzer": {
+      "escritura": 1,
+      "muerte": 0,
+      "ausencia": 0,
+      "afuera": 4,
+      "neutro": 0,
+      "desastre": 1,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 0,
+      "silencio": 1,
+      "desaparición": 1,
+      "obra": 1,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 1,
+      "imagen": 5,
+      "mirada": 11,
+      "soledad": 0,
+      "lectura": 0
+    },
+    "Ana María Barrenechea": {
+      "escritura": 0,
+      "muerte": 6,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 1,
+      "desastre": 0,
+      "fragmento": 2,
+      "imposible": 0,
+      "noche": 2,
+      "silencio": 0,
+      "desaparición": 1,
+      "obra": 17,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 1,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 3,
+      "mirada": 0,
+      "soledad": 1,
+      "lectura": 12
+    },
+    "Luis Gusmán": {
+      "escritura": 11,
+      "muerte": 17,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 1,
+      "noche": 1,
+      "silencio": 5,
+      "desaparición": 0,
+      "obra": 1,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 3,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 3,
+      "mirada": 8,
+      "soledad": 2,
+      "lectura": 3
+    },
+    "Los traductores": {
+      "escritura": 0,
+      "muerte": 1,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 2,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 3,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 0,
+      "mirada": 0,
+      "soledad": 1,
+      "lectura": 6
+    },
+    "Luis Thonis": {
+      "escritura": 38,
+      "muerte": 10,
+      "ausencia": 7,
+      "afuera": 2,
+      "neutro": 2,
+      "desastre": 2,
+      "fragmento": 2,
+      "imposible": 23,
+      "noche": 5,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 3,
+      "espacio": 0,
+      "infinito": 5,
+      "olvido": 32,
+      "errancia": 6,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 0,
+      "mirada": 1,
+      "soledad": 4,
+      "lectura": 1
+    },
+    "Hugo Savino": {
+      "escritura": 1,
+      "muerte": 0,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 0,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 0,
+      "mirada": 1,
+      "soledad": 0,
+      "lectura": 3
+    },
+    "Luis Chitarroni": {
+      "escritura": 6,
+      "muerte": 3,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 1,
+      "silencio": 1,
+      "desaparición": 0,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 1,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 1,
+      "mirada": 2,
+      "soledad": 0,
+      "lectura": 7
+    },
+    "Eduardo Grüner": {
+      "escritura": 5,
+      "muerte": 2,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 0,
+      "silencio": 0,
+      "desaparición": 1,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 1,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 1,
+      "mirada": 0,
+      "soledad": 2,
+      "lectura": 0
+    },
+    "Enrique Pezzoni": {
+      "escritura": 2,
+      "muerte": 3,
+      "ausencia": 7,
+      "afuera": 3,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 6,
+      "noche": 0,
+      "silencio": 1,
+      "desaparición": 1,
+      "obra": 1,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 3,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 2,
+      "imagen": 4,
+      "mirada": 6,
+      "soledad": 0,
+      "lectura": 11
+    },
+    "Omar Borré": {
+      "escritura": 0,
+      "muerte": 0,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 1,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 0,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 0,
+      "mirada": 2,
+      "soledad": 0,
+      "lectura": 0
+    },
+    "Sylvia Molloy": {
+      "escritura": 1,
+      "muerte": 5,
+      "ausencia": 0,
+      "afuera": 3,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 0,
+      "noche": 0,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 3,
+      "espacio": 0,
+      "infinito": 1,
+      "olvido": 1,
+      "errancia": 2,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 0,
+      "mirada": 8,
+      "soledad": 2,
+      "lectura": 7
+    },
+    "Antoine Berman": {
+      "escritura": 9,
+      "muerte": 1,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 3,
+      "noche": 0,
+      "silencio": 0,
+      "desaparición": 0,
+      "obra": 21,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 0,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 1,
+      "mirada": 2,
+      "soledad": 1,
+      "lectura": 4
+    },
+    "Leo Strauss": {
+      "escritura": 17,
+      "muerte": 0,
+      "ausencia": 0,
+      "afuera": 0,
+      "neutro": 0,
+      "desastre": 0,
+      "fragmento": 0,
+      "imposible": 5,
+      "noche": 0,
+      "silencio": 2,
+      "desaparición": 0,
+      "obra": 6,
+      "espacio": 0,
+      "infinito": 0,
+      "olvido": 2,
+      "errancia": 0,
+      "pasividad": 0,
+      "fascinación": 0,
+      "imagen": 1,
+      "mirada": 4,
+      "soledad": 0,
+      "lectura": 15
+    }
+  },
+  "per_text": [
+    {
+      "id": "gruner_entredichos_1",
+      "contributor": "gruner",
+      "length": 8507,
+      "concepts": {
+        "escritura": {
+          "count": 8,
+          "terms_found": [
+            "escritura",
+            "escrito",
+            "escribe"
+          ]
+        },
+        "muerte": {
+          "count": 1,
+          "terms_found": [
+            "muerte"
+          ]
+        },
+        "ausencia": {
+          "count": 2,
+          "terms_found": [
+            "ausencia"
+          ]
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 2,
+          "terms_found": [
+            "imposible"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 1,
+          "terms_found": [
+            "silencio"
+          ]
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 2,
+          "terms_found": [
+            "errar",
+            "error"
+          ]
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 3,
+          "terms_found": [
+            "imaginario",
+            "imagen"
+          ]
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 0,
+          "terms_found": []
+        }
+      },
+      "total_vocabulary_count": 19,
+      "blanchot_explicit_mentions": 2,
+      "vocabulary_density": 2.233454801927824
+    },
+    {
+      "id": "gusman_entredichos_1",
+      "contributor": "gusman",
+      "length": 9784,
+      "concepts": {
+        "escritura": {
+          "count": 4,
+          "terms_found": [
+            "escritura"
+          ]
+        },
+        "muerte": {
+          "count": 2,
+          "terms_found": [
+            "muerte"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 2,
+          "terms_found": [
+            "afuera"
+          ]
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 2,
+          "terms_found": [
+            "imposible",
+            "imposibilidad"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 1,
+          "terms_found": [
+            "error"
+          ]
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 1,
+          "terms_found": [
+            "imágenes"
+          ]
+        },
+        "mirada": {
+          "count": 1,
+          "terms_found": [
+            "mirada"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 3,
+          "terms_found": [
+            "leer",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 17,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.7375306623058053
+    },
+    {
+      "id": "jinkis_entredichos_1",
+      "contributor": "jinkis",
+      "length": 16634,
+      "concepts": {
+        "escritura": {
+          "count": 5,
+          "terms_found": [
+            "escritura",
+            "escribir",
+            "escribe"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 3,
+          "terms_found": [
+            "afuera"
+          ]
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 1,
+          "terms_found": [
+            "fragmentos"
+          ]
+        },
+        "imposible": {
+          "count": 2,
+          "terms_found": [
+            "imposible",
+            "imposibilidad"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 1,
+          "terms_found": [
+            "silencio"
+          ]
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 2,
+          "terms_found": [
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 2,
+          "terms_found": [
+            "error"
+          ]
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 1,
+          "terms_found": [
+            "fascinado"
+          ]
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 1,
+          "terms_found": [
+            "mirar"
+          ]
+        },
+        "soledad": {
+          "count": 2,
+          "terms_found": [
+            "soledad",
+            "solitario"
+          ]
+        },
+        "lectura": {
+          "count": 2,
+          "terms_found": [
+            "leer"
+          ]
+        }
+      },
+      "total_vocabulary_count": 23,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.3827101118191656
+    },
+    {
+      "id": "04_Jorge Jinkis_Nota introductoria",
+      "contributor": "Jorge Jinkis",
+      "length": 3654,
+      "concepts": {
+        "escritura": {
+          "count": 4,
+          "terms_found": [
+            "escribir",
+            "escribe"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 1,
+          "terms_found": [
+            "imposibilidad"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 2,
+          "terms_found": [
+            "lee"
+          ]
+        }
+      },
+      "total_vocabulary_count": 7,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.9157088122605364
+    },
+    {
+      "id": "08_Pascal Bonitzer_Desencuadres",
+      "contributor": "Pascal Bonitzer",
+      "length": 15336,
+      "concepts": {
+        "escritura": {
+          "count": 1,
+          "terms_found": [
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 4,
+          "terms_found": [
+            "afuera",
+            "exterior"
+          ]
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 1,
+          "terms_found": [
+            "catástrofe"
+          ]
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 1,
+          "terms_found": [
+            "silenciosa"
+          ]
+        },
+        "desaparición": {
+          "count": 1,
+          "terms_found": [
+            "desaparecer"
+          ]
+        },
+        "obra": {
+          "count": 1,
+          "terms_found": [
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 1,
+          "terms_found": [
+            "fascinado"
+          ]
+        },
+        "imagen": {
+          "count": 5,
+          "terms_found": [
+            "imágenes",
+            "imagen"
+          ]
+        },
+        "mirada": {
+          "count": 11,
+          "terms_found": [
+            "mirada",
+            "ver",
+            "visión"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 0,
+          "terms_found": []
+        }
+      },
+      "total_vocabulary_count": 26,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.695357329160146
+    },
+    {
+      "id": "09_Ana María Barrenechea_La literatura fantástica. Función de los códigos socioculturales en la cons",
+      "contributor": "Ana María Barrenechea",
+      "length": 20251,
+      "concepts": {
+        "escritura": {
+          "count": 0,
+          "terms_found": []
+        },
+        "muerte": {
+          "count": 6,
+          "terms_found": [
+            "morir",
+            "muerte"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 1,
+          "terms_found": [
+            "neutro"
+          ]
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 2,
+          "terms_found": [
+            "fragmentos"
+          ]
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 2,
+          "terms_found": [
+            "noches",
+            "noche"
+          ]
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 1,
+          "terms_found": [
+            "desaparición"
+          ]
+        },
+        "obra": {
+          "count": 17,
+          "terms_found": [
+            "obras",
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 1,
+          "terms_found": [
+            "errante"
+          ]
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 3,
+          "terms_found": [
+            "imaginario"
+          ]
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 1,
+          "terms_found": [
+            "soledad"
+          ]
+        },
+        "lectura": {
+          "count": 12,
+          "terms_found": [
+            "lectura",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 46,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 2.271492765789344
+    },
+    {
+      "id": "10_Luis Gusmán_Nota introductoria",
+      "contributor": "Luis Gusmán",
+      "length": 1530,
+      "concepts": {
+        "escritura": {
+          "count": 3,
+          "terms_found": [
+            "escritura",
+            "escribir",
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 2,
+          "terms_found": [
+            "lectura"
+          ]
+        }
+      },
+      "total_vocabulary_count": 6,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 3.9215686274509802
+    },
+    {
+      "id": "11_Los traductores_Ferdydurke en español",
+      "contributor": "Los traductores",
+      "length": 4713,
+      "concepts": {
+        "escritura": {
+          "count": 0,
+          "terms_found": []
+        },
+        "muerte": {
+          "count": 1,
+          "terms_found": [
+            "muerta"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 2,
+          "terms_found": [
+            "noche"
+          ]
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 3,
+          "terms_found": [
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 1,
+          "terms_found": [
+            "solo"
+          ]
+        },
+        "lectura": {
+          "count": 6,
+          "terms_found": [
+            "lectura",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 13,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 2.7583280288563548
+    },
+    {
+      "id": "12_Luis Thonis_La risa del tiempo",
+      "contributor": "Luis Thonis",
+      "length": 31652,
+      "concepts": {
+        "escritura": {
+          "count": 38,
+          "terms_found": [
+            "escribir",
+            "escritura",
+            "escribe",
+            "escrituras",
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 10,
+          "terms_found": [
+            "morir",
+            "muerte",
+            "muere"
+          ]
+        },
+        "ausencia": {
+          "count": 7,
+          "terms_found": [
+            "ausencia",
+            "ausente"
+          ]
+        },
+        "afuera": {
+          "count": 2,
+          "terms_found": [
+            "exterior"
+          ]
+        },
+        "neutro": {
+          "count": 2,
+          "terms_found": [
+            "neutro"
+          ]
+        },
+        "desastre": {
+          "count": 2,
+          "terms_found": [
+            "catástrofe"
+          ]
+        },
+        "fragmento": {
+          "count": 2,
+          "terms_found": [
+            "fragmentos",
+            "fragmento"
+          ]
+        },
+        "imposible": {
+          "count": 23,
+          "terms_found": [
+            "imposible",
+            "imposibilidad"
+          ]
+        },
+        "noche": {
+          "count": 5,
+          "terms_found": [
+            "noche"
+          ]
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 3,
+          "terms_found": [
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 5,
+          "terms_found": [
+            "sin fin",
+            "infinito"
+          ]
+        },
+        "olvido": {
+          "count": 32,
+          "terms_found": [
+            "olvidar",
+            "olvidado",
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 6,
+          "terms_found": [
+            "error",
+            "errancia"
+          ]
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 1,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 4,
+          "terms_found": [
+            "solitario",
+            "solo"
+          ]
+        },
+        "lectura": {
+          "count": 1,
+          "terms_found": [
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 143,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 4.51788196638443
+    },
+    {
+      "id": "13_Hugo Savino_Notas manuscritas para L'Argent",
+      "contributor": "Hugo Savino",
+      "length": 1245,
+      "concepts": {
+        "escritura": {
+          "count": 1,
+          "terms_found": [
+            "escritura"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 1,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 3,
+          "terms_found": [
+            "lectura",
+            "leer",
+            "lee"
+          ]
+        }
+      },
+      "total_vocabulary_count": 5,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 4.016064257028112
+    },
+    {
+      "id": "14_Luis Gusmán_El hombre de los gansos",
+      "contributor": "Luis Gusmán",
+      "length": 12028,
+      "concepts": {
+        "escritura": {
+          "count": 0,
+          "terms_found": []
+        },
+        "muerte": {
+          "count": 10,
+          "terms_found": [
+            "morir",
+            "muerte",
+            "mortales"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 1,
+          "terms_found": [
+            "nocturno"
+          ]
+        },
+        "silencio": {
+          "count": 5,
+          "terms_found": [
+            "silencio"
+          ]
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 2,
+          "terms_found": [
+            "olvidar",
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 8,
+          "terms_found": [
+            "mirada",
+            "mirar",
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 1,
+          "terms_found": [
+            "leído"
+          ]
+        }
+      },
+      "total_vocabulary_count": 27,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 2.2447622214832057
+    },
+    {
+      "id": "16_Luis Chitarroni_G. Cabrera Infante _ La Habana para un infante difunto . Editorial Seix Barral , ",
+      "contributor": "Luis Chitarroni",
+      "length": 10514,
+      "concepts": {
+        "escritura": {
+          "count": 6,
+          "terms_found": [
+            "escritura",
+            "escribir",
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 3,
+          "terms_found": [
+            "morir",
+            "muerte",
+            "muerto"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 1,
+          "terms_found": [
+            "noche"
+          ]
+        },
+        "silencio": {
+          "count": 1,
+          "terms_found": [
+            "silencio"
+          ]
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 1,
+          "terms_found": [
+            "imagen"
+          ]
+        },
+        "mirada": {
+          "count": 2,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 7,
+          "terms_found": [
+            "lectura",
+            "lectora",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 22,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 2.0924481643522923
+    },
+    {
+      "id": "17_Eduardo Grüner_GUNTER GRASS _ El rodaballo Traducción_ Miguel Sáenz . Buenos Aires , Sudamericana",
+      "contributor": "Eduardo Grüner",
+      "length": 4324,
+      "concepts": {
+        "escritura": {
+          "count": 5,
+          "terms_found": [
+            "escritura",
+            "escrito",
+            "escribe",
+            "escrita"
+          ]
+        },
+        "muerte": {
+          "count": 2,
+          "terms_found": [
+            "muere",
+            "muerto"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 1,
+          "terms_found": [
+            "desaparecido"
+          ]
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvidado"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 1,
+          "terms_found": [
+            "imaginario"
+          ]
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 2,
+          "terms_found": [
+            "solo"
+          ]
+        },
+        "lectura": {
+          "count": 0,
+          "terms_found": []
+        }
+      },
+      "total_vocabulary_count": 12,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 2.775208140610546
+    },
+    {
+      "id": "18_Luis Gusmán_ESTEBAN ECHEVERRIA _ Páginas autobiográficas Buenos Aires , EUDEBA",
+      "contributor": "Luis Gusmán",
+      "length": 6170,
+      "concepts": {
+        "escritura": {
+          "count": 8,
+          "terms_found": [
+            "escritura",
+            "escribe",
+            "escrituras",
+            "escrita"
+          ]
+        },
+        "muerte": {
+          "count": 7,
+          "terms_found": [
+            "muere",
+            "muerte",
+            "mortales"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 1,
+          "terms_found": [
+            "imposible"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 1,
+          "terms_found": [
+            "obras"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 3,
+          "terms_found": [
+            "imagen"
+          ]
+        },
+        "mirada": {
+          "count": 0,
+          "terms_found": []
+        },
+        "soledad": {
+          "count": 2,
+          "terms_found": [
+            "solo"
+          ]
+        },
+        "lectura": {
+          "count": 0,
+          "terms_found": []
+        }
+      },
+      "total_vocabulary_count": 22,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 3.565640194489465
+    },
+    {
+      "id": "19_Enrique Pezzoni_Silvina Ocampo _ la nostalgia del orden",
+      "contributor": "Enrique Pezzoni",
+      "length": 29616,
+      "concepts": {
+        "escritura": {
+          "count": 2,
+          "terms_found": [
+            "escritura",
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 3,
+          "terms_found": [
+            "muerte",
+            "muerto"
+          ]
+        },
+        "ausencia": {
+          "count": 7,
+          "terms_found": [
+            "ausencia",
+            "ausente"
+          ]
+        },
+        "afuera": {
+          "count": 3,
+          "terms_found": [
+            "afuera",
+            "exterior"
+          ]
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 6,
+          "terms_found": [
+            "imposible"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 1,
+          "terms_found": [
+            "silencio"
+          ]
+        },
+        "desaparición": {
+          "count": 1,
+          "terms_found": [
+            "desaparición"
+          ]
+        },
+        "obra": {
+          "count": 1,
+          "terms_found": [
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 3,
+          "terms_found": [
+            "olvidar",
+            "olvidado"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 2,
+          "terms_found": [
+            "fascinación",
+            "fascinante"
+          ]
+        },
+        "imagen": {
+          "count": 4,
+          "terms_found": [
+            "imagen"
+          ]
+        },
+        "mirada": {
+          "count": 6,
+          "terms_found": [
+            "mirar",
+            "ver",
+            "visión"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 11,
+          "terms_found": [
+            "lectura",
+            "leer",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 50,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.68827660723933
+    },
+    {
+      "id": "20_Omar Borré_La inquisición y los Tegobitos",
+      "contributor": "Omar Borré",
+      "length": 5017,
+      "concepts": {
+        "escritura": {
+          "count": 0,
+          "terms_found": []
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 1,
+          "terms_found": [
+            "noche"
+          ]
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 2,
+          "terms_found": [
+            "mirar",
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 0,
+          "terms_found": []
+        }
+      },
+      "total_vocabulary_count": 3,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 0.5979669124975084
+    },
+    {
+      "id": "21_Sylvia Molloy_Voracidad y solipsismo en la poesía de Darío",
+      "contributor": "Sylvia Molloy",
+      "length": 19195,
+      "concepts": {
+        "escritura": {
+          "count": 1,
+          "terms_found": [
+            "escribe"
+          ]
+        },
+        "muerte": {
+          "count": 5,
+          "terms_found": [
+            "muere",
+            "muerte"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 3,
+          "terms_found": [
+            "afuera"
+          ]
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 3,
+          "terms_found": [
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 1,
+          "terms_found": [
+            "infinita"
+          ]
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvidar"
+          ]
+        },
+        "errancia": {
+          "count": 2,
+          "terms_found": [
+            "errante"
+          ]
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 8,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 2,
+          "terms_found": [
+            "solo"
+          ]
+        },
+        "lectura": {
+          "count": 7,
+          "terms_found": [
+            "lee",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 33,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.7191977077363896
+    },
+    {
+      "id": "22_Antoine Berman_El lugar de la traducción",
+      "contributor": "Antoine Berman",
+      "length": 22391,
+      "concepts": {
+        "escritura": {
+          "count": 9,
+          "terms_found": [
+            "escritura",
+            "escribir",
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 1,
+          "terms_found": [
+            "muerte"
+          ]
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 3,
+          "terms_found": [
+            "imposible"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 21,
+          "terms_found": [
+            "obras",
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 0,
+          "terms_found": []
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 1,
+          "terms_found": [
+            "imaginaria"
+          ]
+        },
+        "mirada": {
+          "count": 2,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 1,
+          "terms_found": [
+            "solitaria"
+          ]
+        },
+        "lectura": {
+          "count": 4,
+          "terms_found": [
+            "lectura",
+            "leer",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 42,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.8757536510204995
+    },
+    {
+      "id": "23_Jorge Jinkis_Nota introductoria",
+      "contributor": "Jorge Jinkis",
+      "length": 3709,
+      "concepts": {
+        "escritura": {
+          "count": 2,
+          "terms_found": [
+            "escritura",
+            "escrito"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 0,
+          "terms_found": []
+        },
+        "noche": {
+          "count": 1,
+          "terms_found": [
+            "noche"
+          ]
+        },
+        "silencio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 0,
+          "terms_found": []
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 1,
+          "terms_found": [
+            "olvido"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 0,
+          "terms_found": []
+        },
+        "mirada": {
+          "count": 1,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 0,
+          "terms_found": []
+        }
+      },
+      "total_vocabulary_count": 5,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.3480722566729577
+    },
+    {
+      "id": "24_Leo Strauss_Escribir entre lineas un arte olvidado",
+      "contributor": "Leo Strauss",
+      "length": 35871,
+      "concepts": {
+        "escritura": {
+          "count": 17,
+          "terms_found": [
+            "escritura",
+            "escribir",
+            "escrito",
+            "escribe"
+          ]
+        },
+        "muerte": {
+          "count": 0,
+          "terms_found": []
+        },
+        "ausencia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "afuera": {
+          "count": 0,
+          "terms_found": []
+        },
+        "neutro": {
+          "count": 0,
+          "terms_found": []
+        },
+        "desastre": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fragmento": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imposible": {
+          "count": 5,
+          "terms_found": [
+            "imposible",
+            "imposibilidad"
+          ]
+        },
+        "noche": {
+          "count": 0,
+          "terms_found": []
+        },
+        "silencio": {
+          "count": 2,
+          "terms_found": [
+            "silencio",
+            "silencioso"
+          ]
+        },
+        "desaparición": {
+          "count": 0,
+          "terms_found": []
+        },
+        "obra": {
+          "count": 6,
+          "terms_found": [
+            "obras",
+            "obra"
+          ]
+        },
+        "espacio": {
+          "count": 0,
+          "terms_found": []
+        },
+        "infinito": {
+          "count": 0,
+          "terms_found": []
+        },
+        "olvido": {
+          "count": 2,
+          "terms_found": [
+            "olvidado"
+          ]
+        },
+        "errancia": {
+          "count": 0,
+          "terms_found": []
+        },
+        "pasividad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "fascinación": {
+          "count": 0,
+          "terms_found": []
+        },
+        "imagen": {
+          "count": 1,
+          "terms_found": [
+            "imágenes"
+          ]
+        },
+        "mirada": {
+          "count": 4,
+          "terms_found": [
+            "ver"
+          ]
+        },
+        "soledad": {
+          "count": 0,
+          "terms_found": []
+        },
+        "lectura": {
+          "count": 15,
+          "terms_found": [
+            "lectura",
+            "leer",
+            "lee",
+            "lector"
+          ]
+        }
+      },
+      "total_vocabulary_count": 52,
+      "blanchot_explicit_mentions": 0,
+      "vocabulary_density": 1.449638984137604
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "source_file": "gruner_entredichos_1.txt",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-10T17:11:06.580650",
+  "extraction_method": "kg-gen with modified prompts",
+  "entities": [
+    "compromiso",
+    "Valéry",
+    "criminal de la lengua",
+    "intercambio",
+    "lugar de lo literario",
+    "Joyce",
+    "escritura",
+    "ideologías",
+    "comunicabilidad",
+    "literariedad",
+    "Eduardo Grüner",
+    "Nietzsche",
+    "ética del goce",
+    "prácticas comunitarias",
+    "causa de la belleza",
+    "territorio desmedido",
+    "Pound",
+    "Faulkner",
+    "transgresión",
+    "goce estético",
+    "oposición saussuriana",
+    "telqueliano",
+    "Tel Quel",
+    "cartografías de la lengua",
+    "M. Blanchot",
+    "ausencia de origen",
+    "obligaciones",
+    "mal decir",
+    "Mal",
+    "Borges",
+    "ut pictura poesis",
+    "razón de Estado",
+    "belleza",
+    "totalitario del lenguaje",
+    "esperanza totalizadora",
+    "Horacio",
+    "imaginería progresista",
+    "ausencia",
+    "Muerte",
+    "Maurice Blanchot",
+    "Simónides",
+    "Céline",
+    "absurdo",
+    "estrategia",
+    "violencia amorosa",
+    "goce",
+    "arte por el arte",
+    "Kafka",
+    "ilusionismo de la escritura",
+    "Beckett",
+    "traición",
+    "utilidad social"
+  ],
+  "edges": [
+    "references",
+    "cites_as_canonical_example",
+    "distinguishes_from",
+    "quotes",
+    "positions_against",
+    "uses_as_theoretical_framework",
+    "mobilizes_concept_from"
+  ],
+  "relations": [
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "cites_as_canonical_example",
+      "object": "Beckett"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "cites_as_canonical_example",
+      "object": "Borges"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "mobilizes_concept_from",
+      "object": "Valéry"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "mobilizes_concept_from",
+      "object": "traición"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "quotes",
+      "object": "Nietzsche"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "uses_as_theoretical_framework",
+      "object": "oposición saussuriana"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "cites_as_canonical_example",
+      "object": "Faulkner"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "positions_against",
+      "object": "telqueliano"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "cites_as_canonical_example",
+      "object": "Céline"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "references",
+      "object": "Horacio"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "cites_as_canonical_example",
+      "object": "Kafka"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "references",
+      "object": "Simónides"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "positions_against",
+      "object": "imaginería progresista"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "quotes",
+      "object": "M. Blanchot"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "references",
+      "object": "Pound"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "positions_against",
+      "object": "arte por el arte"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "cites_as_canonical_example",
+      "object": "Joyce"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "positions_against",
+      "object": "utilidad social"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "distinguishes_from",
+      "object": "transgresión"
+    }
+  ],
+  "stats": {
+    "num_entities": 52,
+    "num_edge_types": 7,
+    "num_relations": 19
+  }
+}

@@ -1,0 +1,1640 @@
+{
+  "source_file": "22_Antoine Berman_El lugar de la traducción.txt",
+  "text_id": "22_berman_el_lugar_de_la_traducci_n",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:57.091070",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 22391,
+  "entities": [
+    "español",
+    "lenguas regionales",
+    "das heimiches Wohlbefinden der Sprache",
+    "traducción",
+    "ética positiva",
+    "francés",
+    "deformación",
+    "lengua rígida",
+    "constante objetiva",
+    "traducción contra Babel",
+    "crítica",
+    "A. W. Schlegel",
+    "ideología",
+    "Ética de la traducción",
+    "New York",
+    "Autor",
+    "parlancia",
+    "siglo XIII",
+    "campo pluridisciplinario",
+    "aventuras",
+    "valores literarios",
+    "Edward Said",
+    "analítica de la traducción",
+    "experiencia del traductor",
+    "resistencia cultural",
+    "ser íntimo de la lengua",
+    "infamia",
+    "espacio cultural",
+    "obra",
+    "carácter aproximativo",
+    "traducción etnocéntrica",
+    "segunda lengua materna",
+    "actividad literaria",
+    "fissel",
+    "lazo de la literatura",
+    "Aprés Babel",
+    "Orientalismo",
+    "rewording",
+    "sistemática de la deformación",
+    "Península",
+    "La poesía en lenguas extranjeras",
+    "espíritu",
+    "Biblia",
+    "re-producción",
+    "práctica abierta",
+    "tradutore traditore",
+    "dialecto bretón",
+    "valores culturales",
+    "teóricos de la literatura",
+    "práctica cultural",
+    "crítica de las traducciones",
+    "texto a traducir",
+    "Alemania clásica",
+    "Rilke",
+    "lenguas empíricas",
+    "Léonard Forster",
+    "religiones",
+    "trabajo analítico",
+    "Nerval",
+    "trabajar",
+    "El Oriente inventado por el Occidente",
+    "moro",
+    "lenguas otras",
+    "plurilingüismo",
+    "cultura romana antigua",
+    "teoría cultural de la traducción",
+    "psicoanálisis de la traducción",
+    "culturas",
+    "Meschonnic",
+    "siglo XV",
+    "elecciones lingüísticas",
+    "manuscrito",
+    "Occidente",
+    "nivel lingüístico",
+    "Conrad",
+    "Milton",
+    "Novalis",
+    "objetivo metafísico",
+    "proyecto humanístico",
+    "provenzal",
+    "Beckett",
+    "cultura francesa clásica",
+    "nivel literario",
+    "intraducible",
+    "extender",
+    "Orientalistas",
+    "edad clásica",
+    "pivotear",
+    "teoría de la literatura",
+    "disglosia",
+    "mala traducción",
+    "psiquismo del traductor",
+    "traductor puro",
+    "Walter Benjamin",
+    "ambivalencias",
+    "relaciones interculturales",
+    "lengua propia",
+    "lengua dominante",
+    "potencialización",
+    "lengua pobre",
+    "análisis restringidos",
+    "Don Quijote",
+    "Rosenzweig",
+    "meta ética",
+    "Renacimiento",
+    "lengua de llegada",
+    "literatura",
+    "práctica literaria",
+    "lengua extranjera",
+    "reescritura",
+    "valores ideológicos",
+    "jugar",
+    "jerarquización",
+    "cura",
+    "vertiente",
+    "fuerzas dialógicas",
+    "desnaturalizar",
+    "adagio italiano",
+    "arte",
+    "alemán",
+    "novela española",
+    "héroe",
+    "simple lectura",
+    "crítica de los textos",
+    "extranjeridad",
+    "Bachelard",
+    "análisis",
+    "poesía lírica",
+    "meta metafísica",
+    "lector",
+    "ética negativa",
+    "odio de la lengua materna",
+    "traductores",
+    "lengua materna",
+    "Anvers",
+    "politraducción",
+    "latín",
+    "Románticos alemanes",
+    "metodología de traducción",
+    "hebreo",
+    "historia de la traducción",
+    "traductor",
+    "poesía épica",
+    "puro lenguaje",
+    "lenguas nacionales",
+    "sistema de traducción",
+    "lengua alemana",
+    "empirismo",
+    "comunicación",
+    "George",
+    "Celan",
+    "análisis textual",
+    "drama del traductor",
+    "fidelidad",
+    "narcisismo",
+    "ontológicamente superior",
+    "intertextualidad",
+    "etnocentrismo",
+    "sistema de la mala traducción",
+    "lingüistas",
+    "deseo de traducir",
+    "ironía",
+    "sistema-de-la-obra",
+    "lenguas",
+    "Pound",
+    "Goethe",
+    "novela",
+    "original",
+    "Hooft",
+    "diferencia de las lenguas",
+    "investigaciones",
+    "Armand Robin",
+    "sistematicidad",
+    "ganancias",
+    "comunidad",
+    "lenguas naturales",
+    "Herder",
+    "poli-omnitraductor",
+    "dialectos",
+    "poeta holandés",
+    "siglos XV y XVI",
+    "grupo de Iéna",
+    "texto mal escrito",
+    "lengua torpe",
+    "Benjamin",
+    "ascesis",
+    "Trovadores del Norte de Italia",
+    "italiano",
+    "cultura norteamericana moderna",
+    "elecciones literarias",
+    "sistema ideológico-cultural",
+    "edad romántica",
+    "inglés",
+    "Joyce",
+    "obra extranjera",
+    "Cid Hamet Bengali",
+    "griego",
+    "árabe",
+    "Alemania romántica",
+    "Scheleiermacher",
+    "intertextual",
+    "Cervantes",
+    "reino de las diferencias",
+    "holandés",
+    "expresión",
+    "transmisión",
+    "mestizaje",
+    "eco mesiánico",
+    "Forster",
+    "París",
+    "Antoine Berman",
+    "faltas",
+    "actividad estética",
+    "análisis globales",
+    "Círculo de Jena",
+    "riqueza lingüística",
+    "paradigma",
+    "siglo XVI",
+    "traiciones",
+    "ciencia",
+    "Hölderlin",
+    "público",
+    "autotraducción",
+    "poetas europeos",
+    "Cide Hamete Benengeli",
+    "naciones",
+    "Valery Larbaud",
+    "proyecto cultural",
+    "Edad Media",
+    "Schleiermacher",
+    "platónicamente",
+    "Baudelaire",
+    "conciencia cultural española",
+    "registros de la lengua",
+    "tarea del traductor",
+    "Mallarmé",
+    "regeneración",
+    "psicoanálisis del espíritu científico",
+    "campo de investigación",
+    "lengua desprovista",
+    "imperativo categórico",
+    "Humboldt",
+    "pérdidas",
+    "escritores",
+    "George Steiner"
+  ],
+  "edges": [
+    "contiene",
+    "considera alemán como",
+    "instituye",
+    "es uno de los ejes de",
+    "es para",
+    "constituye",
+    "abre posibilidades de",
+    "se verifica desde",
+    "presenta",
+    "debe agregarse a",
+    "alteran",
+    "se inscriben en",
+    "es capaz de",
+    "escriben hasta",
+    "busca",
+    "requiere",
+    "busca más allá de",
+    "lleva en sí",
+    "subraya que deseo de traducir tiene algo",
+    "está cargada de",
+    "dominó",
+    "son evocados por",
+    "había sido",
+    "verifica",
+    "es parte de",
+    "dice que traducir es",
+    "sirve a",
+    "está",
+    "enseña sobre",
+    "puede estudiarse su",
+    "no puede descubrir",
+    "reencuentra",
+    "vuelve difícil",
+    "parte de",
+    "están al servicio de",
+    "destruye",
+    "operan en",
+    "plantea",
+    "produce",
+    "es contra",
+    "permite trabajar a",
+    "supone",
+    "se relaciona con",
+    "es estructura de",
+    "es presentada como traducción del",
+    "encamina hacia",
+    "son",
+    "caracterizan",
+    "puede ser",
+    "se incorporan a",
+    "debe superar",
+    "niega",
+    "plantea otra lengua como",
+    "ofrece",
+    "tiene como fin",
+    "compara lengua con",
+    "exige",
+    "está más cerca de",
+    "revela",
+    "está más allá de",
+    "no es únicamente",
+    "son sobre",
+    "quiere extender",
+    "se funda sobre odio hacia",
+    "trata sobre traducción en",
+    "es motor de",
+    "tiene dos lenguas maternas",
+    "explica que",
+    "se verifica hasta",
+    "afirma que traducción",
+    "practicaban",
+    "diserta sobre",
+    "permite",
+    "es fecundo para",
+    "es",
+    "reafirma",
+    "debe ligarse a",
+    "se despliega en horizonte de",
+    "tiene violencia en",
+    "opera en",
+    "diserta con",
+    "se desarrolla en",
+    "no se puede separar de",
+    "es ejemplo de",
+    "es que su lengua aparezca",
+    "está en que",
+    "bosqueja",
+    "no tiene que ver con",
+    "no es",
+    "habría sido escrito por",
+    "debe someter a análisis",
+    "caracteriza",
+    "no produce",
+    "está ligada a",
+    "rechaza",
+    "ocurrieron",
+    "se efectúa sobre",
+    "es teoría de",
+    "no define únicamente",
+    "se escribe en",
+    "escriben en",
+    "eran",
+    "son de",
+    "encarnan",
+    "muestra que",
+    "complementa",
+    "demuestra sistema sobre",
+    "se opone a",
+    "redacta ensayo sobre",
+    "evoca",
+    "busca ser",
+    "revelan",
+    "habla de",
+    "necesita escribir desde",
+    "está más lejos de",
+    "ligan",
+    "tiene",
+    "hace",
+    "ocupa lugar en",
+    "es con",
+    "se da en",
+    "encarna",
+    "sabía decir sí a",
+    "no debe ser",
+    "es autor de",
+    "da sentido a",
+    "es paralela a",
+    "pertenece a",
+    "se articula con",
+    "propone",
+    "dice que traducción debe",
+    "muestra",
+    "practica",
+    "ha sido traducido del",
+    "se compara con",
+    "elige",
+    "escribe poemas de amor en",
+    "condiciona",
+    "se hace en",
+    "ofrece resistencia a",
+    "incluye"
+  ],
+  "relations": [
+    {
+      "subject": "Schleiermacher",
+      "predicate": "propone",
+      "object": "llevar el lector al autor"
+    },
+    {
+      "subject": "hebreo",
+      "predicate": "es",
+      "object": "lenguas reinas"
+    },
+    {
+      "subject": "crítica",
+      "predicate": "no puede descubrir",
+      "object": "vertiente"
+    },
+    {
+      "subject": "ética negativa",
+      "predicate": "es teoría de",
+      "object": "valores literarios"
+    },
+    {
+      "subject": "diferencia de las lenguas",
+      "predicate": "incluye",
+      "object": "lengua propia"
+    },
+    {
+      "subject": "relaciones interculturales",
+      "predicate": "ligan",
+      "object": "literatura"
+    },
+    {
+      "subject": "campo de investigación",
+      "predicate": "es fecundo para",
+      "object": "teoría cultural de la traducción"
+    },
+    {
+      "subject": "Hooft",
+      "predicate": "escriben en",
+      "object": "holandés"
+    },
+    {
+      "subject": "Hooft",
+      "predicate": "escriben en",
+      "object": "francés"
+    },
+    {
+      "subject": "segunda lengua materna",
+      "predicate": "está cargada de",
+      "object": "faltas"
+    },
+    {
+      "subject": "cultura romana antigua",
+      "predicate": "es ejemplo de",
+      "object": "cultura apropiadora"
+    },
+    {
+      "subject": "psicoanálisis de la traducción",
+      "predicate": "requiere",
+      "object": "ascesis"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Joyce"
+    },
+    {
+      "subject": "Hölderlin",
+      "predicate": "plantea",
+      "object": "problemas"
+    },
+    {
+      "subject": "poesía lírica",
+      "predicate": "se escribe en",
+      "object": "provenzal"
+    },
+    {
+      "subject": "novela española",
+      "predicate": "es presentada como traducción del",
+      "object": "árabe"
+    },
+    {
+      "subject": "español",
+      "predicate": "es",
+      "object": "lenguas nacionales"
+    },
+    {
+      "subject": "meta ética",
+      "predicate": "no debe ser",
+      "object": "imperativo categórico"
+    },
+    {
+      "subject": "segunda lengua materna",
+      "predicate": "ocurrieron",
+      "object": "traiciones"
+    },
+    {
+      "subject": "ironía",
+      "predicate": "enseña sobre",
+      "object": "conciencia cultural española"
+    },
+    {
+      "subject": "Valery Larbaud",
+      "predicate": "subraya que deseo de traducir tiene algo",
+      "object": "sexual"
+    },
+    {
+      "subject": "texto a traducir",
+      "predicate": "presenta",
+      "object": "sistematicidad"
+    },
+    {
+      "subject": "ensayo",
+      "predicate": "trata sobre traducción en",
+      "object": "edad romántica"
+    },
+    {
+      "subject": "crítica de las traducciones",
+      "predicate": "es paralela a",
+      "object": "crítica de los textos"
+    },
+    {
+      "subject": "obra traducida",
+      "predicate": "es",
+      "object": "regeneración"
+    },
+    {
+      "subject": "campo pluridisciplinario",
+      "predicate": "permite trabajar a",
+      "object": "escritores"
+    },
+    {
+      "subject": "traductor puro",
+      "predicate": "necesita escribir desde",
+      "object": "lengua extranjera"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "no produce",
+      "object": "obra"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "reencuentra",
+      "object": "jerarquización"
+    },
+    {
+      "subject": "odio de la lengua materna",
+      "predicate": "es motor de",
+      "object": "deseo de traducir"
+    },
+    {
+      "subject": "campo de investigación",
+      "predicate": "debe ligarse a",
+      "object": "investigaciones"
+    },
+    {
+      "subject": "trabajo analítico",
+      "predicate": "puede ser",
+      "object": "análisis globales"
+    },
+    {
+      "subject": "Hooft",
+      "predicate": "escriben en",
+      "object": "latín"
+    },
+    {
+      "subject": "trabajo analítico",
+      "predicate": "encamina hacia",
+      "object": "práctica abierta"
+    },
+    {
+      "subject": "campo pluridisciplinario",
+      "predicate": "permite trabajar a",
+      "object": "teóricos de la literatura"
+    },
+    {
+      "subject": "meta ética",
+      "predicate": "se articula con",
+      "object": "meta metafísica"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "parte de",
+      "object": "jerarquización"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica desde",
+      "object": "siglos XV y XVI"
+    },
+    {
+      "subject": "Antoine Berman",
+      "predicate": "redacta ensayo sobre",
+      "object": "teoría cultural de la traducción"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "está más lejos de",
+      "object": "arte"
+    },
+    {
+      "subject": "ética negativa",
+      "predicate": "es teoría de",
+      "object": "valores ideológicos"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "no se puede separar de",
+      "object": "naciones"
+    },
+    {
+      "subject": "Hooft",
+      "predicate": "escriben en",
+      "object": "italiano"
+    },
+    {
+      "subject": "das heimiches Wohlbefinden der Sprache",
+      "predicate": "es",
+      "object": "ser íntimo de la lengua"
+    },
+    {
+      "subject": "cura",
+      "predicate": "diserta sobre",
+      "object": "traducción"
+    },
+    {
+      "subject": "Círculo de Jena",
+      "predicate": "plantea",
+      "object": "problemas"
+    },
+    {
+      "subject": "manuscrito",
+      "predicate": "contiene",
+      "object": "aventuras"
+    },
+    {
+      "subject": "relaciones interculturales",
+      "predicate": "ligan",
+      "object": "traducción"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "practica",
+      "object": "re-producción"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "no se puede separar de",
+      "object": "lenguas"
+    },
+    {
+      "subject": "original",
+      "predicate": "habría sido escrito por",
+      "object": "moro"
+    },
+    {
+      "subject": "sistema-de-la-obra",
+      "predicate": "permite",
+      "object": "traducción"
+    },
+    {
+      "subject": "Alemania clásica",
+      "predicate": "ofrece",
+      "object": "paradigma"
+    },
+    {
+      "subject": "narcisismo",
+      "predicate": "caracteriza",
+      "object": "culturas"
+    },
+    {
+      "subject": "ironía",
+      "predicate": "está en que",
+      "object": "novela española"
+    },
+    {
+      "subject": "Goethe",
+      "predicate": "habla de",
+      "object": "regeneración"
+    },
+    {
+      "subject": "Armand Robin",
+      "predicate": "tiene",
+      "object": "deseo de traducir"
+    },
+    {
+      "subject": "Léonard Forster",
+      "predicate": "muestra que",
+      "object": "poetas europeos"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Benjamin"
+    },
+    {
+      "subject": "teoría cultural de la traducción",
+      "predicate": "incluye",
+      "object": "fuerzas dialógicas"
+    },
+    {
+      "subject": "mala traducción",
+      "predicate": "niega",
+      "object": "extranjeridad"
+    },
+    {
+      "subject": "Meschonnic",
+      "predicate": "demuestra sistema sobre",
+      "object": "Biblia"
+    },
+    {
+      "subject": "re-producción",
+      "predicate": "se hace en",
+      "object": "lengua de llegada"
+    },
+    {
+      "subject": "alemán",
+      "predicate": "es capaz de",
+      "object": "jugar"
+    },
+    {
+      "subject": "trabajo analítico",
+      "predicate": "instituye",
+      "object": "crítica de las traducciones"
+    },
+    {
+      "subject": "A. W. Schlegel",
+      "predicate": "considera alemán como",
+      "object": "lengua rígida"
+    },
+    {
+      "subject": "Trovadores del Norte de Italia",
+      "predicate": "escriben en",
+      "object": "siglo XIII"
+    },
+    {
+      "subject": "texto a traducir",
+      "predicate": "exige",
+      "object": "metodología de traducción"
+    },
+    {
+      "subject": "traducción etnocéntrica",
+      "predicate": "es",
+      "object": "mala traducción"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "sirve a",
+      "object": "lengua propia"
+    },
+    {
+      "subject": "Románticos alemanes",
+      "predicate": "son evocados por",
+      "object": "Walter Benjamin"
+    },
+    {
+      "subject": "sistemas de deformación",
+      "predicate": "están al servicio de",
+      "object": "etnocentrismo"
+    },
+    {
+      "subject": "lazo de la literatura",
+      "predicate": "es con",
+      "object": "traducción"
+    },
+    {
+      "subject": "plurilingüismo",
+      "predicate": "vuelve difícil",
+      "object": "traducción"
+    },
+    {
+      "subject": "Forster",
+      "predicate": "evoca",
+      "object": "siglo XVI"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "produce",
+      "object": "pérdidas"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "lleva en sí",
+      "object": "eco mesiánico"
+    },
+    {
+      "subject": "Armand Robin",
+      "predicate": "tiene dos lenguas maternas",
+      "object": "fissel"
+    },
+    {
+      "subject": "psicoanálisis de la traducción",
+      "predicate": "se compara con",
+      "object": "psicoanálisis del espíritu científico"
+    },
+    {
+      "subject": "Humboldt",
+      "predicate": "quiere extender",
+      "object": "alemán"
+    },
+    {
+      "subject": "traductor puro",
+      "predicate": "necesita escribir desde",
+      "object": "obra"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "sirve a",
+      "object": "lengua extranjera"
+    },
+    {
+      "subject": "Beckett",
+      "predicate": "elige",
+      "object": "lengua extranjera"
+    },
+    {
+      "subject": "mestizaje",
+      "predicate": "tiene violencia en",
+      "object": "traducción"
+    },
+    {
+      "subject": "investigaciones",
+      "predicate": "son sobre",
+      "object": "culturas"
+    },
+    {
+      "subject": "Humboldt",
+      "predicate": "plantea",
+      "object": "problemas"
+    },
+    {
+      "subject": "transmisión",
+      "predicate": "no define únicamente",
+      "object": "traducción"
+    },
+    {
+      "subject": "Humboldt",
+      "predicate": "dice que traducción debe",
+      "object": "extender"
+    },
+    {
+      "subject": "Trovadores del Norte de Italia",
+      "predicate": "escriben hasta",
+      "object": "siglo XV"
+    },
+    {
+      "subject": "Anvers",
+      "predicate": "se compara con",
+      "object": "New York"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "debe someter a análisis",
+      "object": "sistemas de deformación"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "practica",
+      "object": "reescritura"
+    },
+    {
+      "subject": "tarea del traductor",
+      "predicate": "busca",
+      "object": "puro lenguaje"
+    },
+    {
+      "subject": "análisis textual",
+      "predicate": "se efectúa sobre",
+      "object": "texto a traducir"
+    },
+    {
+      "subject": "puro lenguaje",
+      "predicate": "está más allá de",
+      "object": "lenguas empíricas"
+    },
+    {
+      "subject": "deseo de traducir",
+      "predicate": "constituye",
+      "object": "traductor"
+    },
+    {
+      "subject": "Léonard Forster",
+      "predicate": "es autor de",
+      "object": "La poesía en lenguas extranjeras"
+    },
+    {
+      "subject": "espíritu",
+      "predicate": "pertenece a",
+      "object": "héroe"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "no se puede separar de",
+      "object": "religiones"
+    },
+    {
+      "subject": "diferencia de las lenguas",
+      "predicate": "incluye",
+      "object": "lenguas otras"
+    },
+    {
+      "subject": "Herder",
+      "predicate": "compara lengua con",
+      "object": "joven virgen"
+    },
+    {
+      "subject": "Novalis",
+      "predicate": "encarna",
+      "object": "enfoque metafísico"
+    },
+    {
+      "subject": "ambivalencias",
+      "predicate": "se incorporan a",
+      "object": "sistema ideológico-cultural"
+    },
+    {
+      "subject": "novela",
+      "predicate": "son",
+      "object": "traducciones"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "está ligada a",
+      "object": "práctica literaria"
+    },
+    {
+      "subject": "extranjeridad",
+      "predicate": "pertenece a",
+      "object": "obra extranjera"
+    },
+    {
+      "subject": "traductor puro",
+      "predicate": "necesita escribir desde",
+      "object": "Autor"
+    },
+    {
+      "subject": "A. W. Schlegel",
+      "predicate": "tiene",
+      "object": "deseo de traducir"
+    },
+    {
+      "subject": "Armand Robin",
+      "predicate": "verifica",
+      "object": "odio de la lengua materna"
+    },
+    {
+      "subject": "campo pluridisciplinario",
+      "predicate": "permite trabajar a",
+      "object": "traductores"
+    },
+    {
+      "subject": "lengua pobre",
+      "predicate": "se opone a",
+      "object": "riqueza lingüística"
+    },
+    {
+      "subject": "Bachelard",
+      "predicate": "habla de",
+      "object": "psicoanálisis del espíritu científico"
+    },
+    {
+      "subject": "Milton",
+      "predicate": "escribe poemas de amor en",
+      "object": "italiano"
+    },
+    {
+      "subject": "fissel",
+      "predicate": "es",
+      "object": "dialecto bretón"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "reafirma",
+      "object": "jerarquización"
+    },
+    {
+      "subject": "griego",
+      "predicate": "es",
+      "object": "lenguas reinas"
+    },
+    {
+      "subject": "comunicación",
+      "predicate": "no define únicamente",
+      "object": "traducción"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "está más cerca de",
+      "object": "ciencia"
+    },
+    {
+      "subject": "politraducción",
+      "predicate": "hace",
+      "object": "jugar"
+    },
+    {
+      "subject": "sistemas de deformación",
+      "predicate": "revelan",
+      "object": "registros de la lengua"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Mallarmé"
+    },
+    {
+      "subject": "novela",
+      "predicate": "puede estudiarse su",
+      "object": "sistema de traducción"
+    },
+    {
+      "subject": "trabajo analítico",
+      "predicate": "puede ser",
+      "object": "análisis restringidos"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "es",
+      "object": "escritores"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "no se puede separar de",
+      "object": "culturas"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Hölderlin"
+    },
+    {
+      "subject": "sistemas de deformación",
+      "predicate": "revelan",
+      "object": "psiquismo del traductor"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Nerval"
+    },
+    {
+      "subject": "campo pluridisciplinario",
+      "predicate": "permite trabajar a",
+      "object": "lingüistas"
+    },
+    {
+      "subject": "cultura norteamericana moderna",
+      "predicate": "es ejemplo de",
+      "object": "cultura apropiadora"
+    },
+    {
+      "subject": "Schleiermacher",
+      "predicate": "propone",
+      "object": "llevar el autor al lector"
+    },
+    {
+      "subject": "Cervantes",
+      "predicate": "habla de",
+      "object": "lenguas reinas"
+    },
+    {
+      "subject": "latín",
+      "predicate": "es",
+      "object": "lenguas reinas"
+    },
+    {
+      "subject": "diferencia de las lenguas",
+      "predicate": "está",
+      "object": "jerarquización"
+    },
+    {
+      "subject": "Conrad",
+      "predicate": "elige",
+      "object": "lengua extranjera"
+    },
+    {
+      "subject": "sistemática de la deformación",
+      "predicate": "opera en",
+      "object": "nivel literario"
+    },
+    {
+      "subject": "aventuras",
+      "predicate": "son de",
+      "object": "héroe"
+    },
+    {
+      "subject": "Orientalistas",
+      "predicate": "se inscriben en",
+      "object": "Orientalismo"
+    },
+    {
+      "subject": "politraducción",
+      "predicate": "rechaza",
+      "object": "das heimiches Wohlbefinden der Sprache"
+    },
+    {
+      "subject": "práctica cultural",
+      "predicate": "pertenece a",
+      "object": "comunidad"
+    },
+    {
+      "subject": "analítica de la traducción",
+      "predicate": "debe agregarse a",
+      "object": "Ética de la traducción"
+    },
+    {
+      "subject": "disglosia",
+      "predicate": "vuelve difícil",
+      "object": "traducción"
+    },
+    {
+      "subject": "italiano",
+      "predicate": "es",
+      "object": "lenguas nacionales"
+    },
+    {
+      "subject": "moro",
+      "predicate": "es",
+      "object": "Cide Hamete Benengeli"
+    },
+    {
+      "subject": "sistema-de-la-obra",
+      "predicate": "da sentido a",
+      "object": "traducción"
+    },
+    {
+      "subject": "Rosenzweig",
+      "predicate": "dice que traducir es",
+      "object": "servir a dos amos"
+    },
+    {
+      "subject": "objetivo metafísico",
+      "predicate": "busca más allá de",
+      "object": "lenguas naturales"
+    },
+    {
+      "subject": "experiencia del traductor",
+      "predicate": "es que su lengua aparezca",
+      "object": "lengua pobre"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "no se puede separar de",
+      "object": "literatura"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "es parte de",
+      "object": "Occidente"
+    },
+    {
+      "subject": "Novalis",
+      "predicate": "afirma que traducción",
+      "object": "potencialización"
+    },
+    {
+      "subject": "deseo de traducir",
+      "predicate": "busca ser",
+      "object": "poli-omnitraductor"
+    },
+    {
+      "subject": "George Steiner",
+      "predicate": "bosqueja",
+      "object": "historia de la traducción"
+    },
+    {
+      "subject": "historia de la traducción",
+      "predicate": "es uno de los ejes de",
+      "object": "ensayo"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "sirve a",
+      "object": "Autor"
+    },
+    {
+      "subject": "sistemas de deformación",
+      "predicate": "operan en",
+      "object": "elecciones literarias"
+    },
+    {
+      "subject": "riqueza lingüística",
+      "predicate": "pertenece a",
+      "object": "obra extranjera"
+    },
+    {
+      "subject": "sistemas de deformación",
+      "predicate": "revelan",
+      "object": "ideología"
+    },
+    {
+      "subject": "regeneración",
+      "predicate": "se da en",
+      "object": "parlancia"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "sirve a",
+      "object": "público"
+    },
+    {
+      "subject": "A. W. Schlegel",
+      "predicate": "considera alemán como",
+      "object": "lengua torpe"
+    },
+    {
+      "subject": "fidelidad",
+      "predicate": "se opone a",
+      "object": "traiciones"
+    },
+    {
+      "subject": "práctica literaria",
+      "predicate": "pertenece a",
+      "object": "espacio cultural"
+    },
+    {
+      "subject": "París",
+      "predicate": "se compara con",
+      "object": "New York"
+    },
+    {
+      "subject": "Walter Benjamin",
+      "predicate": "evoca",
+      "object": "tarea del traductor"
+    },
+    {
+      "subject": "Armand Robin",
+      "predicate": "tiene dos lenguas maternas",
+      "object": "francés"
+    },
+    {
+      "subject": "Hölderlin",
+      "predicate": "abre posibilidades de",
+      "object": "lengua alemana"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "produce",
+      "object": "ganancias"
+    },
+    {
+      "subject": "Alemania romántica",
+      "predicate": "ofrece",
+      "object": "paradigma"
+    },
+    {
+      "subject": "alemán",
+      "predicate": "es capaz de",
+      "object": "trabajar"
+    },
+    {
+      "subject": "inglés",
+      "predicate": "es",
+      "object": "lenguas nacionales"
+    },
+    {
+      "subject": "resistencia cultural",
+      "predicate": "produce",
+      "object": "sistemática de la deformación"
+    },
+    {
+      "subject": "ganancias",
+      "predicate": "caracterizan",
+      "object": "carácter aproximativo"
+    },
+    {
+      "subject": "analítica de la traducción",
+      "predicate": "es uno de los ejes de",
+      "object": "ensayo"
+    },
+    {
+      "subject": "poesía épica",
+      "predicate": "se escribe en",
+      "object": "francés"
+    },
+    {
+      "subject": "Don Quijote",
+      "predicate": "diserta sobre",
+      "object": "traducción"
+    },
+    {
+      "subject": "ironía",
+      "predicate": "enseña sobre",
+      "object": "lazo de la literatura"
+    },
+    {
+      "subject": "pérdidas",
+      "predicate": "caracterizan",
+      "object": "carácter aproximativo"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Baudelaire"
+    },
+    {
+      "subject": "George Steiner",
+      "predicate": "es autor de",
+      "object": "Aprés Babel"
+    },
+    {
+      "subject": "tradutore traditore",
+      "predicate": "es",
+      "object": "adagio italiano"
+    },
+    {
+      "subject": "Edward Said",
+      "predicate": "muestra",
+      "object": "Orientalistas"
+    },
+    {
+      "subject": "experiencia del traductor",
+      "predicate": "es que su lengua aparezca",
+      "object": "lengua desprovista"
+    },
+    {
+      "subject": "actividad politraductora",
+      "predicate": "se funda sobre odio hacia",
+      "object": "segunda lengua materna"
+    },
+    {
+      "subject": "Cervantes",
+      "predicate": "es autor de",
+      "object": "Don Quijote"
+    },
+    {
+      "subject": "Edward Said",
+      "predicate": "es autor de",
+      "object": "El Oriente inventado por el Occidente"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Beckett"
+    },
+    {
+      "subject": "paradigma",
+      "predicate": "es para",
+      "object": "análisis"
+    },
+    {
+      "subject": "teoría cultural de la traducción",
+      "predicate": "es uno de los ejes de",
+      "object": "ensayo"
+    },
+    {
+      "subject": "investigaciones",
+      "predicate": "son sobre",
+      "object": "lenguas"
+    },
+    {
+      "subject": "actividad literaria",
+      "predicate": "no es únicamente",
+      "object": "traducción"
+    },
+    {
+      "subject": "sistemas de deformación",
+      "predicate": "operan en",
+      "object": "elecciones lingüísticas"
+    },
+    {
+      "subject": "teoría cultural de la traducción",
+      "predicate": "se desarrolla en",
+      "object": "Alemania clásica"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "ocupa lugar en",
+      "object": "práctica cultural"
+    },
+    {
+      "subject": "Meschonnic",
+      "predicate": "demuestra sistema sobre",
+      "object": "Celan"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "sirve a",
+      "object": "obra"
+    },
+    {
+      "subject": "politraducción",
+      "predicate": "tiene como fin",
+      "object": "desnaturalizar"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Pound"
+    },
+    {
+      "subject": "francés",
+      "predicate": "es",
+      "object": "lenguas nacionales"
+    },
+    {
+      "subject": "Ética de la traducción",
+      "predicate": "es uno de los ejes de",
+      "object": "ensayo"
+    },
+    {
+      "subject": "etnocentrismo",
+      "predicate": "es estructura de",
+      "object": "culturas"
+    },
+    {
+      "subject": "manuscrito",
+      "predicate": "ha sido traducido del",
+      "object": "árabe"
+    },
+    {
+      "subject": "ética negativa",
+      "predicate": "es teoría de",
+      "object": "valores culturales"
+    },
+    {
+      "subject": "traducción etnocéntrica",
+      "predicate": "destruye",
+      "object": "sistema del original"
+    },
+    {
+      "subject": "Ética de la traducción",
+      "predicate": "se opone a",
+      "object": "meta reductora"
+    },
+    {
+      "subject": "poetas europeos",
+      "predicate": "eran",
+      "object": "plurilingüismo"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "hace",
+      "object": "pivotear"
+    },
+    {
+      "subject": "traductor",
+      "predicate": "no es",
+      "object": "Autor"
+    },
+    {
+      "subject": "objetivo metafísico",
+      "predicate": "busca",
+      "object": "platónicamente"
+    },
+    {
+      "subject": "analítica de la traducción",
+      "predicate": "complementa",
+      "object": "Ética de la traducción"
+    },
+    {
+      "subject": "politraducción",
+      "predicate": "plantea otra lengua como",
+      "object": "ontológicamente superior"
+    },
+    {
+      "subject": "Hölderlin",
+      "predicate": "es",
+      "object": "traductor"
+    },
+    {
+      "subject": "ensayo",
+      "predicate": "trata sobre traducción en",
+      "object": "edad clásica"
+    },
+    {
+      "subject": "sistemática de la deformación",
+      "predicate": "condiciona",
+      "object": "traductor"
+    },
+    {
+      "subject": "poetas europeos",
+      "predicate": "practicaban",
+      "object": "autotraducción"
+    },
+    {
+      "subject": "Scheleiermacher",
+      "predicate": "plantea",
+      "object": "problemas"
+    },
+    {
+      "subject": "segunda lengua materna",
+      "predicate": "sabía decir sí a",
+      "object": "infamia"
+    },
+    {
+      "subject": "traducción contra Babel",
+      "predicate": "es contra",
+      "object": "reino de las diferencias"
+    },
+    {
+      "subject": "Don Quijote",
+      "predicate": "diserta con",
+      "object": "cura"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "George"
+    },
+    {
+      "subject": "intraducible",
+      "predicate": "es",
+      "object": "texto mal escrito"
+    },
+    {
+      "subject": "cultura francesa clásica",
+      "predicate": "es ejemplo de",
+      "object": "cultura apropiadora"
+    },
+    {
+      "subject": "Antoine Berman",
+      "predicate": "es autor de",
+      "object": "El lugar de la traducción"
+    },
+    {
+      "subject": "Goethe",
+      "predicate": "plantea",
+      "object": "problemas"
+    },
+    {
+      "subject": "lazo",
+      "predicate": "se verifica hasta",
+      "object": "Rilke"
+    },
+    {
+      "subject": "simple lectura",
+      "predicate": "no puede descubrir",
+      "object": "vertiente"
+    },
+    {
+      "subject": "teoría cultural de la traducción",
+      "predicate": "se desarrolla en",
+      "object": "Alemania romántica"
+    },
+    {
+      "subject": "novela",
+      "predicate": "alteran",
+      "object": "espíritu"
+    },
+    {
+      "subject": "francés",
+      "predicate": "es",
+      "object": "segunda lengua materna"
+    },
+    {
+      "subject": "lengua dominante",
+      "predicate": "dominó",
+      "object": "Península"
+    },
+    {
+      "subject": "relaciones interculturales",
+      "predicate": "ligan",
+      "object": "culturas"
+    },
+    {
+      "subject": "Hooft",
+      "predicate": "es",
+      "object": "poeta holandés"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se despliega en horizonte de",
+      "object": "traducción"
+    },
+    {
+      "subject": "sistemática de la deformación",
+      "predicate": "opera en",
+      "object": "nivel lingüístico"
+    },
+    {
+      "subject": "actividad estética",
+      "predicate": "no es únicamente",
+      "object": "traducción"
+    },
+    {
+      "subject": "sistema-de-la-obra",
+      "predicate": "ofrece resistencia a",
+      "object": "traducción"
+    },
+    {
+      "subject": "ética positiva",
+      "predicate": "supone",
+      "object": "ética negativa"
+    },
+    {
+      "subject": "traducción",
+      "predicate": "revela",
+      "object": "vertiente"
+    },
+    {
+      "subject": "paradigma",
+      "predicate": "muestra",
+      "object": "relaciones interculturales"
+    },
+    {
+      "subject": "jerarquización",
+      "predicate": "no tiene que ver con",
+      "object": "constante objetiva"
+    },
+    {
+      "subject": "rewording",
+      "predicate": "no define únicamente",
+      "object": "traducción"
+    },
+    {
+      "subject": "campo de investigación",
+      "predicate": "debe superar",
+      "object": "intertextual"
+    },
+    {
+      "subject": "Románticos alemanes",
+      "predicate": "encarnan",
+      "object": "enfoque metafísico"
+    },
+    {
+      "subject": "árabe",
+      "predicate": "había sido",
+      "object": "lengua dominante"
+    },
+    {
+      "subject": "traducción contra Babel",
+      "predicate": "es contra",
+      "object": "empirismo"
+    },
+    {
+      "subject": "teoría de la literatura",
+      "predicate": "se relaciona con",
+      "object": "intertextualidad"
+    },
+    {
+      "subject": "Cervantes",
+      "predicate": "explica que",
+      "object": "manuscrito"
+    }
+  ],
+  "stats": {
+    "num_entities": 245,
+    "num_edge_types": 141,
+    "num_relations": 247
+  }
+}

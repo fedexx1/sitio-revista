@@ -1,0 +1,320 @@
+{
+  "generated": "2025-12-27T16:29:50.093958",
+  "network_stats": {
+    "nodes": 374,
+    "edges": 438,
+    "density": 0.003139739932043985,
+    "num_authors": 16,
+    "num_cited_only": 358,
+    "num_communities": 10,
+    "reciprocity": 0.0091324200913242,
+    "avg_in_degree": 1.1711229946524064,
+    "avg_out_degree": 1.1711229946524064
+  },
+  "top_cited": [
+    {
+      "id": "borges",
+      "name": "Jorge Borges",
+      "centrality": 0.01876675603217158
+    },
+    {
+      "id": "samuel_beckett",
+      "name": "Samuel Beckett",
+      "centrality": 0.010723860589812333
+    },
+    {
+      "id": "paul_valery",
+      "name": "Ambroise Valéry",
+      "centrality": 0.010723860589812333
+    },
+    {
+      "id": "james_joyce",
+      "name": "James Joyce",
+      "centrality": 0.010723860589812333
+    },
+    {
+      "id": "baudelaire",
+      "name": "Charles Baudelaire",
+      "centrality": 0.010723860589812333
+    },
+    {
+      "id": "friedrich_nietzsche",
+      "name": "Friedrich Nietzsche",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "kafka",
+      "name": "Franz Kafka",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "aristoteles",
+      "name": "Aristóteles",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "jesus",
+      "name": "de Nazaret Jesús",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "pascal",
+      "name": "Blaise Pascal",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "michel_foucault",
+      "name": "Michel Foucault",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "todorov",
+      "name": "Tzvetan Todorov",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "georges_bataille",
+      "name": "Georges Bataille",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "virgilio_piniera",
+      "name": "Virgilio Piñera",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "shakespeare",
+      "name": "William Shakespeare",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "balzac",
+      "name": "Honoré Balzac",
+      "centrality": 0.00804289544235925
+    },
+    {
+      "id": "jorge_jinkis",
+      "name": "Jorge Jinkis",
+      "centrality": 0.005361930294906166
+    },
+    {
+      "id": "ernest_renan",
+      "name": "Joseph Renan",
+      "centrality": 0.005361930294906166
+    },
+    {
+      "id": "leon_bloy",
+      "name": "Léon Bloy",
+      "centrality": 0.005361930294906166
+    },
+    {
+      "id": "ezra_pound",
+      "name": "Ezra Pound",
+      "centrality": 0.005361930294906166
+    }
+  ],
+  "top_pagerank": [
+    {
+      "id": "jesus",
+      "name": "de Nazaret Jesús",
+      "pagerank": 0.004468242967140262
+    },
+    {
+      "id": "silvina_ocampo",
+      "name": "Silvina Ocampo",
+      "pagerank": 0.00424368399885841
+    },
+    {
+      "id": "esteban_echeverria",
+      "name": "Esteban Echeverría",
+      "pagerank": 0.004112793579473899
+    },
+    {
+      "id": "ruben_dario",
+      "name": "Rubén Darío",
+      "pagerank": 0.0040045613536493245
+    },
+    {
+      "id": "borges",
+      "name": "Jorge Borges",
+      "pagerank": 0.003985523198003213
+    },
+    {
+      "id": "rabelais",
+      "name": "François Rabelais",
+      "pagerank": 0.0034392082345443124
+    },
+    {
+      "id": "felisberto_hernandez",
+      "name": "Felisberto Hernández",
+      "pagerank": 0.003283133645404793
+    },
+    {
+      "id": "leon_bloy",
+      "name": "Léon Bloy",
+      "pagerank": 0.0031972843030794694
+    },
+    {
+      "id": "hugo_savino",
+      "name": "Hugo Savino",
+      "pagerank": 0.0031774218836594283
+    },
+    {
+      "id": "cabrera_infante",
+      "name": "Guillermo Cabrera Infante",
+      "pagerank": 0.003165247519565369
+    },
+    {
+      "id": "virgilio_piniera",
+      "name": "Virgilio Piñera",
+      "pagerank": 0.003149829062498037
+    },
+    {
+      "id": "mallarme",
+      "name": "Stéphane Mallarmé",
+      "pagerank": 0.0031347235973521732
+    },
+    {
+      "id": "edouard_drumont",
+      "name": "Édouard Drumont",
+      "pagerank": 0.003098074201649812
+    },
+    {
+      "id": "andre_gide",
+      "name": "André Gide",
+      "pagerank": 0.0030881424534034644
+    },
+    {
+      "id": "freud",
+      "name": "Sigmund Freud",
+      "pagerank": 0.0030473613937259444
+    },
+    {
+      "id": "luis_gusman",
+      "name": "Luis Gusmán",
+      "pagerank": 0.0030136796434861086
+    },
+    {
+      "id": "ernesto_sabato",
+      "name": "Ernesto Sabato",
+      "pagerank": 0.0030136796434861086
+    },
+    {
+      "id": "cecilia_de_benedetti",
+      "name": "Cecilia Benedit de Debenedetti",
+      "pagerank": 0.0030136796434861086
+    },
+    {
+      "id": "samuel_beckett",
+      "name": "Samuel Beckett",
+      "pagerank": 0.0030127137036062485
+    },
+    {
+      "id": "paul_valery",
+      "name": "Ambroise Valéry",
+      "pagerank": 0.003003510665336759
+    }
+  ],
+  "top_betweenness": [
+    {
+      "id": "jorge_jinkis",
+      "name": "Jorge Jinkis",
+      "betweenness": 0.0006774481824209403
+    },
+    {
+      "id": "leo_strauss",
+      "name": "Leo Strauss",
+      "betweenness": 0.0005909654357289054
+    },
+    {
+      "id": "leon_bloy",
+      "name": "Léon Bloy",
+      "betweenness": 0.0005837585401712358
+    },
+    {
+      "id": "pascal_bonitzer",
+      "name": "Pascal Bonitzer",
+      "betweenness": 0.00018737928449940903
+    },
+    {
+      "id": "ana_barrenechea",
+      "name": "Ana Barrenechea",
+      "betweenness": 0.00012251722448038282
+    },
+    {
+      "id": "sylvia_molloy",
+      "name": "Sylvia Molloy",
+      "betweenness": 0.00011531032892271325
+    },
+    {
+      "id": "mario_levin",
+      "name": "Mario Levin",
+      "betweenness": 0.00010089653780737409
+    },
+    {
+      "id": "emile_zola",
+      "name": "Émile Zola",
+      "betweenness": 3.603447778834789e-05
+    },
+    {
+      "id": "luis_gusman",
+      "name": "Luis Gusmán",
+      "betweenness": 2.1620686673008734e-05
+    },
+    {
+      "id": "friedrich_nietzsche",
+      "name": "Friedrich Nietzsche",
+      "betweenness": 0.0
+    },
+    {
+      "id": "samuel_beckett",
+      "name": "Samuel Beckett",
+      "betweenness": 0.0
+    },
+    {
+      "id": "ernest_renan",
+      "name": "Joseph Renan",
+      "betweenness": 0.0
+    },
+    {
+      "id": "martin_lutero",
+      "name": "Martín Lutero",
+      "betweenness": 0.0
+    },
+    {
+      "id": "leopoldo_lugones",
+      "name": "Leopoldo Lugones",
+      "betweenness": 0.0
+    },
+    {
+      "id": "paul_valery",
+      "name": "Ambroise Valéry",
+      "betweenness": 0.0
+    },
+    {
+      "id": "eduardo_gruner",
+      "name": "Eduardo Grüner",
+      "betweenness": 0.0
+    },
+    {
+      "id": "maurice_blanchot",
+      "name": "Maurice Blanchot",
+      "betweenness": 0.0
+    },
+    {
+      "id": "kafka",
+      "name": "Franz Kafka",
+      "betweenness": 0.0
+    },
+    {
+      "id": "james_joyce",
+      "name": "James Joyce",
+      "betweenness": 0.0
+    },
+    {
+      "id": "louis_ferdinand_celine",
+      "name": "Louis-Ferdinand Céline",
+      "betweenness": 0.0
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "metrics": {
+    "figure_recall": 0.8888888888888888,
+    "concept_recall": 1.0,
+    "concept_precision": 0.02558999147000284,
+    "total_figures": 16,
+    "total_concepts": 3517
+  },
+  "found_figures": [
+    "Maurice Blanchot",
+    "Friedrich Nietzsche",
+    "Sigmund Freud",
+    "Franz Kafka",
+    "Jorge Luis Borges",
+    "Ruben Dario",
+    "Esteban Echeverria",
+    "Silvina Ocampo",
+    "Guillermo Cabrera Infante",
+    "Gunter Grass",
+    "Paul Valery",
+    "Charles Baudelaire",
+    "Samuel Beckett",
+    "James Joyce",
+    "Louis-Ferdinand Celine",
+    "William Faulkner"
+  ],
+  "missing_figures": [
+    "Jacques Lacan",
+    "Witold Gombrowicz"
+  ],
+  "found_concepts": [
+    "lenguaje",
+    "realismo",
+    "transgresion",
+    "ausencia",
+    "vanguardia",
+    "traduccion",
+    "goce",
+    "literatura",
+    "culpabilidad",
+    "muerte",
+    "fidelidad",
+    "voracidad",
+    "fantastico",
+    "lectura",
+    "solipsismo",
+    "vacio",
+    "escritura",
+    "letra",
+    "modernismo",
+    "traicion",
+    "deseo"
+  ],
+  "missing_concepts": [],
+  "top_concepts": [
+    [
+      "escritura",
+      12
+    ],
+    [
+      "literatura",
+      11
+    ],
+    [
+      "muerte",
+      10
+    ],
+    [
+      "historia",
+      8
+    ],
+    [
+      "palabra",
+      8
+    ],
+    [
+      "realismo",
+      7
+    ],
+    [
+      "compromiso",
+      6
+    ],
+    [
+      "hombre",
+      6
+    ],
+    [
+      "sentido",
+      6
+    ],
+    [
+      "poder",
+      6
+    ],
+    [
+      "belleza",
+      6
+    ],
+    [
+      "experiencia",
+      6
+    ],
+    [
+      "destino",
+      6
+    ],
+    [
+      "saber",
+      6
+    ],
+    [
+      "realidad",
+      6
+    ],
+    [
+      "lector",
+      6
+    ],
+    [
+      "ironia",
+      6
+    ],
+    [
+      "lengua",
+      6
+    ],
+    [
+      "escritor",
+      5
+    ],
+    [
+      "traicion",
+      5
+    ],
+    [
+      "censura",
+      5
+    ],
+    [
+      "significado",
+      5
+    ],
+    [
+      "creacion",
+      5
+    ],
+    [
+      "arte",
+      5
+    ],
+    [
+      "orden",
+      5
+    ],
+    [
+      "origen",
+      5
+    ],
+    [
+      "lenguaje",
+      5
+    ],
+    [
+      "sitio",
+      5
+    ],
+    [
+      "tierra",
+      5
+    ],
+    [
+      "transgresion",
+      5
+    ],
+    [
+      "imagen",
+      5
+    ],
+    [
+      "obra",
+      5
+    ],
+    [
+      "jorge jinkis",
+      4
+    ],
+    [
+      "generos",
+      4
+    ],
+    [
+      "palabras",
+      4
+    ],
+    [
+      "centro",
+      4
+    ],
+    [
+      "modernidad",
+      4
+    ],
+    [
+      "ideologias",
+      4
+    ],
+    [
+      "poesia",
+      4
+    ],
+    [
+      "pintura",
+      4
+    ],
+    [
+      "eduardo gruner",
+      4
+    ],
+    [
+      "causa",
+      4
+    ],
+    [
+      "pound",
+      4
+    ],
+    [
+      "deseo",
+      4
+    ],
+    [
+      "dios",
+      4
+    ],
+    [
+      "principio",
+      4
+    ],
+    [
+      "luis gusman",
+      4
+    ],
+    [
+      "corriente",
+      4
+    ],
+    [
+      "ficcion",
+      4
+    ],
+    [
+      "diferencia",
+      4
+    ]
+  ]
+}

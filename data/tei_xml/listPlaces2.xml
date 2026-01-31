@@ -1,0 +1,1148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listPlace xmlns="http://www.tei-c.org/ns/1.0">
+    
+    <place xml:id="berlin">
+        <placeName>Berlín</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2950159</idno>
+    </place>
+    
+    <place xml:id="nueva_york">
+        <placeName>Nueva York</placeName>
+        <location>
+            <country key="US">Estados Unidos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/5128581</idno>
+    </place>
+    
+    <place xml:id="glencoe">
+        <placeName>Glencoe</placeName>
+        <location>
+            <country key="US">Estados Unidos</country>
+            <region type="state">Illinois</region>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/4894078</idno>
+    </place>
+    
+    <place xml:id="chicago">
+        <placeName>Chicago</placeName>
+        <location>
+            <country key="US">Estados Unidos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/4887398</idno>
+    </place>
+    
+    <place xml:id="atenas">
+        <placeName>Atenas</placeName>
+        <location>
+            <country key="GR">Grecia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/264371</idno>
+    </place>
+    
+    <place xml:id="holanda">
+        <placeName>Países Bajos</placeName>
+        <location>
+            <country key="NL">Países Bajos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2750405</idno>
+    </place>
+    
+    <place xml:id="inglaterra">
+        <placeName>Inglaterra</placeName>
+        <location>
+            <country key="GB">Reino Unido</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/6269131</idno>
+    </place>
+    
+    <place xml:id="francia">
+        <placeName>Francia</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3017382</idno>
+    </place>
+    
+    <place xml:id="alemania">
+        <placeName>Alemania</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2921044</idno>
+    </place>
+    
+    <place xml:id="reino_napoles">
+        <placeName>Reino de Nápoles</placeName>
+        <placeName type="official" xml:lang="la">Regnum Neapolitanum</placeName>    
+        <state type="existence"><desc><date from="1282" to="1816">1282-1816</date></desc></state>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q173065</idno>
+    </place>
+    
+    <place xml:id="monte_cassino">
+        <placeName>Abadía de Montecassino</placeName>
+        <location>
+            <country key="IT">Italia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3173005</idno>
+    </place>
+    
+    <place xml:id="turena">
+        <placeName>Turena</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q605051</idno>
+    </place>
+    
+    <place xml:id="espania">
+        <placeName>España</placeName>
+        <location>
+            <country key="ES">España</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2510769</idno>
+    </place>
+    
+    <place xml:id="buenos_aires_ciudad">
+        <placeName>Buenos Aires</placeName>
+        <location>
+            <country key="AR">Argentina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3435910</idno>
+    </place>
+    
+    <place xml:id="ciudad_mexico">
+        <placeName>Ciudad de México</placeName>
+        <location>
+            <country key="MX">México</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3530597</idno>
+    </place>
+    
+    <place xml:id="pittsburgh">
+        <placeName>Pittsburgh</placeName>
+        <location>
+            <country key="US">Estados Unidos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/5206379</idno>
+    </place>
+    
+    <place xml:id="paris">
+        <placeName>París</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2988507</idno>
+    </place>
+    
+    <place xml:id="santiago_chile">
+        <placeName>Santiago de Chile</placeName>
+        <location>
+            <country key="CL">Chile</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3871336</idno>
+    </place>
+    
+    <place xml:id="habana">
+        <placeName>La Habana</placeName>
+        <location>
+            <country key="CU">Cuba</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3553478</idno>
+    </place>
+    
+    <place xml:id="roma">
+        <placeName>Roma</placeName>
+        <location>
+            <country key="IT">Italia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3169070</idno>
+    </place>
+    
+    <place xml:id="polonia">
+        <placeName>Polonia</placeName>
+        <location>
+            <country key="PL">Polonia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/798544</idno>
+    </place>
+    
+    <place xml:id="argentina">
+        <placeName>Argentina</placeName>
+        <location>
+            <country key="AR">Argentina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3865483</idno>
+    </place>
+    
+    <place xml:id="cuba">
+        <placeName>Cuba</placeName>
+        <location>
+            <country key="CU">Cuba</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3562981</idno>
+    </place>
+    
+    <place xml:id="brasil">
+        <placeName>Brasil</placeName>
+        <location>
+            <country key="BR">Brasil</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3469034</idno>
+    </place>
+    
+    <place xml:id="fray_bentos">
+        <placeName>Fray Bentos</placeName>
+        <location>
+            <country key="UY">Uruguay</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3442568</idno>
+    </place>
+    
+    <place xml:id="estados_unidos">
+        <placeName>Estados Unidos</placeName>
+        <location>
+            <country key="US">Estados Unidos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/6252001</idno>
+    </place>
+    
+    <place xml:id="estacion_dominguez">
+        <placeName>Villa Domínguez (Estación Domínguez)</placeName>
+        <location>
+            <region>Entre Ríos</region>
+            <country key="AR">Argentina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3435030</idno>
+    </place>
+    
+    <place xml:id="entre_rios">
+        <placeName>Entre Ríos</placeName>
+        <location>
+            <country key="AR">Argentina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3434137</idno>
+    </place>
+    
+    <place xml:id="moises_ville">
+        <placeName>Moisés Ville</placeName>
+        <location>
+            <region>Santa Fe</region>
+            <country key="AR">Argentina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3844053</idno>
+    </place>
+    
+    <place xml:id="santa_fe">
+        <placeName>Provincia de Santa Fe</placeName>
+        <location>
+            <country key="AR">Argentina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3836276</idno>
+    </place>
+    
+    <place xml:id="medan">
+        <placeName>Médan</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2994785</idno>
+    </place>
+    
+    <place xml:id="isla_diablo">
+        <placeName>Isla del Diablo</placeName>
+        <location>
+            <country key="GF">Guayana Francesa</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3381836</idno>
+    </place>
+    
+    <place xml:id="argelia">
+        <placeName>Argelia</placeName>
+        <location>
+            <country key="DZ">Argelia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2589581</idno>
+    </place>
+    
+    <place xml:id="rusia">
+        <placeName>Rusia</placeName>
+        <location>
+            <country key="RU">Rusia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2017370</idno>
+    </place>
+    
+    <place xml:id="palestina">
+        <placeName>Palestina</placeName>
+        <location>
+            <country key="PS">Palestina</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/6254930</idno>
+    </place>
+    
+    <place xml:id="hungria">
+        <placeName>Hungría</placeName>
+        <location>
+            <country key="HU">Hungría</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/719819</idno>
+    </place>
+    
+    <place xml:id="dresden">
+        <placeName>Dresden</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2935022</idno>
+    </place>
+    
+    <place xml:id="israel">
+        <placeName>Israel</placeName>
+        <location>
+            <country key="IL">Israel</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/294640</idno>
+    </place>
+    
+    <place xml:id="york">
+        <placeName>York</placeName>
+        <location>
+            <country key="GB">Reino Unido</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2633352</idno>
+    </place>
+    
+    <place xml:id="auvernia">
+        <placeName>Auvernia</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1193946</idno>
+    </place>
+    
+    <place xml:id="frankfurt">
+        <placeName>Frankfurt am Main</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2925533</idno>
+    </place>
+    
+    <place xml:id="francia_ii_republica">
+        <placeName>Segunda República Francesa</placeName>
+        <placeName type="official" xml:lang="fr">République française</placeName>
+        <state type="existence"><desc><date from="1848-02-24" to="1852-12-02">1848-1852</date></desc></state>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q58326</idno>     
+    </place>
+    
+    <place xml:id="bratislava">
+        <placeName>Bratislava</placeName>
+        <location>
+            <country key="SK">Eslovaquia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3060972</idno>
+    </place>
+    
+    <place xml:id="hamburgo">
+        <placeName>Hamburgo</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2911298</idno>
+    </place>
+    
+    <place xml:id="vilna">
+        <placeName>Vilna</placeName>
+        <location>
+            <country key="LT">Lituania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/593116</idno>
+    </place>
+    
+    <place xml:id="wothinia">
+        <placeName>Volinia</placeName>
+        <placeName type="variant">Wothinia</placeName>
+        <location>
+            <region>Europa del Este</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q7530</idno>
+    </place>
+    
+    <place xml:id="odesa">
+        <placeName>Odesa</placeName>
+        <location>
+            <country key="UA">Ucrania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/698740</idno>
+    </place>
+    
+    <place xml:id="crimea">
+        <placeName>Crimea</placeName>
+        <location>
+            <region>Mar Negro</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q7835</idno>
+    </place>
+    
+    <place xml:id="ii_imperio_francia">
+        <placeName>Segundo Imperio Francés</placeName>
+        <placeName type="official" xml:lang="fr">Second Empire</placeName>
+        <state type="existence"><desc><date from="1852-12-02" to="1870-09-04">1852-1870</date></desc></state>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q71092</idno>
+        
+    </place>
+    
+    <place xml:id="aix">
+        <placeName>Aix-en-Provence</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3038354</idno>
+    </place>
+    
+    <place xml:id="marsella">
+        <placeName>Marsella</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2995469</idno>
+    </place>
+    
+    <place xml:id="anjou">
+        <placeName>Anjou</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q107426</idno>
+    </place>
+    
+    <place xml:id="colonia_alemania">
+        <placeName>Colonia</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2886242</idno>
+    </place>
+    
+    <place xml:id="londres">
+        <placeName>Londres</placeName>
+        <location>
+            <country key="GB">Reino Unido</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2643743</idno>
+    </place>
+    
+    <place xml:id="praga">
+        <placeName>Praga</placeName>
+        <location>
+            <country key="CZ">República Checa</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3067696</idno>
+    </place>
+    
+    <place xml:id="jerusalen">
+        <placeName>Jerusalén</placeName>
+        <location>
+            <country key="IL">Israel</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/281184</idno>
+    </place>
+    
+    <place xml:id="friburgo">
+        <placeName>Friburgo</placeName>
+        <location>
+            <country key="CH">Suiza</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2660718</idno>
+    </place>
+    
+    <place xml:id="leipzig">
+        <placeName>Leipzig</placeName>
+        <location>
+            <country key="DE">Alemania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2879139</idno>
+    </place>
+    
+    <place xml:id="bruselas">
+        <placeName>Bruselas</placeName>
+        <location>
+            <country key="BE">Bélgica</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2800866</idno>
+    </place>
+    
+    <place xml:id="filadelfia">
+        <placeName>Filadelfia</placeName>
+        <location>
+            <country key="US">Estados Unidos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/4560349</idno>
+    </place>
+    
+    <place xml:id="edinburgo">
+        <placeName>Edimburgo</placeName>
+        <location>
+            <country key="GB">Reino Unido</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2650225</idno>
+    </place>
+    
+    <place xml:id="babilonia">
+        <placeName>Babilonia</placeName>
+        <location>
+            <country key="IQ">Irak</country>
+            <region>Mesopotamia</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5684</idno>
+    </place>
+    
+    <place xml:id="egipto">
+        <placeName>Egipto</placeName>
+        <location>
+            <country key="EG">Egipto</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/357994</idno>
+    </place>
+    
+    <place xml:id="danubio_rio">
+        <placeName>Río Danubio</placeName>
+        <location>
+            <region>Europa Central y Oriental</region>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/791630</idno>
+    </place>
+    
+    <place xml:id="africa_septentrional">
+        <placeName>África septentrional</placeName>
+        <location>
+            <region>África</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q27381</idno>
+    </place>
+    
+    <place xml:id="mar_rojo">
+        <placeName>Mar Rojo</placeName>
+        <location>
+            <region>África / Asia</region>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/350155</idno>
+    </place>
+    
+    <place xml:id="foligno">
+        <placeName>Foligno</placeName>
+        <location>
+            <country key="IT">Italia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3176854</idno>
+    </place>
+    
+    <place xml:id="sodoma">
+        <placeName>Sodoma</placeName>
+        <location>
+            <region>Canaán</region>
+            <region>Mar Muerto</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3297078</idno>
+    </place>
+    
+    <place xml:id="argel">
+        <placeName>Argel</placeName>
+        <location>
+            <country key="DZ">Argelia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2507480</idno>
+    </place>
+    
+    <place xml:id="varsovia">
+        <placeName>Varsovia</placeName>
+        <location>
+            <country key="PL">Polonia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/756135</idno>
+    </place>
+    
+    <place xml:id="gomorra">
+        <placeName>Gomorra</placeName>
+        <location>
+            <region>Canaán</region>
+            <region>Mar Muerto</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1069011</idno>
+    </place>
+    
+    <place xml:id="valle_mamre">
+        <placeName>Mamre</placeName>
+        <placeName type="variant">Valle de Mamre</placeName>
+        <location>
+            <region>Hebrón</region>
+            <region>Canaán</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2143048</idno>
+    </place>
+    
+    <place xml:id="sinai">
+        <placeName>Monte Sinaí</placeName>
+        <location>
+            <country key="EG">Egipto</country>
+            <region>Península del Sinaí</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q377485</idno>
+    </place>
+    
+    <place xml:id="samaria">
+        <placeName>Samaria</placeName>
+        <location>
+            <region>Canaán</region>
+            <region>Cisjordania</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1757438</idno>
+    </place>
+    
+    <place xml:id="antony_francia">
+        <placeName>Antony</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3232845</idno>
+    </place>
+    
+    <place xml:id="gdansk">
+        <placeName>Gdańsk</placeName>
+        <placeName type="variant" xml:lang="de">Danzig</placeName>
+        <location>
+            <country key="PL">Polonia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3099434</idno>
+    </place>
+    
+    <place xml:id="caracas">
+        <placeName>Caracas</placeName>
+        <location>
+            <country key="VE">Venezuela</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3646738</idno>
+    </place>
+    
+    <place xml:id="america">
+        <placeName>América</placeName>
+        <location>
+            <region type="continent">América</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q828</idno>
+    </place>
+    
+    <place xml:id="america_norte">
+        <placeName>América del Norte</placeName>
+        <location>
+            <region type="continent">América</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q49</idno>
+    </place>
+    
+    <place xml:id="america_sur">
+        <placeName>América del Sur</placeName>
+        <location>
+            <region type="continent">América</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q18</idno>
+    </place>
+    
+    <place xml:id="america_latina">
+        <placeName>América Latina</placeName>
+        <location>
+            <region type="cultural_region">América</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q12585</idno>
+    </place>
+    
+    <place xml:id="hispanoamerica">
+        <placeName>Hispanoamérica</placeName>
+        <location>
+            <region type="cultural_region">América</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q653884</idno>
+    </place>
+    
+    <place xml:id="junin_peru">
+        <placeName>Junín</placeName>
+        <location>
+            <country key="PE">Perú</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3937486</idno>
+    </place>
+    
+    <place xml:id="madrid">
+        <placeName>Madrid</placeName>
+        <location>
+            <country key="ES">España</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3117735</idno>
+    </place>
+    
+    <place xml:id="mexico">
+        <placeName>México</placeName>
+        <location>
+            <country key="MX">México</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3996063</idno>
+    </place>
+    
+    <place xml:id="anvers">
+        <placeName>Amberes</placeName>
+        <placeName type="variant" xml:lang="fr">Anvers</placeName>
+        <location>
+            <country key="BE">Bélgica</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2803138</idno>
+    </place>
+    
+    <place xml:id="italia">
+        <placeName>Italia</placeName>
+        <location>
+            <country key="IT">Italia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3175395</idno>
+    </place>
+    
+    <place xml:id="babel">
+        <placeName>Babel</placeName>
+        <placeName type="variant">Torre de Babel</placeName>
+        <location>
+            <region type="biblical">Sinar</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q41213</idno>
+    </place>
+    
+    <place xml:id="irlanda">
+        <placeName>Irlanda</placeName>
+        <location>
+            <country key="IE">Irlanda</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2963597</idno>
+    </place>
+    
+    <place xml:id="austria">
+        <placeName>Austria</placeName>
+        <location>
+            <country key="AT">Austria</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2782113</idno>
+    </place>
+    
+    <place xml:id="suiza">
+        <placeName>Suiza</placeName>
+        <location>
+            <country key="CH">Suiza</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2658434</idno>
+    </place>
+    
+    <place xml:id="paises_bajos">
+        <placeName>Países Bajos</placeName>
+        <location>
+            <country key="NL">Países Bajos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2750405</idno>
+    </place>
+    
+    <place xml:id="escocia">
+        <placeName>Escocia</placeName>
+        <location>
+            <country key="GB">Reino Unido</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2638360</idno>
+    </place>
+    
+    <place xml:id="marruecos">
+        <placeName>Marruecos</placeName>
+        <location>
+            <country key="MA">Marruecos</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2542007</idno>
+    </place>
+    
+    <place xml:id="canada">
+        <placeName>Canadá</placeName>
+        <location>
+            <country key="CA">Canadá</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/6251999</idno>
+    </place>
+    
+    <place xml:id="uzbekistan">
+        <placeName>Uzbekistán</placeName>
+        <location>
+            <country key="UZ">Uzbekistán</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/1512440</idno>
+    </place>
+    
+    <place xml:id="iran">
+        <placeName>Irán</placeName>
+        <location>
+            <country key="IR">Irán</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/130758</idno>
+    </place>
+    
+    <place xml:id="suecia">
+        <placeName>Suecia</placeName>
+        <location>
+            <country key="SE">Suecia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2661886</idno>
+    </place>
+    
+    <place xml:id="turquia">
+        <placeName>Turquía</placeName>
+        <location>
+            <country key="TR">Turquía</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/298795</idno>
+    </place>
+    
+    <place xml:id="dinamarca">
+        <placeName>Dinamarca</placeName>
+        <location>
+            <country key="DK">Dinamarca</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2623032</idno>
+    </place>
+    
+    <place xml:id="judea">
+        <placeName>Judea</placeName>
+        <location>
+            <region>Canaán</region>
+            <region>Israel / Palestina</region>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/283445</idno>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q104028</idno>
+    </place>
+    
+    <place xml:id="moscu">
+        <placeName>Moscú</placeName>
+        <location>
+            <country key="RU">Rusia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/524901</idno>
+    </place>
+    
+    <place xml:id="belgica">
+        <placeName>Bélgica</placeName>
+        <location>
+            <country key="BE">Bélgica</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2802361</idno>
+    </place>
+    
+    <place xml:id="grecia">
+        <placeName>Grecia</placeName>
+        <location>
+            <country key="GR">Grecia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/390903</idno>
+    </place>
+    
+    <place xml:id="reino_unido">
+        <placeName>Reino Unido</placeName>
+        <location>
+            <country key="GB">Reino Unido</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2635167</idno>
+    </place>
+    
+    <place xml:id="bulgaria">
+        <placeName>Bulgaria</placeName>
+        <location>
+            <country key="BG">Bulgaria</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/732800</idno>
+    </place>
+    
+    <place xml:id="japon">
+        <placeName>Japón</placeName>
+        <location>
+            <country key="JP">Japón</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/1861060</idno>
+    </place>
+    
+    <place xml:id="letonia">
+        <placeName>Letonia</placeName>
+        <location>
+            <country key="LV">Letonia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/458258</idno>
+    </place>
+    
+    <place xml:id="vietnam">
+        <placeName>Vietnam</placeName>
+        <location>
+            <country key="VN">Vietnam</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/1562822</idno>
+    </place>
+    
+    <place xml:id="arabia_saudita">
+        <placeName>Arabia Saudita</placeName>
+        <location>
+            <country key="SA">Arabia Saudita</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/102358</idno>
+    </place>
+    
+    <place xml:id="colombia">
+        <placeName>Colombia</placeName>
+        <location>
+            <country key="CO">Colombia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3686110</idno>
+    </place>
+    
+    <place xml:id="uruguay">
+        <placeName>Uruguay</placeName>
+        <location>
+            <country key="UY">Uruguay</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3439705</idno>
+    </place>
+    
+    <place xml:id="republica_checa">
+        <placeName>República Checa</placeName>
+        <location>
+            <country key="CZ">República Checa</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3077311</idno>
+    </place>
+    
+    <place xml:id="bielorrusia">
+        <placeName>Bielorrusia</placeName>
+        <location>
+            <country key="BY">Bielorrusia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/630336</idno>
+    </place>
+    
+    <place xml:id="ucrania">
+        <placeName>Ucrania</placeName>
+        <location>
+            <country key="UA">Ucrania</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/690791</idno>
+    </place>
+    
+    <place xml:id="nicaragua">
+        <placeName>Nicaragua</placeName>
+        <location>
+            <country key="NI">Nicaragua</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3617476</idno>
+    </place>
+    
+    <place xml:id="chile">
+        <placeName>Chile</placeName>
+        <location>
+            <country key="CL">Chile</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3895114</idno>
+    </place>
+    
+    <place xml:id="galilea">
+        <placeName>Galilea</placeName>
+        <location>
+            <region>Canaán</region>
+            <region>Israel</region>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/294932</idno>
+    </place>
+    
+    <place xml:id="ecuador">
+        <placeName>Ecuador</placeName>
+        <location>
+            <country key="EC">Ecuador</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3658394</idno>
+    </place>
+    
+    <place xml:id="guatemala">
+        <placeName>Guatemala</placeName>
+        <location>
+            <country key="GT">Guatemala</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3595528</idno>
+    </place>
+    
+    <place xml:id="republica_dominicana">
+        <placeName>República Dominicana</placeName>
+        <location>
+            <country key="DO">República Dominicana</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3508796</idno>
+    </place>
+    
+    <place xml:id="peru">
+        <placeName>Perú</placeName>
+        <location>
+            <country key="PE">Perú</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3932488</idno>
+    </place>
+    
+    <place xml:id="etiopia">
+        <placeName>Etiopía</placeName>
+        <location>
+            <country key="ET">Etiopía</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/337996</idno>
+    </place>
+    
+    <place xml:id="tunez">
+        <placeName>Túnez</placeName>
+        <location>
+            <country key="TN">Túnez</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2464461</idno>
+    </place>
+    
+    <place xml:id="santander">
+        <placeName>Santander</placeName>
+        <location>
+            <country key="ES">España</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3109718</idno>
+    </place>
+    
+    <place xml:id="portugal">
+        <placeName>Portugal</placeName>
+        <location>
+            <country key="PT">Portugal</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2264397</idno>
+    </place>
+    
+    <place xml:id="lisboa">
+        <placeName>Lisboa</placeName>
+        <location>
+            <country key="PT">Portugal</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2267057</idno>
+    </place>
+    
+    <place xml:id="lima">
+        <placeName>Lima</placeName>
+        <location>
+            <country key="PE">Perú</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3936456</idno>
+    </place>
+    
+    <place xml:id="africa">
+        <placeName>África</placeName>
+        <location>
+            <region type="continent">África</region>
+        </location>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q15</idno>
+    </place>
+    
+    <place xml:id="saint_martin_ardeche">
+        <placeName>Saint-Martin-d'Ardèche</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2978427</idno>
+    </place>
+    
+    <place xml:id="bourg_saint_andeol">
+        <placeName>Bourg-Saint-Andéol</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3030953</idno>
+    </place>
+    
+    <place xml:id="perpignan">
+        <placeName>Perpiñán</placeName>
+        <placeName type="variant" xml:lang="fr">Perpignan</placeName>
+        <location>
+            <country key="FR">Francia</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/2987914</idno>
+    </place>
+    
+    <place xml:id="andorra">
+        <placeName>Andorra</placeName>
+        <location>
+            <country key="AD">Andorra</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3041565</idno>
+    </place>
+    
+    <place xml:id="seo_de_urgel">
+        <placeName>Seo de Urgel</placeName>
+        <placeName type="variant" xml:lang="ca">La Seu d'Urgell</placeName>
+        <location>
+            <country key="ES">España</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3109143</idno>
+    </place>
+    
+    <place xml:id="barcelona">
+        <placeName>Barcelona</placeName>
+        <location>
+            <country key="ES">España</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3128760</idno>
+    </place>
+    
+    <place xml:id="san_sebastian_espania">
+        <placeName>San Sebastián</placeName>
+        <placeName type="variant" xml:lang="eu">Donostia</placeName>
+        <location>
+            <country key="ES">España</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3110044</idno>
+    </place>
+    
+    <place xml:id="venezuela">
+        <placeName>Venezuela</placeName>
+        <location>
+            <country key="VE">Venezuela</country>
+        </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/3625428</idno>
+    </place>
+    
+    <place xml:id="francia_iii_republica">
+        <placeName>Tercera República Francesa</placeName>
+        <placeName type="official" xml:lang="fr">République française</placeName>
+        <state type="existence">
+            <desc><date from="1870-09-04" to="1940-07-10">1870-1940</date></desc>
+        </state>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q70802</idno>      
+    </place>
+    
+    <place xml:id="dalmacia">
+        <placeName>Dalmacia</placeName>
+        <location>
+            <region type="historical">Provincia Romana</region>
+            <country key="HR">Croacia</country> </location>
+        <idno type="URI" subtype="geonames">https://www.geonames.org/8378497</idno>
+    </place>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+</listPlace>

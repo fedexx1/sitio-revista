@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listOrg xmlns="http://www.tei-c.org/ns/1.0">
+
+    <org xml:id="ed_anagrama">
+    <orgName>Editorial Anagrama</orgName>
+    <location>
+        <country key="ES" ref="#espania">España</country>
+    </location>
+    <event type="founding"><p><date when="1969"/></p></event>
+    <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q8772125</idno>
+</org>
+
+    <org xml:id="ed_minuit">
+        <orgName>Les Éditions de Minuit</orgName>
+        <location>
+            <country key="FR" ref="#francia">Francia</country>
+        </location>
+        <event type="founding"><p><date when="1941"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q273829</idno>
+    </org>
+
+    <org xml:id="ed_flammarion">
+        <orgName>Éditions Flammarion</orgName>
+        <location>
+            <country key="FR" ref="#francia">Francia</country>
+        </location>
+        <event type="founding"><p><date when="1875"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3117417</idno>
+    </org>
+
+    <org xml:id="ed_seuil">
+        <orgName>Éditions du Seuil</orgName>
+        <location>
+            <country key="FR" ref="#francia">Francia</country>
+        </location>
+        <event type="founding"><p><date when="1935"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2635075</idno>
+    </org>
+
+    <org xml:id="ed_monte_avila">
+        <orgName>Monte Ávila Editores</orgName>
+        <location>
+            <country key="VE" ref="#venezuela">Venezuela</country>
+        </location>
+        <event type="founding"><p><date when="1968"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q6904972</idno>
+    </org>
+
+    <org xml:id="ed_sudamericana">
+        <orgName>Editorial Sudamericana</orgName>
+        <location>
+            <country key="AR" ref="#argentina">Argentina</country>
+        </location>
+        <event type="founding"><p><date when="1939"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5818714</idno>
+    </org>
+
+    <org xml:id="ed_emece">
+        <orgName>Emecé Editores</orgName>
+        <location>
+            <country key="AR" ref="#argentina">Argentina</country>
+        </location>
+        <event type="founding"><p><date when="1939"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3820907</idno>
+    </org>
+
+    <org xml:id="ed_universitaria">
+        <orgName>Editorial Universitaria</orgName>
+        <location>
+            <country key="CL" ref="#chile">Chile</country>
+        </location>
+        <event type="founding"><p><date when="1947"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q10981248</idno>
+    </org>
+
+    <org xml:id="ed_sur">
+        <orgName>Editorial Sur</orgName>
+        <location>
+            <country key="AR" ref="#argentina">Argentina</country>
+        </location>
+        <event type="founding"><p><date when="1933"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q21530408</idno>
+    </org>
+
+    <org xml:id="ed_argos">
+        <orgName>Editorial Argos</orgName>
+        <location>
+            <placeName ref="#buenos_aires_ciudad">Buenos Aires</placeName>
+            <country key="AR" ref="#argentina">Argentina</country>
+        </location>
+        <event type="publishing"><p><date when="1947"/></p></event>
+    </org>
+
+    <org xml:id="ed_soirat">
+        <orgName>A. Soirat, Éditeur</orgName>
+        <location>
+            <placeName ref="#paris">París</placeName>
+            <country key="FR" ref="#francia">Francia</country>
+        </location>
+        <event type="publishing"><p><date when="1887"/></p></event>
+    </org>
+
+    <org xml:id="ed_eudeba">
+        <orgName>Eudeba (Editorial Universitaria de Buenos Aires)</orgName>
+        <location>
+            <placeName ref="#buenos_aires_ciudad">Buenos Aires</placeName>
+            <country key="AR" ref="#argentina">Argentina</country>
+        </location>
+        <event type="founding"><p><date when="1958"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q8772143</idno>
+    </org>
+
+    <org xml:id="ed_gallimard">
+        <orgName>Éditions Gallimard</orgName>
+        <location>
+            <placeName ref="#paris">París</placeName>
+            <country key="FR" ref="#francia">Francia</country>
+        </location>
+        <event type="founding"><p><date when="1911"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q273819</idno>
+    </org>
+
+    <org xml:id="ed_biblioteca_ayacucho">
+        <orgName>Biblioteca Ayacucho</orgName>
+        <location>
+            <placeName ref="#caracas">Caracas</placeName>
+            <country key="VE" ref="#venezuela">Venezuela</country>
+        </location>
+        <event type="founding"><p><date when="1974"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4903476</idno>
+    </org>
+
+    <org xml:id="ed_aguilar">
+        <orgName>Editorial Aguilar</orgName>
+        <location>
+            <placeName ref="#madrid">Madrid</placeName>
+            <country key="ES" ref="#espania">España</country>
+        </location>
+        <event type="founding"><p><date when="1923"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q27734641</idno>
+    </org>
+
+    <org xml:id="ed_afrodisio_aguado">
+        <orgName>Editorial Afrodisio Aguado</orgName>
+        <location>
+            <placeName ref="#madrid">Madrid</placeName>
+            <country key="ES" ref="#espania">España</country>
+        </location>
+        <event type="founding"><p><date when="1929"/></p></event>
+    </org>
+
+    <org xml:id="ed_fce">
+        <orgName>Fondo de Cultura Económica</orgName>
+        <location>
+            <placeName ref="#ciudad_mexico">Ciudad de México</placeName>
+            <country key="MX" ref="#mexico">México</country>
+        </location>
+        <event type="founding"><p><date when="1934"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3031850</idno>
+    </org>
+
+    <org xml:id="ed_joaquin_mortiz">
+        <orgName>Editorial Joaquín Mortiz</orgName>
+        <location>
+            <placeName ref="#ciudad_mexico">Ciudad de México</placeName>
+            <country key="MX" ref="#mexico">México</country>
+        </location>
+        <event type="founding"><p><date when="1962"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5932261</idno>
+    </org>
+
+    <org xml:id="ed_schocken">
+        <orgName>Schocken Verlag</orgName>
+        <location>
+            <placeName ref="#berlin">Berlín</placeName>
+            <country key="DE" ref="#alemania">Alemania</country>
+        </location>
+        <event type="founding"><p><date when="1931"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1020343</idno>
+    </org>
+
+    <org xml:id="ed_political_science">
+        <orgName>Academy of Political Science</orgName>
+        <location>
+            <placeName ref="#nueva_york">Nueva York</placeName>
+            <country key="US" ref="#estados_unidos">Estados Unidos</country>
+        </location>
+        <event type="founding"><p><date when="1880"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4671521</idno>
+    </org>
+
+    <org xml:id="ed_free_press">
+        <orgName>The Free Press</orgName>
+        <location>
+            <placeName ref="#nueva_york">Nueva York</placeName>
+            <country key="US" ref="#estados_unidos">Estados Unidos</country>
+        </location>
+        <event type="founding"><p><date when="1947"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5499961</idno>
+    </org>
+
+    <org xml:id="ed_basic_books">
+        <orgName>Basic Books</orgName>
+        <location>
+            <placeName ref="#nueva_york">Nueva York</placeName>
+            <country key="US" ref="#estados_unidos">Estados Unidos</country>
+        </location>
+        <event type="founding"><p><date when="1950"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4034881</idno>
+    </org>
+
+    <org xml:id="ed_univ_chicago_press">
+        <orgName>University of Chicago Press</orgName>
+        <location>
+            <placeName ref="#chicago">Chicago</placeName>
+            <country key="US" ref="#estados_unidos">Estados Unidos</country>
+        </location>
+        <event type="founding"><p><date when="1891"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1814982</idno>
+    </org>
+
+    <org xml:id="ed_rialp">
+        <orgName>Ediciones Rialp</orgName>
+        <location>
+            <placeName ref="#madrid">Madrid</placeName>
+            <country key="ES" ref="#espania">España</country>
+        </location>
+        <event type="founding"><p><date when="1948"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q8771956</idno>
+    </org>
+
+    <org xml:id="ed_casa_americas">
+        <orgName>Fondo Editorial Casa de las Américas</orgName>
+        <location>
+            <placeName ref="#habana">La Habana</placeName>
+            <country key="CU" ref="#cuba">Cuba</country>
+        </location>
+        <event type="founding"><p><date when="1959"/></p></event>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q195794</idno>
+    </org>
+
+    <org xml:id="ed_revue_fontaine">
+        <orgName>Editions de la Revue Fontaine</orgName>
+        <location>
+            <placeName ref="#paris">París / Argel</placeName>
+        </location>
+    </org>
+
+
+
+
+</listOrg>

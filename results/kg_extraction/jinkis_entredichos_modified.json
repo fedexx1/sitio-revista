@@ -1,0 +1,1029 @@
+{
+  "source_file": "jinkis_entredichos_1.txt",
+  "text_id": "jinkis_entredichos",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:10:02.336976",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 16634,
+  "entities": [
+    "época",
+    "aprendizaje",
+    "soledad heroica",
+    "suplementos literarios",
+    "cultura",
+    "pereza",
+    "novela familiar",
+    "invención",
+    "independiente",
+    "heroísmo",
+    "centro",
+    "críticos",
+    "prejuicios",
+    "compromiso",
+    "hombre",
+    "odios",
+    "cínico",
+    "portavoz",
+    "estados de ánimo",
+    "hiperreal",
+    "Lugones",
+    "no alineados",
+    "obra",
+    "semiología",
+    "amistad",
+    "transgresión",
+    "franja",
+    "provinciano",
+    "pedantería",
+    "izquierda",
+    "institucionalización",
+    "discontinuidad",
+    "realidad",
+    "censura",
+    "camino",
+    "Valéry",
+    "pinceles",
+    "eclecticismo",
+    "consecuencia ética",
+    "marca de la casa",
+    "deseo",
+    "intelectual",
+    "alegoría",
+    "servidumbre voluntaria",
+    "élites",
+    "religiones",
+    "modalidad artesanal",
+    "orden",
+    "decepción",
+    "humanismo",
+    "conformismo",
+    "escándalo",
+    "reino",
+    "historicismo",
+    "política literaria",
+    "violencia",
+    "Renan",
+    "respuesta singular",
+    "entusiasmo",
+    "reconocimiento",
+    "pasión",
+    "Beckett",
+    "impuestos",
+    "alforja",
+    "neolacanismo",
+    "originalidad",
+    "posibilidad",
+    "relativismo histórico",
+    "rey",
+    "indiferencia",
+    "Lutero",
+    "literatura",
+    "error",
+    "ideologías",
+    "tercera posición",
+    "sufrimiento",
+    "arte",
+    "realismo",
+    "continuidad",
+    "filosofía",
+    "libertad",
+    "Suplemento",
+    "Leo Strauss",
+    "basurales",
+    "discurso",
+    "escritor",
+    "nihilismo",
+    "ruleta",
+    "Jorge Jinkis",
+    "géneros",
+    "dinero",
+    "religión",
+    "tiempo",
+    "sintaxis",
+    "demarcación",
+    "intelectual comprometido",
+    "seriedades",
+    "diferencias",
+    "disparidad",
+    "estudiante",
+    "crítica literaria",
+    "ciencias",
+    "sector",
+    "paisaje humano",
+    "Espíritu Santo",
+    "verdades",
+    "economía libidinal",
+    "progreso",
+    "goce intelectual",
+    "materialista",
+    "historia",
+    "significado",
+    "poder",
+    "creación",
+    "léxico",
+    "japoneses",
+    "democracia",
+    "derecha",
+    "ficha",
+    "desperdicios",
+    "cuestiones",
+    "origen",
+    "autodidacta",
+    "producción",
+    "circunstancia",
+    "adjetivación",
+    "discusión",
+    "retrete",
+    "palabras",
+    "Bloy",
+    "empresa colectiva",
+    "verbo",
+    "libertad de pensamiento",
+    "moneda",
+    "revista",
+    "mala fe",
+    "traición",
+    "ruinas",
+    "sitio",
+    "liberal",
+    "pintores",
+    "intelligentzia",
+    "límites",
+    "vida",
+    "ideologías políticas",
+    "desarraigo",
+    "progresista",
+    "demandas sociales",
+    "miedo",
+    "modernidad",
+    "equivocación",
+    "política",
+    "moral",
+    "síntoma",
+    "censo",
+    "regiones",
+    "inteligencia",
+    "escritura",
+    "concepto humanista",
+    "textos",
+    "función trascendente",
+    "confrontación pública",
+    "mediocridad",
+    "idea",
+    "estremecimiento estético",
+    "frivolidad estructuralista",
+    "economía"
+  ],
+  "edges": [
+    "ha traicionado",
+    "no encubre",
+    "se resuelve en",
+    "incluyen",
+    "sitúa",
+    "tenía",
+    "aprecia",
+    "se disimulan durante",
+    "se nutre de",
+    "metonimiza",
+    "no expresa",
+    "significa",
+    "se originan desde",
+    "llama",
+    "quieren",
+    "se ha corroído",
+    "también llamado",
+    "se agota en",
+    "es del",
+    "es lugar de",
+    "busca resolverse en",
+    "prefiere",
+    "es estado de",
+    "enlazaron",
+    "es pasión de",
+    "comprueba",
+    "designaba",
+    "dice sobre",
+    "nos envuelve",
+    "se entretiene en",
+    "no eran",
+    "se relaciona con",
+    "satisface",
+    "dice",
+    "inventa",
+    "son",
+    "es de",
+    "tiene dos formas",
+    "ofrece",
+    "anuncia",
+    "es categoría",
+    "cede paso a",
+    "levanta",
+    "sufre de",
+    "fue desplazado por",
+    "evita",
+    "se critica según",
+    "son asimilados por",
+    "es forma de",
+    "permite imponer",
+    "encuentra en",
+    "adquieren",
+    "se prosiguen",
+    "había sucedido a",
+    "crean",
+    "recuperan",
+    "es",
+    "enuncia",
+    "se despreocupan de",
+    "configuran",
+    "no comparte",
+    "no es",
+    "disiente con",
+    "como",
+    "se encuentra detrás de",
+    "somete discurso a",
+    "son de",
+    "suscita",
+    "no se abruman en",
+    "vive mutilado en",
+    "van hacia",
+    "se confunde con",
+    "sostiene",
+    "se inclina hacia",
+    "estaba en",
+    "no tiene",
+    "se opone a",
+    "contribuyó al éxito de",
+    "se ha arrancado de",
+    "conserva",
+    "se distingue de",
+    "está hecha por",
+    "habla de",
+    "estalla en",
+    "se apareció a",
+    "está en",
+    "construye",
+    "es fruto de",
+    "identifica",
+    "busca refugio como",
+    "tiene",
+    "es crisis de",
+    "se satisface en",
+    "son según",
+    "no responde a",
+    "transgrede",
+    "descubre",
+    "resguarda",
+    "incluye",
+    "tiene carácter",
+    "hacen",
+    "justifica",
+    "tienen"
+  ],
+  "relations": [
+    {
+      "subject": "Lutero",
+      "predicate": "estaba en",
+      "object": "retrete"
+    },
+    {
+      "subject": "materialista",
+      "predicate": "evita",
+      "object": "creación"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se distingue de",
+      "object": "textos"
+    },
+    {
+      "subject": "materialista",
+      "predicate": "prefiere",
+      "object": "producción"
+    },
+    {
+      "subject": "odios",
+      "predicate": "son",
+      "object": "goce intelectual"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "disiente con",
+      "object": "moral"
+    },
+    {
+      "subject": "novela familiar",
+      "predicate": "busca resolverse en",
+      "object": "originalidad"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "se inclina hacia",
+      "object": "modalidad artesanal"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "designaba",
+      "object": "política"
+    },
+    {
+      "subject": "Espíritu Santo",
+      "predicate": "se apareció a",
+      "object": "Lutero"
+    },
+    {
+      "subject": "ideologías políticas",
+      "predicate": "incluyen",
+      "object": "derecha"
+    },
+    {
+      "subject": "regiones",
+      "predicate": "son de",
+      "object": "pasión"
+    },
+    {
+      "subject": "camino",
+      "predicate": "tiene",
+      "object": "ruinas"
+    },
+    {
+      "subject": "discusión",
+      "predicate": "sitúa",
+      "object": "cuestiones"
+    },
+    {
+      "subject": "soledad heroica",
+      "predicate": "estalla en",
+      "object": "novela familiar"
+    },
+    {
+      "subject": "estudiante",
+      "predicate": "comprueba",
+      "object": "historia"
+    },
+    {
+      "subject": "progreso",
+      "predicate": "llama",
+      "object": "desperdicios"
+    },
+    {
+      "subject": "neolacanismo",
+      "predicate": "es forma de",
+      "object": "crítica literaria"
+    },
+    {
+      "subject": "límites",
+      "predicate": "son de",
+      "object": "demarcación"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "quieren",
+      "object": "significado"
+    },
+    {
+      "subject": "compromiso",
+      "predicate": "había sucedido a",
+      "object": "nihilismo"
+    },
+    {
+      "subject": "aprendizaje",
+      "predicate": "es de",
+      "object": "vida"
+    },
+    {
+      "subject": "ideologías políticas",
+      "predicate": "incluyen",
+      "object": "centro"
+    },
+    {
+      "subject": "traición",
+      "predicate": "habla de",
+      "object": "pereza"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se relaciona con",
+      "object": "crítica literaria"
+    },
+    {
+      "subject": "originalidad",
+      "predicate": "es de",
+      "object": "escritura"
+    },
+    {
+      "subject": "Valéry",
+      "predicate": "aprecia",
+      "object": "escritor"
+    },
+    {
+      "subject": "humanismo",
+      "predicate": "ofrece",
+      "object": "hombre"
+    },
+    {
+      "subject": "suplementos literarios",
+      "predicate": "recuperan",
+      "object": "literatura"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "busca refugio como",
+      "object": "portavoz"
+    },
+    {
+      "subject": "escritor",
+      "predicate": "incluye",
+      "object": "idea"
+    },
+    {
+      "subject": "institucionalización",
+      "predicate": "tiene dos formas",
+      "object": "originalidad"
+    },
+    {
+      "subject": "ideologías",
+      "predicate": "se agota en",
+      "object": "progresista"
+    },
+    {
+      "subject": "demarcación",
+      "predicate": "es de",
+      "object": "géneros"
+    },
+    {
+      "subject": "semiología",
+      "predicate": "es forma de",
+      "object": "crítica literaria"
+    },
+    {
+      "subject": "realismo",
+      "predicate": "encuentra en",
+      "object": "moral"
+    },
+    {
+      "subject": "miedo",
+      "predicate": "somete discurso a",
+      "object": "prejuicios"
+    },
+    {
+      "subject": "traición",
+      "predicate": "habla de",
+      "object": "miedo"
+    },
+    {
+      "subject": "pedantería",
+      "predicate": "es de",
+      "object": "élites"
+    },
+    {
+      "subject": "religión",
+      "predicate": "levanta",
+      "object": "hombre"
+    },
+    {
+      "subject": "cultura",
+      "predicate": "es estado de",
+      "object": "discurso"
+    },
+    {
+      "subject": "impuestos",
+      "predicate": "son según",
+      "object": "reino"
+    },
+    {
+      "subject": "provinciano",
+      "predicate": "significa",
+      "object": "autodidacta"
+    },
+    {
+      "subject": "modernidad",
+      "predicate": "es pasión de",
+      "object": "indiferencia"
+    },
+    {
+      "subject": "vida",
+      "predicate": "está en",
+      "object": "regiones"
+    },
+    {
+      "subject": "moneda",
+      "predicate": "es",
+      "object": "ficha"
+    },
+    {
+      "subject": "moneda",
+      "predicate": "está en",
+      "object": "alforja"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "ha traicionado",
+      "object": "origen"
+    },
+    {
+      "subject": "centro",
+      "predicate": "también llamado",
+      "object": "liberal"
+    },
+    {
+      "subject": "institucionalización",
+      "predicate": "tiene dos formas",
+      "object": "confrontación pública"
+    },
+    {
+      "subject": "error",
+      "predicate": "suscita",
+      "object": "respuesta singular"
+    },
+    {
+      "subject": "Suplemento",
+      "predicate": "es",
+      "object": "censo"
+    },
+    {
+      "subject": "Beckett",
+      "predicate": "dice sobre",
+      "object": "crítica literaria"
+    },
+    {
+      "subject": "críticos",
+      "predicate": "no eran",
+      "object": "japoneses"
+    },
+    {
+      "subject": "franja",
+      "predicate": "es de",
+      "object": "posibilidad"
+    },
+    {
+      "subject": "política",
+      "predicate": "se confunde con",
+      "object": "cultura"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "no responde a",
+      "object": "demandas sociales"
+    },
+    {
+      "subject": "discontinuidad",
+      "predicate": "es de",
+      "object": "frivolidad estructuralista"
+    },
+    {
+      "subject": "época",
+      "predicate": "tiene",
+      "object": "palabras"
+    },
+    {
+      "subject": "compromiso",
+      "predicate": "fue desplazado por",
+      "object": "modernidad"
+    },
+    {
+      "subject": "revista",
+      "predicate": "es",
+      "object": "equivocación"
+    },
+    {
+      "subject": "Renan",
+      "predicate": "habla de",
+      "object": "libertad de pensamiento"
+    },
+    {
+      "subject": "censo",
+      "predicate": "permite imponer",
+      "object": "impuestos"
+    },
+    {
+      "subject": "amistad",
+      "predicate": "se nutre de",
+      "object": "diferencias"
+    },
+    {
+      "subject": "Bloy",
+      "predicate": "identifica",
+      "object": "Espíritu Santo"
+    },
+    {
+      "subject": "sitio",
+      "predicate": "es lugar de",
+      "object": "basurales"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "no comparte",
+      "object": "estremecimiento estético"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "adquieren",
+      "object": "circunstancia"
+    },
+    {
+      "subject": "basurales",
+      "predicate": "tienen",
+      "object": "paisaje humano"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "significa",
+      "object": "inteligencia"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "vive mutilado en",
+      "object": "religiones"
+    },
+    {
+      "subject": "críticos",
+      "predicate": "van hacia",
+      "object": "pinceles"
+    },
+    {
+      "subject": "ideologías",
+      "predicate": "enlazaron",
+      "object": "intelectual"
+    },
+    {
+      "subject": "filosofía",
+      "predicate": "habla de",
+      "object": "historia"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "tienen",
+      "object": "poder"
+    },
+    {
+      "subject": "materialista",
+      "predicate": "evita",
+      "object": "invención"
+    },
+    {
+      "subject": "textos",
+      "predicate": "hacen",
+      "object": "literatura"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "crean",
+      "object": "franja"
+    },
+    {
+      "subject": "desarraigo",
+      "predicate": "encuentra en",
+      "object": "reconocimiento"
+    },
+    {
+      "subject": "amistad",
+      "predicate": "no encubre",
+      "object": "diferencias"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "tiene",
+      "object": "adjetivación"
+    },
+    {
+      "subject": "circunstancia",
+      "predicate": "justifica",
+      "object": "servidumbre voluntaria"
+    },
+    {
+      "subject": "historicismo",
+      "predicate": "se opone a",
+      "object": "relativismo histórico"
+    },
+    {
+      "subject": "progresista",
+      "predicate": "anuncia",
+      "object": "verdades"
+    },
+    {
+      "subject": "entusiasmo",
+      "predicate": "es",
+      "object": "eclecticismo"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "es",
+      "object": "provinciano"
+    },
+    {
+      "subject": "orden",
+      "predicate": "cede paso a",
+      "object": "política"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "tiene",
+      "object": "verbo"
+    },
+    {
+      "subject": "textos",
+      "predicate": "son asimilados por",
+      "object": "cultura"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "resguarda",
+      "object": "deseo"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "se prosiguen",
+      "object": "continuidad"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "se satisface en",
+      "object": "mediocridad"
+    },
+    {
+      "subject": "léxico",
+      "predicate": "conserva",
+      "object": "sintaxis"
+    },
+    {
+      "subject": "Jorge Jinkis",
+      "predicate": "no expresa",
+      "object": "temor"
+    },
+    {
+      "subject": "ideologías",
+      "predicate": "se originan desde",
+      "object": "ideologías políticas"
+    },
+    {
+      "subject": "traición",
+      "predicate": "metonimiza",
+      "object": "intelectual"
+    },
+    {
+      "subject": "consecuencia ética",
+      "predicate": "se resuelve en",
+      "object": "decepción"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "no expresa",
+      "object": "realidad"
+    },
+    {
+      "subject": "intelligentzia",
+      "predicate": "es crisis de",
+      "object": "concepto humanista"
+    },
+    {
+      "subject": "ficha",
+      "predicate": "está en",
+      "object": "ruleta"
+    },
+    {
+      "subject": "diferencias",
+      "predicate": "se disimulan durante",
+      "object": "odios"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "enuncia",
+      "object": "política literaria"
+    },
+    {
+      "subject": "cínico",
+      "predicate": "se encuentra detrás de",
+      "object": "moral"
+    },
+    {
+      "subject": "síntoma",
+      "predicate": "nos envuelve",
+      "object": "palabras"
+    },
+    {
+      "subject": "realismo",
+      "predicate": "se relaciona con",
+      "object": "orden"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "crean",
+      "object": "tiempo"
+    },
+    {
+      "subject": "humanismo",
+      "predicate": "ofrece",
+      "object": "poder"
+    },
+    {
+      "subject": "economía libidinal",
+      "predicate": "no es",
+      "object": "dinero"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "tenía",
+      "object": "función trascendente"
+    },
+    {
+      "subject": "revista",
+      "predicate": "no tiene",
+      "object": "marca de la casa"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "se entretiene en",
+      "object": "pedantería"
+    },
+    {
+      "subject": "creación",
+      "predicate": "se opone a",
+      "object": "inteligencia"
+    },
+    {
+      "subject": "obra",
+      "predicate": "es fruto de",
+      "object": "sufrimiento"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "se ha arrancado de",
+      "object": "origen"
+    },
+    {
+      "subject": "equivocación",
+      "predicate": "inventa",
+      "object": "error"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "no es",
+      "object": "hiperreal"
+    },
+    {
+      "subject": "revista",
+      "predicate": "está hecha por",
+      "object": "pintores"
+    },
+    {
+      "subject": "Leo Strauss",
+      "predicate": "dice",
+      "object": "censura"
+    },
+    {
+      "subject": "ruinas",
+      "predicate": "son",
+      "object": "desperdicios"
+    },
+    {
+      "subject": "democracia",
+      "predicate": "tiene carácter",
+      "object": "empresa colectiva"
+    },
+    {
+      "subject": "centro",
+      "predicate": "también llamado",
+      "object": "tercera posición"
+    },
+    {
+      "subject": "reino",
+      "predicate": "es del",
+      "object": "rey"
+    },
+    {
+      "subject": "ideologías políticas",
+      "predicate": "incluyen",
+      "object": "izquierda"
+    },
+    {
+      "subject": "intelectual",
+      "predicate": "como",
+      "object": "intelligentzia"
+    },
+    {
+      "subject": "cultura",
+      "predicate": "se ha corroído",
+      "object": "palabras"
+    },
+    {
+      "subject": "arte",
+      "predicate": "se relaciona con",
+      "object": "literatura"
+    },
+    {
+      "subject": "obra",
+      "predicate": "es fruto de",
+      "object": "heroísmo"
+    },
+    {
+      "subject": "violencia",
+      "predicate": "es categoría",
+      "object": "economía"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "sufre de",
+      "object": "mediocridad"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "configuran",
+      "object": "historia"
+    },
+    {
+      "subject": "disparidad",
+      "predicate": "se resuelve en",
+      "object": "eclecticismo"
+    },
+    {
+      "subject": "revista",
+      "predicate": "tiene",
+      "object": "amistad"
+    },
+    {
+      "subject": "regiones",
+      "predicate": "son de",
+      "object": "inteligencia"
+    },
+    {
+      "subject": "continuidad",
+      "predicate": "es de",
+      "object": "seriedades"
+    },
+    {
+      "subject": "textos",
+      "predicate": "satisface",
+      "object": "alegoría"
+    },
+    {
+      "subject": "novela familiar",
+      "predicate": "busca resolverse en",
+      "object": "confrontación pública"
+    },
+    {
+      "subject": "autodidacta",
+      "predicate": "sostiene",
+      "object": "aprendizaje"
+    },
+    {
+      "subject": "concepto humanista",
+      "predicate": "es de",
+      "object": "libertad"
+    },
+    {
+      "subject": "censura",
+      "predicate": "se critica según",
+      "object": "censura"
+    },
+    {
+      "subject": "pereza",
+      "predicate": "somete discurso a",
+      "object": "estados de ánimo"
+    },
+    {
+      "subject": "intelectual comprometido",
+      "predicate": "contribuyó al éxito de",
+      "object": "conformismo"
+    },
+    {
+      "subject": "ciencias",
+      "predicate": "se despreocupan de",
+      "object": "historia"
+    },
+    {
+      "subject": "palabras",
+      "predicate": "no se abruman en",
+      "object": "discontinuidad"
+    },
+    {
+      "subject": "Lugones",
+      "predicate": "dice",
+      "object": "moneda"
+    },
+    {
+      "subject": "crítica literaria",
+      "predicate": "construye",
+      "object": "traición"
+    },
+    {
+      "subject": "portavoz",
+      "predicate": "es de",
+      "object": "sector"
+    },
+    {
+      "subject": "escándalo",
+      "predicate": "transgrede",
+      "object": "límites"
+    },
+    {
+      "subject": "conformismo",
+      "predicate": "descubre",
+      "object": "mala fe"
+    }
+  ],
+  "stats": {
+    "num_entities": 167,
+    "num_edge_types": 103,
+    "num_relations": 148
+  }
+}

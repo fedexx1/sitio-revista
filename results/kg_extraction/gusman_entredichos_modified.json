@@ -1,0 +1,1048 @@
+{
+  "source_file": "gusman_entredichos_1.txt",
+  "text_id": "gusman_entredichos",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:10:01.003104",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 9784,
+  "entities": [
+    "letra y el deseo",
+    "palabra muda",
+    "contraste",
+    "confidente",
+    "responsabilidad moral",
+    "sentido común",
+    "desorden del mundo",
+    "fracaso",
+    "reserva social",
+    "modelo",
+    "montura platónica",
+    "condescendencia",
+    "nudo en la garganta",
+    "espejo",
+    "ideales reformistas",
+    "claridad",
+    "patio",
+    "iconografía infantil",
+    "obstáculo",
+    "principio",
+    "absurdo",
+    "conocimiento histórico",
+    "hombre",
+    "hilo",
+    "fines didácticos",
+    "retórica escolar",
+    "Luis Gusmán",
+    "existencia",
+    "animal de olvido",
+    "nostalgia",
+    "afuera",
+    "cálculo",
+    "imágenes coloridas",
+    "límite",
+    "basura",
+    "respetabilidad",
+    "realidad",
+    "deseo de reforma",
+    "censura",
+    "objeto",
+    "cifra",
+    "tiempo de los justos",
+    "defecto",
+    "palabra",
+    "modelo ideal",
+    "adentro",
+    "verdad general",
+    "viajes",
+    "nivel interpretativo",
+    "fantasmas ecológicos",
+    "corriente",
+    "ficción",
+    "teatro de máscaras",
+    "percepción",
+    "integración",
+    "antimodelo",
+    "presente",
+    "doctrina utópica",
+    "almas hamletianas",
+    "ideales aplastados",
+    "poderes opresivos",
+    "predicciones apocalípticas",
+    "estructuralismo",
+    "orígenes marginales",
+    "cenizas",
+    "populismo",
+    "diferencia",
+    "regla de acción",
+    "medios",
+    "calavera",
+    "nivel narrativo",
+    "letra",
+    "lector virtual",
+    "literatura de la dispersión",
+    "número",
+    "literatura",
+    "cuentos de hadas",
+    "ambigüedades",
+    "semejante",
+    "pasado aventurero",
+    "frente marchita",
+    "pesadilla de la historia",
+    "sistema de valores duales",
+    "imperativo",
+    "destino",
+    "realismo",
+    "utopía negativa",
+    "parodia",
+    "máquina del tiempo",
+    "realidades sociales",
+    "abusos",
+    "ejemplo de los ejemplos",
+    "escena",
+    "discurso sentimental",
+    "discurso",
+    "destinatario",
+    "mensaje",
+    "lector",
+    "objetivo último",
+    "unidad",
+    "sentimientos",
+    "alegría",
+    "ningún lugar",
+    "ideales de redención",
+    "validez",
+    "relatos ejemplares",
+    "fantasma de la culpa",
+    "misión",
+    "bella alma",
+    "verosimilitud",
+    "futuro",
+    "inocente",
+    "sentido",
+    "medio sociocultural",
+    "cómplice indulgente",
+    "imposibilidad",
+    "personaje",
+    "ilusión",
+    "mundo entero",
+    "alegorías",
+    "niveles",
+    "descanso",
+    "historia",
+    "ironía",
+    "repetición",
+    "frente literario",
+    "ambiente",
+    "muerte",
+    "río revuelto",
+    "movimiento",
+    "existencia de la historia",
+    "nudo",
+    "experiencia",
+    "bienestar",
+    "eutopía",
+    "carro",
+    "jardín",
+    "salvavidas",
+    "verdad esencial",
+    "personajes bíblicos",
+    "narrador picaresco",
+    "procedimientos literarios",
+    "picaresca",
+    "decir estoico",
+    "narración picaresca",
+    "unidad de la historia",
+    "lengua",
+    "literatura de post",
+    "doctrina",
+    "morales",
+    "nivel pragmático",
+    "ensayo",
+    "patrimonio cultural",
+    "compasión",
+    "sitio",
+    "generación",
+    "orden social",
+    "pasado",
+    "posición del lenguaje",
+    "lugar cualquiera",
+    "regla aristotélica",
+    "ideal",
+    "discurso del amo",
+    "comportamiento",
+    "quiasmo",
+    "metáforas",
+    "historias paralelas",
+    "joven Gide",
+    "pensamiento",
+    "utopía",
+    "impotencia",
+    "boca",
+    "tópicos",
+    "escritura",
+    "Mallarmé",
+    "creador de utopías",
+    "fin",
+    "embates de la interpretación"
+  ],
+  "edges": [
+    "acompañan",
+    "se refiere al pasado con",
+    "opera como",
+    "sigue",
+    "hace su aparición por el tópico de",
+    "resiste a",
+    "se ubica dentro de",
+    "no tiene por qué ponerse de acuerdo con",
+    "presenta",
+    "incluyen",
+    "debe ser aplicada por",
+    "vive en el presente como tiempo de",
+    "tenía",
+    "no es el de",
+    "busca",
+    "funcionan como",
+    "recurre a",
+    "señala",
+    "debe entrar dentro de",
+    "está al alcance de",
+    "impone",
+    "se sacrifica en función de",
+    "llega por donde menos se espera",
+    "debe ser",
+    "aparece como",
+    "se vuelve insoportable y pasa por",
+    "está",
+    "sólo puede evocarse bajo forma de",
+    "modifican",
+    "arroja la literatura a",
+    "debe alcanzar",
+    "viene de",
+    "esperaba hacer entrada por",
+    "se coagula en",
+    "no debe servir como",
+    "contraponen",
+    "comenta",
+    "varía en",
+    "es de",
+    "están en",
+    "tiende sus redes para aquietar",
+    "da",
+    "pretende hacer coincidir",
+    "enunciaba",
+    "exige",
+    "evita",
+    "encuentra en la realidad",
+    "es forma de",
+    "debe transmitirse con",
+    "demuestran",
+    "replegó su retórica por",
+    "ocuparía el lugar para pensar",
+    "ocupó el lugar de",
+    "ha logrado en el presente",
+    "se dirigen a",
+    "se convierten en",
+    "contamina",
+    "se extrae de",
+    "se reproducen en",
+    "son como",
+    "es",
+    "tiene lugar en",
+    "se reduce a",
+    "se convierte en modo de",
+    "le da lugar definido a",
+    "no se trata de",
+    "no se reconocía en",
+    "pasa por",
+    "varía según",
+    "se articulan jerárquicamente en",
+    "arrastra",
+    "impide",
+    "toma forma de",
+    "luchaba con",
+    "son sumidas por",
+    "vuelve inútil hacer",
+    "aspira a",
+    "se refugió en",
+    "se habla de",
+    "vuelve su mirada hacia",
+    "pretenden adjudicar",
+    "se define etimológicamente como",
+    "resalta",
+    "hunde",
+    "comprometen",
+    "pretenden",
+    "permanece intacto en",
+    "no debe confundirse con",
+    "puede teñirse de cualquier",
+    "flota en",
+    "persuaden de",
+    "no está en juego con",
+    "marca en",
+    "escribió",
+    "había entrado en",
+    "operaba sobre",
+    "no tiene",
+    "logró",
+    "permite admitir que varíen",
+    "escapa a los efectos de",
+    "provoca",
+    "deriva del sentido",
+    "conoce su ubicación como",
+    "habla de",
+    "encuentra destino desde",
+    "expresará mejor",
+    "está en",
+    "cae en lugar donde la espera",
+    "marca",
+    "es situado por",
+    "hace",
+    "presenta el pasado como tiempo de",
+    "se plasma en",
+    "no pueden escapar a",
+    "estuvo cargada de",
+    "se logra en",
+    "tropezaba con",
+    "son propias de",
+    "sacrifica",
+    "retoma en la figura de",
+    "es movimiento de"
+  ],
+  "relations": [
+    {
+      "subject": "historia",
+      "predicate": "se reduce a",
+      "object": "iconografía infantil"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "vuelve su mirada hacia",
+      "object": "orígenes marginales"
+    },
+    {
+      "subject": "validez",
+      "predicate": "es de",
+      "object": "doctrina"
+    },
+    {
+      "subject": "imágenes coloridas",
+      "predicate": "son como",
+      "object": "cuentos de hadas"
+    },
+    {
+      "subject": "almas hamletianas",
+      "predicate": "son sumidas por",
+      "object": "fantasma de la culpa"
+    },
+    {
+      "subject": "utopía",
+      "predicate": "se ubica dentro de",
+      "object": "relatos ejemplares"
+    },
+    {
+      "subject": "carro",
+      "predicate": "pasa por",
+      "object": "boca"
+    },
+    {
+      "subject": "medio sociocultural",
+      "predicate": "flota en",
+      "object": "ambiente"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "vive en el presente como tiempo de",
+      "object": "experiencia"
+    },
+    {
+      "subject": "pensamiento",
+      "predicate": "debe transmitirse con",
+      "object": "claridad"
+    },
+    {
+      "subject": "movimiento",
+      "predicate": "marca",
+      "object": "ilusión"
+    },
+    {
+      "subject": "mensaje",
+      "predicate": "le da lugar definido a",
+      "object": "utopía"
+    },
+    {
+      "subject": "escena",
+      "predicate": "está en",
+      "object": "jardín"
+    },
+    {
+      "subject": "utopía",
+      "predicate": "provoca",
+      "object": "deseo de reforma"
+    },
+    {
+      "subject": "mensaje",
+      "predicate": "sacrifica",
+      "object": "escritura"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "se refiere al pasado con",
+      "object": "ironía"
+    },
+    {
+      "subject": "picaresca",
+      "predicate": "tiende sus redes para aquietar",
+      "object": "pesadilla de la historia"
+    },
+    {
+      "subject": "calavera",
+      "predicate": "hunde",
+      "object": "personajes bíblicos"
+    },
+    {
+      "subject": "ensayo",
+      "predicate": "expresará mejor",
+      "object": "utopía"
+    },
+    {
+      "subject": "modelo",
+      "predicate": "aparece como",
+      "object": "ejemplo de los ejemplos"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se convierte en modo de",
+      "object": "percepción"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "logró",
+      "object": "integración"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "esperaba hacer entrada por",
+      "object": "patio"
+    },
+    {
+      "subject": "bella alma",
+      "predicate": "tropezaba con",
+      "object": "abusos"
+    },
+    {
+      "subject": "deseo de reforma",
+      "predicate": "es",
+      "object": "objetivo último"
+    },
+    {
+      "subject": "utopía",
+      "predicate": "es movimiento de",
+      "object": "montura platónica"
+    },
+    {
+      "subject": "procedimientos literarios",
+      "predicate": "se convierten en",
+      "object": "metáforas"
+    },
+    {
+      "subject": "relatos ejemplares",
+      "predicate": "demuestran",
+      "object": "validez"
+    },
+    {
+      "subject": "presente",
+      "predicate": "conoce su ubicación como",
+      "object": "tópicos"
+    },
+    {
+      "subject": "narración picaresca",
+      "predicate": "exige",
+      "object": "destinatario"
+    },
+    {
+      "subject": "estructuralismo",
+      "predicate": "permite admitir que varíen",
+      "object": "posición del lenguaje"
+    },
+    {
+      "subject": "historias paralelas",
+      "predicate": "funcionan como",
+      "object": "espejo"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "vuelve su mirada hacia",
+      "object": "pasado aventurero"
+    },
+    {
+      "subject": "futuro",
+      "predicate": "conoce su ubicación como",
+      "object": "tópicos"
+    },
+    {
+      "subject": "utopía",
+      "predicate": "encuentra en la realidad",
+      "object": "límite"
+    },
+    {
+      "subject": "ideales de redención",
+      "predicate": "comprometen",
+      "object": "mundo entero"
+    },
+    {
+      "subject": "iconografía infantil",
+      "predicate": "se coagula en",
+      "object": "imágenes coloridas"
+    },
+    {
+      "subject": "contraste",
+      "predicate": "resalta",
+      "object": "defecto"
+    },
+    {
+      "subject": "absurdo",
+      "predicate": "contamina",
+      "object": "mensaje"
+    },
+    {
+      "subject": "teatro de máscaras",
+      "predicate": "es de",
+      "object": "joven Gide"
+    },
+    {
+      "subject": "relatos ejemplares",
+      "predicate": "se dirigen a",
+      "object": "lector virtual"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "conoce su ubicación como",
+      "object": "tópicos"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "se refiere al pasado con",
+      "object": "alegría"
+    },
+    {
+      "subject": "sitio",
+      "predicate": "está",
+      "object": "número"
+    },
+    {
+      "subject": "unidad",
+      "predicate": "cae en lugar donde la espera",
+      "object": "discurso del amo"
+    },
+    {
+      "subject": "relatos ejemplares",
+      "predicate": "persuaden de",
+      "object": "verdad esencial"
+    },
+    {
+      "subject": "utopía",
+      "predicate": "se define etimológicamente como",
+      "object": "ningún lugar"
+    },
+    {
+      "subject": "posición del lenguaje",
+      "predicate": "varía según",
+      "object": "percepción"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "se refiere al pasado con",
+      "object": "condescendencia"
+    },
+    {
+      "subject": "confidente",
+      "predicate": "debe ser",
+      "object": "cómplice indulgente"
+    },
+    {
+      "subject": "alegorías",
+      "predicate": "pretenden",
+      "object": "ejemplo de los ejemplos"
+    },
+    {
+      "subject": "letra",
+      "predicate": "retoma en la figura de",
+      "object": "quiasmo"
+    },
+    {
+      "subject": "creador de utopías",
+      "predicate": "recurre a",
+      "object": "ejemplo de los ejemplos"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "señala",
+      "object": "sitio"
+    },
+    {
+      "subject": "semejante",
+      "predicate": "tiene lugar en",
+      "object": "discurso sentimental"
+    },
+    {
+      "subject": "relatos ejemplares",
+      "predicate": "modifican",
+      "object": "comportamiento"
+    },
+    {
+      "subject": "literatura de post",
+      "predicate": "se habla de",
+      "object": "diferencia"
+    },
+    {
+      "subject": "realismo",
+      "predicate": "se refugió en",
+      "object": "picaresca"
+    },
+    {
+      "subject": "nivel interpretativo",
+      "predicate": "comenta",
+      "object": "historia"
+    },
+    {
+      "subject": "utopía negativa",
+      "predicate": "es forma de",
+      "object": "antimodelo"
+    },
+    {
+      "subject": "lugar cualquiera",
+      "predicate": "vuelve inútil hacer",
+      "object": "cálculo"
+    },
+    {
+      "subject": "literatura de la dispersión",
+      "predicate": "busca",
+      "object": "unidad"
+    },
+    {
+      "subject": "conocimiento histórico",
+      "predicate": "permanece intacto en",
+      "object": "viajes"
+    },
+    {
+      "subject": "ensayo",
+      "predicate": "evita",
+      "object": "ambigüedades"
+    },
+    {
+      "subject": "nudo",
+      "predicate": "no tiene",
+      "object": "fin"
+    },
+    {
+      "subject": "creador de utopías",
+      "predicate": "aspira a",
+      "object": "ideales reformistas"
+    },
+    {
+      "subject": "relatos ejemplares",
+      "predicate": "se reproducen en",
+      "object": "retórica escolar"
+    },
+    {
+      "subject": "parodia",
+      "predicate": "es movimiento de",
+      "object": "montura platónica"
+    },
+    {
+      "subject": "integración",
+      "predicate": "se logra en",
+      "object": "orden social"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "hace",
+      "object": "nudo en la garganta"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "ha logrado en el presente",
+      "object": "bienestar"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "ha logrado en el presente",
+      "object": "respetabilidad"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "se refiere al pasado con",
+      "object": "compasión"
+    },
+    {
+      "subject": "diferencia",
+      "predicate": "impone",
+      "object": "literatura"
+    },
+    {
+      "subject": "nostalgia",
+      "predicate": "estuvo cargada de",
+      "object": "sentimientos"
+    },
+    {
+      "subject": "regla de acción",
+      "predicate": "toma forma de",
+      "object": "imperativo"
+    },
+    {
+      "subject": "contraste",
+      "predicate": "sigue",
+      "object": "regla aristotélica"
+    },
+    {
+      "subject": "ideal",
+      "predicate": "está al alcance de",
+      "object": "tiempo de los justos"
+    },
+    {
+      "subject": "predicciones apocalípticas",
+      "predicate": "no pueden escapar a",
+      "object": "ideales de redención"
+    },
+    {
+      "subject": "verdad general",
+      "predicate": "se extrae de",
+      "object": "sentido común"
+    },
+    {
+      "subject": "corriente",
+      "predicate": "viene de",
+      "object": "lengua"
+    },
+    {
+      "subject": "río revuelto",
+      "predicate": "arrastra",
+      "object": "basura"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "resiste a",
+      "object": "embates de la interpretación"
+    },
+    {
+      "subject": "utopía",
+      "predicate": "hace su aparición por el tópico de",
+      "object": "viajes"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "arroja la literatura a",
+      "object": "lugar cualquiera"
+    },
+    {
+      "subject": "historias paralelas",
+      "predicate": "contraponen",
+      "object": "relatos ejemplares"
+    },
+    {
+      "subject": "ilusión",
+      "predicate": "sólo puede evocarse bajo forma de",
+      "object": "nostalgia"
+    },
+    {
+      "subject": "verdad general",
+      "predicate": "debe ser aplicada por",
+      "object": "lector"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "puede teñirse de cualquier",
+      "object": "sentido"
+    },
+    {
+      "subject": "adentro",
+      "predicate": "no está en juego con",
+      "object": "afuera"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "se sacrifica en función de",
+      "object": "doctrina utópica"
+    },
+    {
+      "subject": "verdad general",
+      "predicate": "se extrae de",
+      "object": "reserva social"
+    },
+    {
+      "subject": "realismo",
+      "predicate": "pretende hacer coincidir",
+      "object": "realidad"
+    },
+    {
+      "subject": "censura",
+      "predicate": "operaba sobre",
+      "object": "literatura"
+    },
+    {
+      "subject": "pensamiento",
+      "predicate": "debe transmitirse con",
+      "object": "verosimilitud"
+    },
+    {
+      "subject": "embates de la interpretación",
+      "predicate": "pretenden adjudicar",
+      "object": "sentido"
+    },
+    {
+      "subject": "imposibilidad",
+      "predicate": "no debe confundirse con",
+      "object": "fracaso"
+    },
+    {
+      "subject": "niveles",
+      "predicate": "se articulan jerárquicamente en",
+      "object": "relatos ejemplares"
+    },
+    {
+      "subject": "frente literario",
+      "predicate": "no se trata de",
+      "object": "literatura"
+    },
+    {
+      "subject": "pensamiento",
+      "predicate": "se plasma en",
+      "object": "realidades sociales"
+    },
+    {
+      "subject": "existencia",
+      "predicate": "es",
+      "object": "imposibilidad"
+    },
+    {
+      "subject": "fantasmas ecológicos",
+      "predicate": "acompañan",
+      "object": "predicciones apocalípticas"
+    },
+    {
+      "subject": "quiasmo",
+      "predicate": "marca en",
+      "object": "movimiento"
+    },
+    {
+      "subject": "verdad general",
+      "predicate": "se extrae de",
+      "object": "patrimonio cultural"
+    },
+    {
+      "subject": "eutopía",
+      "predicate": "es",
+      "object": "modelo ideal"
+    },
+    {
+      "subject": "sistema de valores duales",
+      "predicate": "opera como",
+      "object": "verdad general"
+    },
+    {
+      "subject": "narración picaresca",
+      "predicate": "exige",
+      "object": "confidente"
+    },
+    {
+      "subject": "metáforas",
+      "predicate": "incluyen",
+      "object": "máquina del tiempo"
+    },
+    {
+      "subject": "letra",
+      "predicate": "habla de",
+      "object": "frente marchita"
+    },
+    {
+      "subject": "ambigüedades",
+      "predicate": "son propias de",
+      "object": "ficción"
+    },
+    {
+      "subject": "decir estoico",
+      "predicate": "enunciaba",
+      "object": "carro"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "es",
+      "object": "animal de olvido"
+    },
+    {
+      "subject": "literatura de post",
+      "predicate": "ocuparía el lugar para pensar",
+      "object": "adentro"
+    },
+    {
+      "subject": "mensaje",
+      "predicate": "debe alcanzar",
+      "object": "fines didácticos"
+    },
+    {
+      "subject": "generación",
+      "predicate": "tenía",
+      "object": "ideales aplastados"
+    },
+    {
+      "subject": "picaresca",
+      "predicate": "es movimiento de",
+      "object": "montura platónica"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "encuentra destino desde",
+      "object": "Mallarmé"
+    },
+    {
+      "subject": "palabra muda",
+      "predicate": "llega por donde menos se espera",
+      "object": "teatro de máscaras"
+    },
+    {
+      "subject": "ideales aplastados",
+      "predicate": "están en",
+      "object": "cenizas"
+    },
+    {
+      "subject": "existencia de la historia",
+      "predicate": "escapa a los efectos de",
+      "object": "repetición"
+    },
+    {
+      "subject": "narración picaresca",
+      "predicate": "presenta el pasado como tiempo de",
+      "object": "desorden del mundo"
+    },
+    {
+      "subject": "número",
+      "predicate": "es de",
+      "object": "sitio"
+    },
+    {
+      "subject": "nivel interpretativo",
+      "predicate": "da",
+      "object": "sentido"
+    },
+    {
+      "subject": "populismo",
+      "predicate": "replegó su retórica por",
+      "object": "censura"
+    },
+    {
+      "subject": "nudo",
+      "predicate": "no tiene",
+      "object": "principio"
+    },
+    {
+      "subject": "obstáculo",
+      "predicate": "impide",
+      "object": "doctrina utópica"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "es",
+      "object": "número"
+    },
+    {
+      "subject": "mensaje",
+      "predicate": "debe alcanzar",
+      "object": "morales"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "no tiene",
+      "object": "destino"
+    },
+    {
+      "subject": "hilo",
+      "predicate": "no es el de",
+      "object": "historia"
+    },
+    {
+      "subject": "Luis Gusmán",
+      "predicate": "escribió",
+      "object": "retórica escolar"
+    },
+    {
+      "subject": "picaresca",
+      "predicate": "ocupó el lugar de",
+      "object": "populismo"
+    },
+    {
+      "subject": "narrador picaresco",
+      "predicate": "vive en el presente como tiempo de",
+      "object": "descanso"
+    },
+    {
+      "subject": "modelo",
+      "predicate": "está al alcance de",
+      "object": "tiempo de los justos"
+    },
+    {
+      "subject": "percepción",
+      "predicate": "varía en",
+      "object": "medios"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "había entrado en",
+      "object": "escena"
+    },
+    {
+      "subject": "ejemplo de los ejemplos",
+      "predicate": "debe entrar dentro de",
+      "object": "responsabilidad moral"
+    },
+    {
+      "subject": "nivel pragmático",
+      "predicate": "deriva del sentido",
+      "object": "regla de acción"
+    },
+    {
+      "subject": "cifra",
+      "predicate": "se vuelve insoportable y pasa por",
+      "object": "boca"
+    },
+    {
+      "subject": "joven Gide",
+      "predicate": "es situado por",
+      "object": "letra y el deseo"
+    },
+    {
+      "subject": "diferencia",
+      "predicate": "no tiene por qué ponerse de acuerdo con",
+      "object": "medio sociocultural"
+    },
+    {
+      "subject": "nivel narrativo",
+      "predicate": "presenta",
+      "object": "historia"
+    },
+    {
+      "subject": "imposibilidad",
+      "predicate": "no debe confundirse con",
+      "object": "impotencia"
+    },
+    {
+      "subject": "bella alma",
+      "predicate": "luchaba con",
+      "object": "poderes opresivos"
+    },
+    {
+      "subject": "inocente",
+      "predicate": "no se reconocía en",
+      "object": "desorden del mundo"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "no debe servir como",
+      "object": "obstáculo"
+    }
+  ],
+  "stats": {
+    "num_entities": 178,
+    "num_edge_types": 121,
+    "num_relations": 146
+  }
+}

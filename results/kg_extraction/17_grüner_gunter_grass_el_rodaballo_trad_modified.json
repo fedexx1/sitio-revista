@@ -1,0 +1,774 @@
+{
+  "source_file": "17_Eduardo Grüner_GUNTER GRASS _ El rodaballo Traducción_ Miguel Sáenz . Buenos Aires , Sudamericana.txt",
+  "text_id": "17_grüner_gunter_grass_el_rodaballo_trad",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:50.600742",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 4324,
+  "entities": [
+    "palabra escrita",
+    "caprichos tiránicos",
+    "deseo carnal",
+    "sentido común",
+    "júbilo espiritual",
+    "creencia",
+    "nutridoras",
+    "El rodaballo",
+    "cocina",
+    "nueve",
+    "obreros de Gdansk",
+    "anécdotas",
+    "Palabra",
+    "barras",
+    "madreterna",
+    "estación del año",
+    "Tercer Pecho",
+    "cadena perpetua",
+    "Mujer",
+    "dinero de bolsillo",
+    "moral dominical cristiana",
+    "Tiempo",
+    "lecho",
+    "dulce intimidad",
+    "gastronomía femenina",
+    "fe",
+    "años 60",
+    "Neolítico",
+    "Caballeros Teutónicos",
+    "estilo",
+    "Sudamericana",
+    "poesía",
+    "otro sexo",
+    "sonrisa",
+    "escepticismo",
+    "film de Buñuel",
+    "nudos",
+    "sexo perdido",
+    "vergüenza",
+    "pez",
+    "madre perla",
+    "Dorotea",
+    "deseos súbitos",
+    "Marx",
+    "serie",
+    "ocultamiento",
+    "saber gastronómico",
+    "antinaturaleza",
+    "educación de los hijos",
+    "1981",
+    "cocineras",
+    "excentricidad",
+    "espesor de las épocas",
+    "cuarenta siglos",
+    "épocas",
+    "deriva antropológica",
+    "hipoalimenticios tiempos",
+    "orgasmo",
+    "GUNTER GRASS",
+    "amor al Señor",
+    "géneros",
+    "tres pechos",
+    "espacios",
+    "horror",
+    "nueve meses",
+    "perversa inocencia",
+    "tragedia",
+    "sociedad",
+    "feministas",
+    "Historia",
+    "masacre",
+    "disimulo",
+    "matanzas",
+    "parpadeo",
+    "juego de moda",
+    "linaje",
+    "llaves",
+    "ironía",
+    "oxímoron",
+    "intuición",
+    "hombres",
+    "dioses",
+    "novela",
+    "ficción de la madre primitiva y trina",
+    "múltiple",
+    "papel",
+    "Zeus",
+    "plural",
+    "delirio",
+    "mentira piadosa",
+    "sueños",
+    "origen",
+    "educación sexual",
+    "cadena",
+    "Eduardo Grüner",
+    "mito",
+    "escándalo levistraussiano",
+    "clítoris",
+    "pepitilla",
+    "rodaballo",
+    "distancia",
+    "pasado",
+    "obsesión",
+    "utopía tangible",
+    "metáforas",
+    "sabios",
+    "Miguel Sáenz",
+    "Buenos Aires",
+    "excrementos",
+    "carcajadas",
+    "plus de teta",
+    "padre",
+    "trompe-l oeil barrocos",
+    "escritura",
+    "once",
+    "femenino"
+  ],
+  "edges": [
+    "usan",
+    "es un",
+    "fue publicado por",
+    "continúa",
+    "sobrevive en",
+    "nada entre",
+    "separan",
+    "tenía",
+    "fue publicado en",
+    "vive durante",
+    "es traductor de",
+    "descalifica",
+    "achata",
+    "hace parecer normal",
+    "es sobre",
+    "se sostiene en",
+    "practican",
+    "se extiende hasta",
+    "carecen de",
+    "está",
+    "poseen",
+    "produce",
+    "manifiestan",
+    "ofrecen",
+    "desapareció",
+    "son",
+    "es de",
+    "ha inventado",
+    "se olvida con",
+    "se encargan de",
+    "acumula",
+    "revela",
+    "experimenta",
+    "atragantan al",
+    "participan en",
+    "distribuye",
+    "causan",
+    "son como",
+    "es",
+    "son intercambiables en",
+    "fueron hechas por",
+    "ordena",
+    "se evaporó",
+    "imponen",
+    "causa",
+    "es por",
+    "se renuevan con",
+    "confunden",
+    "es objeto de controversia entre",
+    "busca palabra para",
+    "se atropellan",
+    "oculta",
+    "llegan al",
+    "pretenden",
+    "eran",
+    "van hasta",
+    "se amontonan",
+    "tenían",
+    "inicia",
+    "controlan",
+    "usa",
+    "afectó a",
+    "habla de",
+    "está en",
+    "se lee a",
+    "se eleva a",
+    "tiene",
+    "van de",
+    "es autor de",
+    "es como",
+    "se contemplaban en",
+    "muere por",
+    "descubre",
+    "contemplaba",
+    "practica",
+    "investigan",
+    "aconseja comprar",
+    "se incrementa",
+    "tienen"
+  ],
+  "relations": [
+    {
+      "subject": "excrementos",
+      "predicate": "se contemplaban en",
+      "object": "sociedad"
+    },
+    {
+      "subject": "El rodaballo",
+      "predicate": "fue publicado en",
+      "object": "1981"
+    },
+    {
+      "subject": "dioses",
+      "predicate": "van de",
+      "object": "Zeus"
+    },
+    {
+      "subject": "obsesión",
+      "predicate": "es sobre",
+      "object": "linaje"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "son",
+      "object": "cocineras"
+    },
+    {
+      "subject": "pez",
+      "predicate": "muere por",
+      "object": "Palabra"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "son",
+      "object": "madreterna"
+    },
+    {
+      "subject": "matanzas",
+      "predicate": "fueron hechas por",
+      "object": "Caballeros Teutónicos"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "tiene",
+      "object": "obsesión"
+    },
+    {
+      "subject": "hipoalimenticios tiempos",
+      "predicate": "tenían",
+      "object": "Tercer Pecho"
+    },
+    {
+      "subject": "otro sexo",
+      "predicate": "tiene",
+      "object": "perversa inocencia"
+    },
+    {
+      "subject": "pez",
+      "predicate": "ha inventado",
+      "object": "dioses"
+    },
+    {
+      "subject": "pez",
+      "predicate": "nada entre",
+      "object": "barras"
+    },
+    {
+      "subject": "tragedia",
+      "predicate": "se lee a",
+      "object": "carcajadas"
+    },
+    {
+      "subject": "creencia",
+      "predicate": "se sostiene en",
+      "object": "distancia"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "es autor de",
+      "object": "El rodaballo"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "experimenta",
+      "object": "nueve meses"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "acumula",
+      "object": "anécdotas"
+    },
+    {
+      "subject": "pez",
+      "predicate": "ordena",
+      "object": "Tiempo"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "usan",
+      "object": "parpadeo"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "poseen",
+      "object": "moral dominical cristiana"
+    },
+    {
+      "subject": "sociedad",
+      "predicate": "es como",
+      "object": "film de Buñuel"
+    },
+    {
+      "subject": "oxímoron",
+      "predicate": "se eleva a",
+      "object": "estilo"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "sobrevive en",
+      "object": "palabra escrita"
+    },
+    {
+      "subject": "palabra escrita",
+      "predicate": "tiene",
+      "object": "antinaturaleza"
+    },
+    {
+      "subject": "nudos",
+      "predicate": "son como",
+      "object": "trompe-l oeil barrocos"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "tienen",
+      "object": "deseos súbitos"
+    },
+    {
+      "subject": "Dorotea",
+      "predicate": "usa",
+      "object": "metáforas"
+    },
+    {
+      "subject": "deseos súbitos",
+      "predicate": "se renuevan con",
+      "object": "estación del año"
+    },
+    {
+      "subject": "nutridoras",
+      "predicate": "tienen",
+      "object": "tres pechos"
+    },
+    {
+      "subject": "lecho",
+      "predicate": "produce",
+      "object": "sueños"
+    },
+    {
+      "subject": "pez",
+      "predicate": "practica",
+      "object": "ocultamiento"
+    },
+    {
+      "subject": "rodaballo",
+      "predicate": "continúa",
+      "object": "Palabra"
+    },
+    {
+      "subject": "femenino",
+      "predicate": "es",
+      "object": "sentido común"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "imponen",
+      "object": "cadena perpetua"
+    },
+    {
+      "subject": "excrementos",
+      "predicate": "se incrementa",
+      "object": "plus de teta"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "poseen",
+      "object": "intuición"
+    },
+    {
+      "subject": "pez",
+      "predicate": "habla de",
+      "object": "Historia"
+    },
+    {
+      "subject": "cocineras",
+      "predicate": "atragantan al",
+      "object": "hombres"
+    },
+    {
+      "subject": "otro sexo",
+      "predicate": "causa",
+      "object": "horror"
+    },
+    {
+      "subject": "tres pechos",
+      "predicate": "inicia",
+      "object": "múltiple"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "practican",
+      "object": "mentira piadosa"
+    },
+    {
+      "subject": "pez",
+      "predicate": "descubre",
+      "object": "otro sexo"
+    },
+    {
+      "subject": "Historia",
+      "predicate": "está",
+      "object": "incompleta"
+    },
+    {
+      "subject": "tres pechos",
+      "predicate": "inicia",
+      "object": "plural"
+    },
+    {
+      "subject": "clítoris",
+      "predicate": "es",
+      "object": "pepitilla"
+    },
+    {
+      "subject": "plus de teta",
+      "predicate": "desapareció",
+      "object": "Tercer Pecho"
+    },
+    {
+      "subject": "El rodaballo",
+      "predicate": "fue publicado en",
+      "object": "Buenos Aires"
+    },
+    {
+      "subject": "distancia",
+      "predicate": "es de",
+      "object": "ironía"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "participan en",
+      "object": "juego de moda"
+    },
+    {
+      "subject": "espacios",
+      "predicate": "se amontonan",
+      "object": "Tiempo"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "poseen",
+      "object": "cocina"
+    },
+    {
+      "subject": "masacre",
+      "predicate": "afectó a",
+      "object": "obreros de Gdansk"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "son",
+      "object": "once"
+    },
+    {
+      "subject": "El rodaballo",
+      "predicate": "fue publicado por",
+      "object": "Sudamericana"
+    },
+    {
+      "subject": "vergüenza",
+      "predicate": "se olvida con",
+      "object": "palabra escrita"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es como",
+      "object": "Historia"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "contemplaba",
+      "object": "excrementos"
+    },
+    {
+      "subject": "sabios",
+      "predicate": "investigan",
+      "object": "orgasmo"
+    },
+    {
+      "subject": "Neolítico",
+      "predicate": "se extiende hasta",
+      "object": "años 60"
+    },
+    {
+      "subject": "cadena perpetua",
+      "predicate": "es por",
+      "object": "sonrisa"
+    },
+    {
+      "subject": "feministas",
+      "predicate": "pretenden",
+      "object": "Tercer Pecho"
+    },
+    {
+      "subject": "Tiempo",
+      "predicate": "se atropellan",
+      "object": "espacios"
+    },
+    {
+      "subject": "educación sexual",
+      "predicate": "busca palabra para",
+      "object": "padre"
+    },
+    {
+      "subject": "pez",
+      "predicate": "es",
+      "object": "Palabra"
+    },
+    {
+      "subject": "GUNTER GRASS",
+      "predicate": "es autor de",
+      "object": "El rodaballo"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "tenía",
+      "object": "utopía tangible"
+    },
+    {
+      "subject": "disimulo",
+      "predicate": "oculta",
+      "object": "excentricidad"
+    },
+    {
+      "subject": "papel",
+      "predicate": "hace parecer normal",
+      "object": "escritura"
+    },
+    {
+      "subject": "obsesión",
+      "predicate": "es sobre",
+      "object": "Historia"
+    },
+    {
+      "subject": "ficción de la madre primitiva y trina",
+      "predicate": "se evaporó",
+      "object": "Tercer Pecho"
+    },
+    {
+      "subject": "metáforas",
+      "predicate": "confunden",
+      "object": "júbilo espiritual"
+    },
+    {
+      "subject": "ocultamiento",
+      "predicate": "oculta",
+      "object": "excentricidad"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "carecen de",
+      "object": "Tercer Pecho"
+    },
+    {
+      "subject": "pez",
+      "predicate": "aconseja comprar",
+      "object": "papel"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "muere por",
+      "object": "Palabra"
+    },
+    {
+      "subject": "metáforas",
+      "predicate": "confunden",
+      "object": "deseo carnal"
+    },
+    {
+      "subject": "tres pechos",
+      "predicate": "inicia",
+      "object": "serie"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "vive durante",
+      "object": "cuarenta siglos"
+    },
+    {
+      "subject": "barras",
+      "predicate": "separan",
+      "object": "novela"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "controlan",
+      "object": "dinero de bolsillo"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "ofrecen",
+      "object": "dulce intimidad"
+    },
+    {
+      "subject": "fe",
+      "predicate": "está en",
+      "object": "escepticismo"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "poseen",
+      "object": "llaves"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "poseen",
+      "object": "lecho"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "se encargan de",
+      "object": "educación de los hijos"
+    },
+    {
+      "subject": "pez",
+      "predicate": "descalifica",
+      "object": "géneros"
+    },
+    {
+      "subject": "pepitilla",
+      "predicate": "es objeto de controversia entre",
+      "object": "sabios"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "poseen",
+      "object": "saber gastronómico"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "tienen",
+      "object": "caprichos tiránicos"
+    },
+    {
+      "subject": "barras",
+      "predicate": "separan",
+      "object": "Mujer"
+    },
+    {
+      "subject": "metáforas",
+      "predicate": "manifiestan",
+      "object": "amor al Señor"
+    },
+    {
+      "subject": "barras",
+      "predicate": "separan",
+      "object": "hombres"
+    },
+    {
+      "subject": "barras",
+      "predicate": "separan",
+      "object": "deriva antropológica"
+    },
+    {
+      "subject": "pez",
+      "predicate": "distribuye",
+      "object": "mito"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "son",
+      "object": "nutridoras"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "son",
+      "object": "madre perla"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "son intercambiables en",
+      "object": "épocas"
+    },
+    {
+      "subject": "tres pechos",
+      "predicate": "inicia",
+      "object": "cadena"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "causan",
+      "object": "escándalo levistraussiano"
+    },
+    {
+      "subject": "barras",
+      "predicate": "separan",
+      "object": "poesía"
+    },
+    {
+      "subject": "gastronomía femenina",
+      "predicate": "achata",
+      "object": "espesor de las épocas"
+    },
+    {
+      "subject": "tres pechos",
+      "predicate": "inicia",
+      "object": "mito"
+    },
+    {
+      "subject": "Mujer",
+      "predicate": "son",
+      "object": "nueve"
+    },
+    {
+      "subject": "obsesión",
+      "predicate": "es sobre",
+      "object": "origen"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "eran",
+      "object": "hipoalimenticios tiempos"
+    },
+    {
+      "subject": "rodaballo",
+      "predicate": "es un",
+      "object": "pez"
+    },
+    {
+      "subject": "rodaballo",
+      "predicate": "revela",
+      "object": "Historia"
+    },
+    {
+      "subject": "pez",
+      "predicate": "practica",
+      "object": "disimulo"
+    },
+    {
+      "subject": "anécdotas",
+      "predicate": "llegan al",
+      "object": "delirio"
+    },
+    {
+      "subject": "dioses",
+      "predicate": "van hasta",
+      "object": "Marx"
+    },
+    {
+      "subject": "Miguel Sáenz",
+      "predicate": "es traductor de",
+      "object": "El rodaballo"
+    }
+  ],
+  "stats": {
+    "num_entities": 116,
+    "num_edge_types": 79,
+    "num_relations": 112
+  }
+}

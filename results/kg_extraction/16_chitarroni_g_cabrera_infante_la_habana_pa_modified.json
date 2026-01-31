@@ -1,0 +1,412 @@
+{
+  "source_file": "16_Luis Chitarroni_G. Cabrera Infante _ La Habana para un infante difunto . Editorial Seix Barral , .txt",
+  "text_id": "16_chitarroni_g_cabrera_infante_la_habana_pa",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:49.348816",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 10514,
+  "entities": [
+    "Función continua",
+    "ballerina",
+    "Sarduy",
+    "Orson Welles",
+    "José Donoso",
+    "adolescencia",
+    "Borges",
+    "vals paródico",
+    "Ulysses",
+    "Emir Rodríguez Monegal",
+    "Virginia",
+    "Joyce",
+    "Rine Lea",
+    "Korzybski",
+    "Margarita del Campo",
+    "Piñeira",
+    "Duchamp",
+    "Conrad",
+    "The heart of darkness",
+    "oscuridad",
+    "La casa de las transfiguraciones",
+    "tigres",
+    "calle Infante",
+    "G. Cabrera Infante",
+    "Nabókov",
+    "mirón",
+    "amazona",
+    "paredes vaginales",
+    "virginidad",
+    "Cuba",
+    "compositor francés",
+    "La Habana para un infante difunto",
+    "Luis Chitarroni",
+    "Juan Goytisolo",
+    "Marlowe",
+    "Ficcionario",
+    "La Habana",
+    "bachillerato",
+    "escriba",
+    "Martí",
+    "biblioteca",
+    "Editorial Seix Barral",
+    "Robert Montgomery",
+    "cines",
+    "memoria",
+    "Zulueta 408",
+    "Sterne",
+    "cicatriz",
+    "mujeres",
+    "escalera",
+    "solar",
+    "Virgilio",
+    "música cubana",
+    "carne y hueso",
+    "TTT",
+    "La dama del lago",
+    "Shakespeare",
+    "noche",
+    "descenso",
+    "clave",
+    "Londres",
+    "Pierre Menard, autor del Quijote",
+    "José M. Valverde",
+    "Ken Russell",
+    "El Sur",
+    "rubia oxigeneada",
+    "infante",
+    "azotea",
+    "secreto",
+    "Alicia",
+    "sueños",
+    "exilio",
+    "Arne Saknusemm"
+  ],
+  "edges": [
+    "is referenced by",
+    "are tribute to",
+    "is setting of",
+    "is in",
+    "has",
+    "visits",
+    "tells story to",
+    "influenced",
+    "lives at",
+    "is first chapter of",
+    "is described as",
+    "gives name to chapter in",
+    "is part of",
+    "translated",
+    "planned film version of",
+    "lives in exile in",
+    "is from",
+    "wrote",
+    "is work by",
+    "shares citizenship with",
+    "uses",
+    "is mentioned in",
+    "is compared to",
+    "is same as",
+    "directed",
+    "is quoted by",
+    "is published by",
+    "is invoked in",
+    "is seen from",
+    "experiences",
+    "leads to",
+    "loses",
+    "is author of",
+    "is written by",
+    "is character in",
+    "is chapter in",
+    "was interviewed by",
+    "appear in",
+    "contains",
+    "is museum of"
+  ],
+  "relations": [
+    {
+      "subject": "Marlowe",
+      "predicate": "appear in",
+      "object": "La dama del lago"
+    },
+    {
+      "subject": "Korzybski",
+      "predicate": "is quoted by",
+      "object": "G. Cabrera Infante"
+    },
+    {
+      "subject": "La Habana para un infante difunto",
+      "predicate": "is published by",
+      "object": "Editorial Seix Barral"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "was interviewed by",
+      "object": "Emir Rodríguez Monegal"
+    },
+    {
+      "subject": "Shakespeare",
+      "predicate": "is referenced by",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "escalera",
+      "predicate": "leads to",
+      "object": "Zulueta 408"
+    },
+    {
+      "subject": "infante",
+      "predicate": "loses",
+      "object": "virginidad"
+    },
+    {
+      "subject": "Sterne",
+      "predicate": "is invoked in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "Joyce",
+      "predicate": "is invoked in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "is described as",
+      "object": "mirón"
+    },
+    {
+      "subject": "tigres",
+      "predicate": "appear in",
+      "object": "TTT"
+    },
+    {
+      "subject": "Alicia",
+      "predicate": "is referenced by",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "azotea",
+      "predicate": "is part of",
+      "object": "Zulueta 408"
+    },
+    {
+      "subject": "Nabókov",
+      "predicate": "is referenced by",
+      "object": "G. Cabrera Infante"
+    },
+    {
+      "subject": "Función continua",
+      "predicate": "is chapter in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "Juan Goytisolo",
+      "predicate": "is compared to",
+      "object": "G. Cabrera Infante"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "is author of",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "ballerina",
+      "predicate": "is from",
+      "object": "bachillerato"
+    },
+    {
+      "subject": "TTT",
+      "predicate": "contains",
+      "object": "sueños"
+    },
+    {
+      "subject": "Orson Welles",
+      "predicate": "planned film version of",
+      "object": "The heart of darkness"
+    },
+    {
+      "subject": "Virginia",
+      "predicate": "visits",
+      "object": "biblioteca"
+    },
+    {
+      "subject": "compositor francés",
+      "predicate": "influenced",
+      "object": "música cubana"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "lives in exile in",
+      "object": "Londres"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "wrote",
+      "object": "El Sur"
+    },
+    {
+      "subject": "Sarduy",
+      "predicate": "is compared to",
+      "object": "G. Cabrera Infante"
+    },
+    {
+      "subject": "José M. Valverde",
+      "predicate": "translated",
+      "object": "Ulysses"
+    },
+    {
+      "subject": "Rine Lea",
+      "predicate": "tells story to",
+      "object": "Margarita del Campo"
+    },
+    {
+      "subject": "infante",
+      "predicate": "lives at",
+      "object": "Zulueta 408"
+    },
+    {
+      "subject": "La casa de las transfiguraciones",
+      "predicate": "is first chapter of",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "infante",
+      "predicate": "experiences",
+      "object": "adolescencia"
+    },
+    {
+      "subject": "Robert Montgomery",
+      "predicate": "directed",
+      "object": "La dama del lago"
+    },
+    {
+      "subject": "Margarita del Campo",
+      "predicate": "is character in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "Virgilio",
+      "predicate": "is same as",
+      "object": "Piñeira"
+    },
+    {
+      "subject": "La Habana para un infante difunto",
+      "predicate": "is museum of",
+      "object": "mujeres"
+    },
+    {
+      "subject": "Margarita del Campo",
+      "predicate": "has",
+      "object": "cicatriz"
+    },
+    {
+      "subject": "calle Infante",
+      "predicate": "is part of",
+      "object": "La Habana"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "wrote",
+      "object": "Pierre Menard, autor del Quijote"
+    },
+    {
+      "subject": "Duchamp",
+      "predicate": "is referenced by",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "Virginia",
+      "predicate": "is character in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "José Donoso",
+      "predicate": "is quoted by",
+      "object": "Luis Chitarroni"
+    },
+    {
+      "subject": "Luis Chitarroni",
+      "predicate": "is author of",
+      "object": "G. Cabrera Infante"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "is from",
+      "object": "Cuba"
+    },
+    {
+      "subject": "escriba",
+      "predicate": "uses",
+      "object": "memoria"
+    },
+    {
+      "subject": "sueños",
+      "predicate": "are tribute to",
+      "object": "noche"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "is in",
+      "object": "exilio"
+    },
+    {
+      "subject": "rubia oxigeneada",
+      "predicate": "is seen from",
+      "object": "azotea"
+    },
+    {
+      "subject": "La Habana",
+      "predicate": "is setting of",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "amazona",
+      "predicate": "is character in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "infante",
+      "predicate": "visits",
+      "object": "cines"
+    },
+    {
+      "subject": "Martí",
+      "predicate": "is referenced by",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "The heart of darkness",
+      "predicate": "is written by",
+      "object": "Conrad"
+    },
+    {
+      "subject": "Arne Saknusemm",
+      "predicate": "has",
+      "object": "clave"
+    },
+    {
+      "subject": "Ficcionario",
+      "predicate": "is mentioned in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "TTT",
+      "predicate": "is work by",
+      "object": "G. Cabrera Infante"
+    },
+    {
+      "subject": "vals paródico",
+      "predicate": "gives name to chapter in",
+      "object": "La Habana para un infante difunto"
+    },
+    {
+      "subject": "G. Cabrera Infante",
+      "predicate": "shares citizenship with",
+      "object": "Ken Russell"
+    }
+  ],
+  "stats": {
+    "num_entities": 73,
+    "num_edge_types": 40,
+    "num_relations": 56
+  }
+}

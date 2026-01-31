@@ -1,0 +1,3501 @@
+{
+  "source_file": "12_Luis Thonis_La risa del tiempo.txt",
+  "text_id": "12_thonis_la_risa_del_tiempo",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:21.722969",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 31652,
+  "entities": [
+    "instante",
+    "debate",
+    "variabilidad",
+    "metáfora",
+    "torpeza",
+    "forma",
+    "conflicto",
+    "alteración",
+    "modelo",
+    "retroceso",
+    "antepasados",
+    "espejo",
+    "La Mujer parecida a mí",
+    "El Zahir",
+    "negación",
+    "longitud",
+    "hormiga",
+    "rectificar",
+    "babel",
+    "transformación",
+    "desconexión",
+    "meta",
+    "común",
+    "cara",
+    "compromiso",
+    "mapa",
+    "eterno",
+    "provincial",
+    "hora",
+    "proposición",
+    "libro",
+    "enlace",
+    "subordinado",
+    "maestra",
+    "cambio de estado",
+    "perder",
+    "borde",
+    "figura",
+    "ganar",
+    "línea",
+    "ser",
+    "desarmonía",
+    "movido",
+    "receptor",
+    "James Joyce",
+    "Funes",
+    "evaporación",
+    "paredón",
+    "reforma",
+    "emisor",
+    "descomposición",
+    "organización",
+    "rural",
+    "adjetivo",
+    "interpretación",
+    "proyecto",
+    "belleza",
+    "noche",
+    "liberador",
+    "self",
+    "defecto",
+    "segundo",
+    "factor",
+    "asociado",
+    "relocalizad",
+    "cambio",
+    "completo",
+    "cierre",
+    "duplicación",
+    "problema",
+    "respuesta",
+    "extensión",
+    "discriminación",
+    "verano",
+    "infinito",
+    "ficción",
+    "remitente",
+    "Borges",
+    "monólogo",
+    "Sudamericana",
+    "fuera",
+    "integración",
+    "debilidad",
+    "presente",
+    "reproducción",
+    "manifestar",
+    "dominado",
+    "masa",
+    "estado",
+    "volumen",
+    "anacrónico",
+    "materia",
+    "recurso",
+    "reubicado",
+    "duración",
+    "imitación",
+    "otros",
+    "tomar",
+    "enunciación imposible",
+    "no tener",
+    "oración",
+    "ente",
+    "innovación",
+    "amarrado",
+    "liberado",
+    "seguir",
+    "foráneo",
+    "conversación",
+    "estar",
+    "tránsito",
+    "incomunicar",
+    "bifurcación",
+    "Juan García Ponce",
+    "destrucción",
+    "inmersión",
+    "excepción",
+    "pesadilla",
+    "muro",
+    "desencuentro",
+    "poeta",
+    "inconsciencia",
+    "desaprendizaje",
+    "cambiado de lugar",
+    "irrealidad",
+    "recibir",
+    "mes",
+    "saber",
+    "minuto",
+    "memoria",
+    "descubridor",
+    "inmóvil",
+    "intersección",
+    "simultaneidad",
+    "entregar",
+    "variación",
+    "desintegración",
+    "ser humano",
+    "seguridad",
+    "Fray Bentos",
+    "página",
+    "completitud",
+    "naturaleza",
+    "interlocutor",
+    "lejanía",
+    "día",
+    "solidificación",
+    "paciente",
+    "emancipado",
+    "lugar",
+    "desvío",
+    "terminación",
+    "gasificación",
+    "unión",
+    "intención",
+    "nosotros",
+    "frase",
+    "alternativa",
+    "asunto",
+    "personaje",
+    "acercamiento",
+    "estatismo",
+    "charla",
+    "alucinación",
+    "más allá",
+    "herramienta",
+    "efímero",
+    "subida",
+    "entrada",
+    "igual",
+    "expansión",
+    "protagonista",
+    "proceso",
+    "antigüedad",
+    "historia",
+    "espacio",
+    "trayecto",
+    "decir",
+    "obtener",
+    "espectador",
+    "revelar",
+    "reflujo",
+    "incompletitud",
+    "múltiple",
+    "enseñanza",
+    "lengua funesta",
+    "párrafo",
+    "hoja",
+    "estabilidad",
+    "cantidad",
+    "narrador",
+    "indirección",
+    "comunicar",
+    "instancia",
+    "origen",
+    "plan",
+    "verdad",
+    "ganador",
+    "afirmar",
+    "circunstancia",
+    "cláusula",
+    "complemento",
+    "amiga",
+    "Joyce",
+    "nómada",
+    "verbo",
+    "significante",
+    "concentración",
+    "indicio",
+    "grafía",
+    "subsecuente",
+    "controlado",
+    "estático",
+    "dependiente",
+    "galpón",
+    "peldaño",
+    "formación",
+    "quietud",
+    "tranquilidad",
+    "flecha",
+    "habitación",
+    "conectado",
+    "corregir",
+    "respeto",
+    "manera",
+    "esconder",
+    "soldado",
+    "consistencia",
+    "perspectiva",
+    "privilegio",
+    "muestra",
+    "equilibrio",
+    "descenso",
+    "utensilio",
+    "íntegro",
+    "plano",
+    "salvador",
+    "contenido",
+    "activo",
+    "probar",
+    "maestro",
+    "local",
+    "término",
+    "sabiduría",
+    "habilidad",
+    "siglo",
+    "vacío",
+    "época",
+    "obligación",
+    "pista",
+    "imperfección",
+    "dentro",
+    "tomo",
+    "polémica",
+    "faceta",
+    "comienzo",
+    "deformación",
+    "principio",
+    "año",
+    "evolución",
+    "sedentario",
+    "idéntico",
+    "ocasión",
+    "fracción",
+    "conjunción",
+    "copia",
+    "simulación",
+    "intervalo",
+    "cuestión",
+    "cosa",
+    "límite",
+    "enunciado",
+    "avance",
+    "enlazado",
+    "basura",
+    "plebeyo",
+    "rareza",
+    "apartamiento",
+    "plática",
+    "banda",
+    "realidad",
+    "objeto",
+    "hueco",
+    "Valéry",
+    "identidad",
+    "homogéneo",
+    "extremo",
+    "barra",
+    "conversión",
+    "educación",
+    "incoherencia",
+    "jurado",
+    "caos",
+    "razón",
+    "proximidad",
+    "incertidumbre",
+    "brecha",
+    "manantial",
+    "orden",
+    "levantamiento",
+    "parecido",
+    "trozo",
+    "perdedor",
+    "situación",
+    "estilo",
+    "cristalización",
+    "individualidad",
+    "vicio",
+    "medio",
+    "agitación",
+    "Julio César",
+    "orientado",
+    "caso",
+    "desaceleración",
+    "laberinto",
+    "Roberto Echavarren",
+    "originalidad",
+    "consecuencia",
+    "constancia",
+    "perfección",
+    "olvido",
+    "dispositivo",
+    "dinamismo",
+    "acertar",
+    "diacrónico",
+    "desarrollo",
+    "móvil",
+    "Klossowski",
+    "material",
+    "clave",
+    "inscripción",
+    "error",
+    "peso",
+    "tropiezo",
+    "voluntad",
+    "período",
+    "transportado",
+    "peregrino",
+    "composición",
+    "caída",
+    "burgués",
+    "pasajero",
+    "emperador",
+    "héroe",
+    "frecuencia",
+    "residuo",
+    "impulso",
+    "rostro",
+    "analogía",
+    "regreso",
+    "ligado",
+    "análisis",
+    "escritor",
+    "discurso",
+    "destinatario",
+    "virtud",
+    "desmentir",
+    "procedencia",
+    "incredulidad",
+    "inicio",
+    "modo",
+    "ángulo",
+    "ceder",
+    "cimarrón",
+    "dimensión",
+    "propósito",
+    "viajero",
+    "sí mismo",
+    "ejército",
+    "recuerdo",
+    "discontinuo",
+    "víctima",
+    "rumbo",
+    "maldad",
+    "sentido",
+    "incompleto",
+    "biblioteca",
+    "causa",
+    "sublimación",
+    "construcción",
+    "noble",
+    "momento",
+    "significado",
+    "retrato",
+    "diagrama",
+    "poder",
+    "molde",
+    "global",
+    "reliquia",
+    "perjuicio",
+    "implemento",
+    "dientes",
+    "dioses",
+    "Anagrama",
+    "pregunta",
+    "diálogo",
+    "novelista",
+    "estadio",
+    "aceleración",
+    "general",
+    "retener",
+    "El Aleph",
+    "pianista",
+    "simétrico",
+    "continuo",
+    "loco",
+    "ruido",
+    "superficie",
+    "zaguán",
+    "escalón",
+    "metonimia",
+    "fundación",
+    "discusión",
+    "cercanía",
+    "desestructura",
+    "ego",
+    "George Bataille",
+    "fracasar",
+    "encaminado",
+    "dibujo",
+    "antilengua",
+    "animal",
+    "tener",
+    "travesía",
+    "sometido",
+    "marca",
+    "confirmar",
+    "dirección",
+    "fusión",
+    "entidad",
+    "distancia",
+    "inexistencia",
+    "uno",
+    "parcial",
+    "adaptación",
+    "desorganización",
+    "castellano",
+    "daño",
+    "sustancia",
+    "modernidad",
+    "presencia",
+    "oportunidad",
+    "orilla",
+    "niño",
+    "total",
+    "proletario",
+    "inmigrante",
+    "dar",
+    "desconfianza",
+    "código",
+    "parte",
+    "nacimiento",
+    "aprendizaje",
+    "cruce",
+    "lengua primera",
+    "inestable",
+    "vencedor",
+    "armonía",
+    "desproporción",
+    "miembro",
+    "alejamiento",
+    "Zenón",
+    "certeza",
+    "personalidad",
+    "independiente",
+    "trasladado",
+    "vinculado",
+    "casa",
+    "programa",
+    "Gilbert Ryle",
+    "representación",
+    "silencio",
+    "hombre",
+    "consciencia",
+    "partida",
+    "fundamento",
+    "manos",
+    "relato",
+    "arranque",
+    "existencia",
+    "semejanza",
+    "designación",
+    "sueño",
+    "divergencia",
+    "corrección",
+    "orientación",
+    "hablar",
+    "ausencia",
+    "unido",
+    "norma",
+    "obra",
+    "expresar",
+    "involución",
+    "inseguridad",
+    "finito",
+    "verdugo",
+    "amo",
+    "emergencia",
+    "encuentro",
+    "segmento",
+    "cifra",
+    "agregado",
+    "esquina",
+    "soberano",
+    "fotografía",
+    "ignorancia",
+    "cuento",
+    "nivel",
+    "relacionado",
+    "acompañar",
+    "deseo",
+    "diseño",
+    "dirigido",
+    "carácter",
+    "promesa",
+    "desorden",
+    "apertura",
+    "pastillas de menta",
+    "interior",
+    "declaración",
+    "irregularidad",
+    "aventurero",
+    "corriente",
+    "parcialidad",
+    "aproximación",
+    "distanciamiento",
+    "temporal",
+    "bien",
+    "persistencia",
+    "irregular",
+    "esquema",
+    "matriz",
+    "filiación",
+    "no ser",
+    "dejar",
+    "extravernáculo",
+    "duda",
+    "derivación",
+    "magnitud",
+    "incapacidad",
+    "Musil",
+    "cosmos",
+    "altura",
+    "combinación",
+    "calidad",
+    "semana",
+    "Kafka",
+    "ascenso",
+    "patrón",
+    "desequilibrio",
+    "idea fija",
+    "equivocar",
+    "Los tiempos de Clemente Colling",
+    "grado",
+    "elemento",
+    "cuentista",
+    "frontera",
+    "autóctono",
+    "Luis Thonis",
+    "guiado",
+    "explorador",
+    "central",
+    "tamaño",
+    "porción",
+    "revolución",
+    "persona",
+    "distinto",
+    "apéndice",
+    "pedazo",
+    "Proust",
+    "exterior",
+    "sinrazón",
+    "irrespeto",
+    "agente",
+    "mentira",
+    "dominador",
+    "personaje secundario",
+    "método",
+    "número",
+    "componente",
+    "mezcla",
+    "autónomo",
+    "convergencia",
+    "necesidad",
+    "afirmación",
+    "señal",
+    "salida",
+    "campesino",
+    "señor",
+    "siervo",
+    "velocidad",
+    "atemporal",
+    "precedente",
+    "inconstancia",
+    "profundidad",
+    "antecedente",
+    "década",
+    "colección",
+    "emperador de Lilliput",
+    "cuerpo",
+    "anterior",
+    "mensaje",
+    "punto de vista",
+    "lector",
+    "génesis",
+    "dinámico",
+    "pintura",
+    "conexión",
+    "estable",
+    "selección",
+    "separación",
+    "llevado",
+    "orejas",
+    "desconocimiento",
+    "carencia",
+    "negar",
+    "resto",
+    "derecho",
+    "latín",
+    "milenio",
+    "crecimiento",
+    "posterior",
+    "ilógica",
+    "fealdad",
+    "ruina",
+    "texto",
+    "fragmento",
+    "beneficio",
+    "príncipe",
+    "Alejandro",
+    "fraccionado",
+    "desfiguración",
+    "aparato",
+    "narración",
+    "ampliación",
+    "progreso",
+    "La Guerra de las Galias",
+    "fragmentario",
+    "belfo",
+    "contexto",
+    "entero",
+    "símbolo",
+    "original",
+    "final",
+    "muerte",
+    "metropolitano",
+    "preceder",
+    "audición",
+    "territorio",
+    "compuesto",
+    "triunfar",
+    "vigilia",
+    "intensidad",
+    "sonido",
+    "raíz",
+    "elección",
+    "modificación",
+    "fuerza",
+    "cosmopolita",
+    "rapidez",
+    "distinción",
+    "margen",
+    "Beatriz Viterbo",
+    "costa",
+    "lengua",
+    "institución",
+    "artista",
+    "súbdito",
+    "flujo",
+    "ensayista",
+    "paso",
+    "marginal",
+    "opresor",
+    "ella",
+    "fallar",
+    "subyugado",
+    "ruta",
+    "periodicidad",
+    "parada",
+    "transitorio",
+    "pasado",
+    "vida",
+    "pasivo",
+    "opción",
+    "insistencia",
+    "Macedonio Fernández",
+    "adición",
+    "desviación",
+    "paradigma",
+    "regularidad",
+    "fragmentación",
+    "extranjero",
+    "yo",
+    "vestigio",
+    "reiteración",
+    "voz",
+    "escritura",
+    "Zaratustra",
+    "vencido",
+    "Bergson",
+    "efecto",
+    "fuente",
+    "nombre",
+    "destreza",
+    "fin",
+    "inventor",
+    "lógica",
+    "desenlace",
+    "ley",
+    "diferenciación",
+    "establecimiento",
+    "proporción",
+    "división",
+    "individuo",
+    "hundimiento",
+    "traducción",
+    "entre",
+    "sendero",
+    "vínculo",
+    "ocultar",
+    "capacidad",
+    "Ciro",
+    "textura",
+    "finalización",
+    "creencia",
+    "citadino",
+    "heterogéneo",
+    "sistema",
+    "desorientación",
+    "antihéroe",
+    "singular",
+    "aumento",
+    "apocalipsis",
+    "incremento",
+    "disputa",
+    "reposo",
+    "raya",
+    "coherencia",
+    "era",
+    "confluencia",
+    "ruptura",
+    "pleno",
+    "sección",
+    "mecanismo",
+    "maíz",
+    "punto",
+    "confianza",
+    "turista",
+    "discontinuidad",
+    "constitución",
+    "camino",
+    "urbano",
+    "probabilidad",
+    "contemplación",
+    "antagonista",
+    "mutación",
+    "agarrar",
+    "palabra",
+    "ribera",
+    "conducido",
+    "universal",
+    "plenitud",
+    "puente de madera",
+    "suplemento",
+    "oprimido",
+    "fe",
+    "crítico",
+    "eco",
+    "procedimiento",
+    "vernáculo",
+    "rastro",
+    "versión",
+    "permanente",
+    "tema",
+    "calma",
+    "tradición literaria",
+    "freno",
+    "conclusión",
+    "personaje principal",
+    "caballo",
+    "contemporáneo",
+    "controversia",
+    "ramificación",
+    "bajada",
+    "excéntrico",
+    "síntesis",
+    "rama",
+    "El espacio de la verdad",
+    "Beckett",
+    "hacer",
+    "extraser",
+    "anchura",
+    "posibilidad",
+    "actor",
+    "Block Maravilloso",
+    "elevación",
+    "demostrar",
+    "abandonar",
+    "aspecto",
+    "cimiento",
+    "rey",
+    "diferencia",
+    "asimetría",
+    "imagen",
+    "completamiento",
+    "lleno",
+    "ejemplo",
+    "letra",
+    "anteceder",
+    "callar",
+    "bondad",
+    "tópico",
+    "simetría",
+    "ventaja",
+    "suceder",
+    "literatura",
+    "lentitud",
+    "inverso",
+    "La enciclopedia natural",
+    "estructura",
+    "conocimiento",
+    "regla",
+    "totalidad",
+    "sincrónico",
+    "destino",
+    "continuidad",
+    "intranquilidad",
+    "pronombre",
+    "Swift",
+    "garantía",
+    "base",
+    "condensación",
+    "metamorfosis",
+    "más acá",
+    "desventaja",
+    "inhabilidad",
+    "aldeano",
+    "transcripción",
+    "tiempo",
+    "atado",
+    "ropero",
+    "suspensión",
+    "futuro",
+    "enfoque",
+    "ingrediente",
+    "simultáneo",
+    "duradero",
+    "asimétrico",
+    "escucha",
+    "esclavo",
+    "aniquilación",
+    "ratificar",
+    "ilusión",
+    "canal",
+    "cabo",
+    "nativo",
+    "mostrar",
+    "repetición",
+    "tallo",
+    "recta",
+    "disyunción",
+    "novela",
+    "falta",
+    "libre",
+    "creación",
+    "contracorriente",
+    "movimiento",
+    "sucesión",
+    "novedad",
+    "Husserl",
+    "Clemente Colling",
+    "vía",
+    "objetivo",
+    "delirio",
+    "regular",
+    "punta",
+    "itinerario",
+    "Freud",
+    "árbol",
+    "trazo",
+    "anexo",
+    "sujeto",
+    "fijo",
+    "cuerpo caballuno",
+    "etapa",
+    "curva",
+    "llegada",
+    "recorrido",
+    "disgregación",
+    "dispersión",
+    "villano",
+    "errante",
+    "suelto",
+    "transición",
+    "emigrante",
+    "pájaro",
+    "escala",
+    "novio",
+    "soltar",
+    "sinsentido",
+    "escombros",
+    "no saber",
+    "técnica",
+    "creador",
+    "refutar",
+    "dividido",
+    "huella",
+    "audiencia",
+    "tortuga",
+    "público",
+    "propio",
+    "instrumento",
+    "deber",
+    "impotencia",
+    "fase",
+    "gramática",
+    "mal",
+    "esencia",
+    "densidad",
+    "suma",
+    "bosque",
+    "Felisberto Hernández",
+    "presentación",
+    "condición",
+    "él",
+    "Plinio",
+    "cualidad",
+    "desplazado",
+    "medida",
+    "reprimir",
+    "tradición",
+    "licuefacción",
+    "capítulo",
+    "aristócrata",
+    "signo",
+    "particular",
+    "río",
+    "agilidad",
+    "risa"
+  ],
+  "edges": [
+    "dice que escribe para no volverse",
+    "dice de ausencia de",
+    "contiene",
+    "es llamado",
+    "es mencionado junto con",
+    "está más acá o más allá del",
+    "es un ser que no puede",
+    "es recordado por",
+    "es opuesta a",
+    "alcanza su",
+    "se separa del que",
+    "tiene movimiento",
+    "escribe sobre",
+    "hizo aprendizaje de",
+    "no hay",
+    "acaece",
+    "desencadena",
+    "se oye en",
+    "requiere",
+    "está en retroceso",
+    "es disímil a",
+    "es devorador",
+    "es sobre",
+    "es ser que da paso",
+    "se suspende",
+    "era",
+    "complica",
+    "ser",
+    "es del",
+    "no ríe porque escucha",
+    "hace irrumpir",
+    "hay otro tipo de",
+    "cruza hacia",
+    "es parte de",
+    "tiene cara de",
+    "lleva en valija",
+    "está",
+    "se hizo",
+    "son olvidados",
+    "tropieza en su",
+    "se cierra",
+    "dice sobre",
+    "mira",
+    "trabaja con escombros de",
+    "implica ser menos",
+    "recoge tiempo como",
+    "fulgura en",
+    "es desconocido por",
+    "produce",
+    "es desencadenado por",
+    "desconcierta",
+    "se destapa como",
+    "viene con facilidad al",
+    "está liberado de",
+    "son del",
+    "se ahueca en",
+    "es término",
+    "es de la casa de",
+    "dice",
+    "debe reír",
+    "genera",
+    "son",
+    "implica",
+    "es de",
+    "es opuesto a",
+    "implica ser más",
+    "desprende",
+    "da tiempo al",
+    "es de tipo",
+    "tiene interior",
+    "están en",
+    "rebota",
+    "da",
+    "levanta",
+    "se aligera",
+    "hacen ruido parecido a",
+    "es dicho por",
+    "se cierra en",
+    "es cuando anda",
+    "es cuando empezó",
+    "notaba progresos de",
+    "pasa a través de",
+    "tiene partes perdidas de",
+    "está más allá de",
+    "no hay en",
+    "anda su",
+    "se enlaza a",
+    "decía",
+    "hace pasar por laberintos",
+    "es olvidada por",
+    "se disgrega",
+    "remite a",
+    "es donde",
+    "es ahondada entre sujeto del enunciado y",
+    "se fragmenta",
+    "es rota por",
+    "duerme por la",
+    "diverge en",
+    "está poblada de",
+    "desborda",
+    "era molestado por",
+    "es mencionada en",
+    "tiene repeticiones",
+    "no puede",
+    "es",
+    "engendra",
+    "vacila por",
+    "enuncia",
+    "es una",
+    "es cuando corren",
+    "se entrelaza con",
+    "discernía",
+    "es llevado a",
+    "es de haber sido",
+    "encaja en",
+    "es dislocada de",
+    "abre claro a",
+    "hace vacilar",
+    "es complicada por",
+    "no es",
+    "se acuesta por la",
+    "hablaba del",
+    "causa",
+    "es de sofisma de",
+    "son masticadas",
+    "es escuchado en",
+    "no puede dosificarse",
+    "es ya",
+    "se repite",
+    "hace estallar",
+    "sale del",
+    "no va hacia",
+    "sorprenden en",
+    "irrumpe en",
+    "enmascara",
+    "es cuando se acuesta",
+    "es mencionado en relación con",
+    "viene como a",
+    "menciona a",
+    "ahonda diferencia entre sujeto del enunciado y",
+    "acaece por imposibilidad de seguir",
+    "son de",
+    "es paso del",
+    "es mencionada por",
+    "acuesta su",
+    "se produce",
+    "es exacta en lo",
+    "rompe la toma de",
+    "no deja de implicar",
+    "están",
+    "se desborda",
+    "no tiene",
+    "crea",
+    "es como lugar donde viene",
+    "es hecho sonar por",
+    "corre por",
+    "se fragmenta en ausencia de",
+    "es en la que viene",
+    "recuerda haber sido",
+    "decía sobre",
+    "procede por",
+    "se incluye en",
+    "abre",
+    "tiene ruido parecido a",
+    "sufre",
+    "está en",
+    "tiene irrupción de",
+    "se parece a",
+    "es insuficiente para",
+    "hace irrumpir caos en",
+    "es en",
+    "es parecida a",
+    "tiene",
+    "discernía el movimiento del",
+    "es llevada a",
+    "está esperando ser",
+    "es publicado por",
+    "es inventada por",
+    "contiene rostro de",
+    "refiere sobre",
+    "son comidas por",
+    "tropieza",
+    "recibe",
+    "contiene comentarios sobre",
+    "procede",
+    "está exento de",
+    "es olvidada",
+    "usurpa",
+    "es sin",
+    "es asociado con",
+    "es personaje de",
+    "es autor de",
+    "es cuando viene",
+    "regresa a",
+    "es como",
+    "se desborda como",
+    "molestaba a",
+    "corrige a",
+    "da paso a",
+    "es descrito como",
+    "viene por la",
+    "se alterna con",
+    "hace sonar",
+    "echa a andar en",
+    "incluye",
+    "desconoce",
+    "viene",
+    "viene al",
+    "tienen"
+  ],
+  "relations": [
+    {
+      "subject": "El espacio de la verdad",
+      "predicate": "es publicado por",
+      "object": "Sudamericana"
+    },
+    {
+      "subject": "paso",
+      "predicate": "abre claro a",
+      "object": "risa"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "da",
+      "object": "paso"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es",
+      "object": "primera"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "es sin",
+      "object": "vértigo"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "se repite",
+      "object": "silenciosamente"
+    },
+    {
+      "subject": "nombre",
+      "predicate": "se ahueca en",
+      "object": "impenetrabilidad"
+    },
+    {
+      "subject": "verbo",
+      "predicate": "es insuficiente para",
+      "object": "idea fija"
+    },
+    {
+      "subject": "antepasados",
+      "predicate": "son olvidados",
+      "object": "por Felisberto"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "hablaba del",
+      "object": "escribir"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es",
+      "object": "funesta"
+    },
+    {
+      "subject": "individualidad",
+      "predicate": "es",
+      "object": "personalidad"
+    },
+    {
+      "subject": "discusión",
+      "predicate": "es",
+      "object": "plática"
+    },
+    {
+      "subject": "Zenón",
+      "predicate": "es descrito como",
+      "object": "paradojal"
+    },
+    {
+      "subject": "tropiezo",
+      "predicate": "es del",
+      "object": "tiempo"
+    },
+    {
+      "subject": "lector",
+      "predicate": "se incluye en",
+      "object": "líneas exclusivas"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "es mencionado junto con",
+      "object": "Beckett"
+    },
+    {
+      "subject": "frase",
+      "predicate": "es",
+      "object": "oración"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "es",
+      "object": "veloz"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "está",
+      "object": "suspendida"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "recuerda haber sido",
+      "object": "caballo"
+    },
+    {
+      "subject": "maestra",
+      "predicate": "tiene cara de",
+      "object": "caballo"
+    },
+    {
+      "subject": "noche",
+      "predicate": "es cuando viene",
+      "object": "pensamiento"
+    },
+    {
+      "subject": "ser",
+      "predicate": "es",
+      "object": "sujeto"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "desconoce",
+      "object": "latín"
+    },
+    {
+      "subject": "cosmos",
+      "predicate": "se hizo",
+      "object": "caballo"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "tropieza en su",
+      "object": "paso"
+    },
+    {
+      "subject": "simultaneidad",
+      "predicate": "pasa a través de",
+      "object": "punto Aleph"
+    },
+    {
+      "subject": "libro",
+      "predicate": "es",
+      "object": "planificado"
+    },
+    {
+      "subject": "castellano",
+      "predicate": "es llevado a",
+      "object": "interregno de lagunas"
+    },
+    {
+      "subject": "metáfora",
+      "predicate": "no es",
+      "object": "caballo"
+    },
+    {
+      "subject": "frase",
+      "predicate": "tiene",
+      "object": "regresión"
+    },
+    {
+      "subject": "faceta",
+      "predicate": "es",
+      "object": "aspecto"
+    },
+    {
+      "subject": "extraser",
+      "predicate": "enuncia",
+      "object": "idea fija"
+    },
+    {
+      "subject": "yo",
+      "predicate": "es",
+      "object": "identidad"
+    },
+    {
+      "subject": "El espacio de la verdad",
+      "predicate": "es sobre",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "El Aleph",
+      "predicate": "es",
+      "object": "punto del espacio"
+    },
+    {
+      "subject": "duración",
+      "predicate": "es",
+      "object": "bergsoniana"
+    },
+    {
+      "subject": "cláusula",
+      "predicate": "es parte de",
+      "object": "oración"
+    },
+    {
+      "subject": "adjetivo",
+      "predicate": "es dicho por",
+      "object": "maestra"
+    },
+    {
+      "subject": "designación",
+      "predicate": "vacila por",
+      "object": "extraser"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "es",
+      "object": "único"
+    },
+    {
+      "subject": "gramática",
+      "predicate": "tiene",
+      "object": "error"
+    },
+    {
+      "subject": "conversación",
+      "predicate": "es",
+      "object": "diálogo"
+    },
+    {
+      "subject": "disyunción",
+      "predicate": "se produce",
+      "object": "entonces"
+    },
+    {
+      "subject": "manos",
+      "predicate": "son",
+      "object": "propias"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "es de sofisma de",
+      "object": "Zenón"
+    },
+    {
+      "subject": "biblioteca",
+      "predicate": "tiene repeticiones",
+      "object": "periódicas"
+    },
+    {
+      "subject": "extraser",
+      "predicate": "hace vacilar",
+      "object": "designaciones"
+    },
+    {
+      "subject": "Husserl",
+      "predicate": "es asociado con",
+      "object": "ideas"
+    },
+    {
+      "subject": "Valéry",
+      "predicate": "era molestado por",
+      "object": "Bergson"
+    },
+    {
+      "subject": "nombre",
+      "predicate": "rebota",
+      "object": "siempre"
+    },
+    {
+      "subject": "castellano",
+      "predicate": "engendra",
+      "object": "babeles"
+    },
+    {
+      "subject": "elemento",
+      "predicate": "es",
+      "object": "objeto"
+    },
+    {
+      "subject": "relato",
+      "predicate": "es",
+      "object": "tradicional"
+    },
+    {
+      "subject": "noche",
+      "predicate": "tiene partes perdidas de",
+      "object": "cuerpo"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "es",
+      "object": "simple"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "se disgrega",
+      "object": "lentamente"
+    },
+    {
+      "subject": "semejanza",
+      "predicate": "no hay",
+      "object": "posible"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es del",
+      "object": "caballo"
+    },
+    {
+      "subject": "metamorfosis",
+      "predicate": "acaece",
+      "object": "siempre"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "es ya",
+      "object": "caballo"
+    },
+    {
+      "subject": "lector",
+      "predicate": "no es",
+      "object": "plural mayestático"
+    },
+    {
+      "subject": "metonimia",
+      "predicate": "es",
+      "object": "resto"
+    },
+    {
+      "subject": "instrumento",
+      "predicate": "es",
+      "object": "dispositivo"
+    },
+    {
+      "subject": "pronombre",
+      "predicate": "es disímil a",
+      "object": "performativos"
+    },
+    {
+      "subject": "metamorfosis",
+      "predicate": "implica ser menos",
+      "object": "hombre"
+    },
+    {
+      "subject": "técnica",
+      "predicate": "es",
+      "object": "método"
+    },
+    {
+      "subject": "afirmación",
+      "predicate": "es",
+      "object": "declaración"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "antifilogenética"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "se acuesta por la",
+      "object": "noche"
+    },
+    {
+      "subject": "Roberto Echavarren",
+      "predicate": "es autor de",
+      "object": "El espacio de la verdad"
+    },
+    {
+      "subject": "maíz",
+      "predicate": "tiene ruido parecido a",
+      "object": "pastillas de menta"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "es",
+      "object": "secundario"
+    },
+    {
+      "subject": "libro",
+      "predicate": "está en",
+      "object": "valija"
+    },
+    {
+      "subject": "pianista",
+      "predicate": "tiene",
+      "object": "manos"
+    },
+    {
+      "subject": "avance",
+      "predicate": "crea",
+      "object": "ilusión"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "es autor de",
+      "object": "El Zahir"
+    },
+    {
+      "subject": "recuerdo",
+      "predicate": "se entrelaza con",
+      "object": "olvido"
+    },
+    {
+      "subject": "niño",
+      "predicate": "tiene",
+      "object": "orejas dobladas"
+    },
+    {
+      "subject": "tortuga",
+      "predicate": "es mencionada por",
+      "object": "Gilbert Ryle"
+    },
+    {
+      "subject": "obra",
+      "predicate": "está en",
+      "object": "ausencia"
+    },
+    {
+      "subject": "libro",
+      "predicate": "es en",
+      "object": "latín"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "es llamado",
+      "object": "turbiano"
+    },
+    {
+      "subject": "utensilio",
+      "predicate": "es",
+      "object": "herramienta"
+    },
+    {
+      "subject": "caos",
+      "predicate": "irrumpe en",
+      "object": "cosmos"
+    },
+    {
+      "subject": "texto",
+      "predicate": "es de",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "es de",
+      "object": "hombre"
+    },
+    {
+      "subject": "narrador",
+      "predicate": "es",
+      "object": "caballo"
+    },
+    {
+      "subject": "fragmento",
+      "predicate": "se cierra",
+      "object": "frase"
+    },
+    {
+      "subject": "mecanismo",
+      "predicate": "es",
+      "object": "proceso"
+    },
+    {
+      "subject": "puente de madera",
+      "predicate": "produce",
+      "object": "eco profundo"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "es",
+      "object": "hombre"
+    },
+    {
+      "subject": "risa",
+      "predicate": "es",
+      "object": "excesiva"
+    },
+    {
+      "subject": "entidad",
+      "predicate": "es",
+      "object": "ente"
+    },
+    {
+      "subject": "oración",
+      "predicate": "es parte de",
+      "object": "párrafo"
+    },
+    {
+      "subject": "tortuga",
+      "predicate": "es ser que da paso",
+      "object": "tortuoso"
+    },
+    {
+      "subject": "maestra",
+      "predicate": "dice",
+      "object": "Se dice adjetivo"
+    },
+    {
+      "subject": "diálogo",
+      "predicate": "incluye",
+      "object": "pregunta"
+    },
+    {
+      "subject": "identidad",
+      "predicate": "no tiene",
+      "object": "extraser"
+    },
+    {
+      "subject": "conjunción",
+      "predicate": "es",
+      "object": "falsa"
+    },
+    {
+      "subject": "James Joyce",
+      "predicate": "trabaja con escombros de",
+      "object": "lenguas"
+    },
+    {
+      "subject": "latín",
+      "predicate": "es",
+      "object": "lengua funesta"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "molestaba a",
+      "object": "Valéry"
+    },
+    {
+      "subject": "disputa",
+      "predicate": "es",
+      "object": "controversia"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es de",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "noche",
+      "predicate": "es cuando anda",
+      "object": "recuerdo"
+    },
+    {
+      "subject": "latín",
+      "predicate": "está en",
+      "object": "libros"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "era",
+      "object": "espectador"
+    },
+    {
+      "subject": "galpón",
+      "predicate": "recibe",
+      "object": "pensamiento"
+    },
+    {
+      "subject": "punto de vista",
+      "predicate": "es",
+      "object": "perspectiva"
+    },
+    {
+      "subject": "Alejandro",
+      "predicate": "dice",
+      "object": "ajetivo"
+    },
+    {
+      "subject": "aspecto",
+      "predicate": "es",
+      "object": "factor"
+    },
+    {
+      "subject": "tradición literaria",
+      "predicate": "es olvidada por",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "texto",
+      "predicate": "se destapa como",
+      "object": "isla"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es",
+      "object": "tropiezo"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "es",
+      "object": "principal"
+    },
+    {
+      "subject": "manos",
+      "predicate": "son del",
+      "object": "pianista"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "discernía",
+      "object": "corrupción"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "ahonda diferencia entre sujeto del enunciado y",
+      "object": "enunciación"
+    },
+    {
+      "subject": "pastillas de menta",
+      "predicate": "hacen ruido parecido a",
+      "object": "maíz"
+    },
+    {
+      "subject": "objeto",
+      "predicate": "es",
+      "object": "heterogéneo"
+    },
+    {
+      "subject": "ego",
+      "predicate": "es",
+      "object": "sí mismo"
+    },
+    {
+      "subject": "La errancia sin fin: Musil, Borges, Klossowski",
+      "predicate": "es publicado por",
+      "object": "Anagrama"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es llevada a",
+      "object": "interregno"
+    },
+    {
+      "subject": "enunciación imposible",
+      "predicate": "desconcierta",
+      "object": "símbolos"
+    },
+    {
+      "subject": "semejanza",
+      "predicate": "está más allá de",
+      "object": "extraser"
+    },
+    {
+      "subject": "pronombre",
+      "predicate": "es",
+      "object": "implícito"
+    },
+    {
+      "subject": "maíz",
+      "predicate": "es escuchado en",
+      "object": "transmisiones"
+    },
+    {
+      "subject": "gramática",
+      "predicate": "es inventada por",
+      "object": "antilenguas"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "no puede dosificarse",
+      "object": "ni domarse"
+    },
+    {
+      "subject": "espacio",
+      "predicate": "sufre",
+      "object": "catástrofe"
+    },
+    {
+      "subject": "repetición",
+      "predicate": "es de",
+      "object": "muerte"
+    },
+    {
+      "subject": "materia",
+      "predicate": "es",
+      "object": "tópico"
+    },
+    {
+      "subject": "dispositivo",
+      "predicate": "es",
+      "object": "aparato"
+    },
+    {
+      "subject": "relato",
+      "predicate": "abre",
+      "object": "tiempo"
+    },
+    {
+      "subject": "identidad",
+      "predicate": "es dislocada de",
+      "object": "signo"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "tiene",
+      "object": "risa"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es",
+      "object": "repetido"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "está poblada de",
+      "object": "metamorfosis"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "está",
+      "object": "codificada"
+    },
+    {
+      "subject": "diferencia",
+      "predicate": "es ahondada entre sujeto del enunciado y",
+      "object": "enunciación"
+    },
+    {
+      "subject": "risa",
+      "predicate": "es paso del",
+      "object": "caballo"
+    },
+    {
+      "subject": "filiación",
+      "predicate": "es",
+      "object": "buena"
+    },
+    {
+      "subject": "Swift",
+      "predicate": "refiere sobre",
+      "object": "emperador de Lilliput"
+    },
+    {
+      "subject": "sustancia",
+      "predicate": "es",
+      "object": "contenido"
+    },
+    {
+      "subject": "individuo",
+      "predicate": "es",
+      "object": "persona"
+    },
+    {
+      "subject": "metamorfosis",
+      "predicate": "implica ser más",
+      "object": "caballo"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "se aligera",
+      "object": "después del recuerdo"
+    },
+    {
+      "subject": "personalidad",
+      "predicate": "es",
+      "object": "carácter"
+    },
+    {
+      "subject": "niño",
+      "predicate": "levanta",
+      "object": "belfo superior"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "es",
+      "object": "Funes"
+    },
+    {
+      "subject": "herramienta",
+      "predicate": "es",
+      "object": "instrumento"
+    },
+    {
+      "subject": "Macedonio Fernández",
+      "predicate": "es mencionado en relación con",
+      "object": "cosmos"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "es mencionada en",
+      "object": "La enciclopedia natural"
+    },
+    {
+      "subject": "sucesión",
+      "predicate": "es",
+      "object": "irregular"
+    },
+    {
+      "subject": "río",
+      "predicate": "corre por",
+      "object": "memoria"
+    },
+    {
+      "subject": "olvido",
+      "predicate": "es de",
+      "object": "filiación"
+    },
+    {
+      "subject": "retroceso",
+      "predicate": "es",
+      "object": "abismal"
+    },
+    {
+      "subject": "plática",
+      "predicate": "es",
+      "object": "charla"
+    },
+    {
+      "subject": "nombre",
+      "predicate": "es",
+      "object": "propio"
+    },
+    {
+      "subject": "cosmos",
+      "predicate": "tiene interior",
+      "object": "regulado"
+    },
+    {
+      "subject": "extraser",
+      "predicate": "implica",
+      "object": "enunciación imposible"
+    },
+    {
+      "subject": "declaración",
+      "predicate": "es",
+      "object": "enunciado"
+    },
+    {
+      "subject": "dimensión",
+      "predicate": "es",
+      "object": "faceta"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "es mencionado junto con",
+      "object": "Joyce"
+    },
+    {
+      "subject": "Bergson",
+      "predicate": "es asociado con",
+      "object": "memoria"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "tiene",
+      "object": "dientes"
+    },
+    {
+      "subject": "risa",
+      "predicate": "no ríe porque escucha",
+      "object": "disgregación"
+    },
+    {
+      "subject": "analogía",
+      "predicate": "es exacta en lo",
+      "object": "no analógico"
+    },
+    {
+      "subject": "Husserl",
+      "predicate": "es asociado con",
+      "object": "esencias"
+    },
+    {
+      "subject": "debate",
+      "predicate": "es",
+      "object": "discusión"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "es",
+      "object": "caballuno"
+    },
+    {
+      "subject": "Plinio",
+      "predicate": "es autor de",
+      "object": "La enciclopedia natural"
+    },
+    {
+      "subject": "Juan García Ponce",
+      "predicate": "es autor de",
+      "object": "La errancia sin fin: Musil, Borges, Klossowski"
+    },
+    {
+      "subject": "negación",
+      "predicate": "es opuesta a",
+      "object": "afirmación"
+    },
+    {
+      "subject": "tradición literaria",
+      "predicate": "tiene",
+      "object": "lugares fijos"
+    },
+    {
+      "subject": "asunto",
+      "predicate": "es",
+      "object": "cuestión"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "no literaria"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "rompe la toma de",
+      "object": "espacios"
+    },
+    {
+      "subject": "diferencia",
+      "predicate": "se oye en",
+      "object": "transmisiones"
+    },
+    {
+      "subject": "El Zahir",
+      "predicate": "es",
+      "object": "heterogéneo"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es",
+      "object": "extravernacular"
+    },
+    {
+      "subject": "emperador de Lilliput",
+      "predicate": "discernía el movimiento del",
+      "object": "minutero"
+    },
+    {
+      "subject": "manos",
+      "predicate": "sorprenden en",
+      "object": "espejo"
+    },
+    {
+      "subject": "cosmos",
+      "predicate": "tiene irrupción de",
+      "object": "caos"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "caballuna"
+    },
+    {
+      "subject": "avance",
+      "predicate": "no va hacia",
+      "object": "adelante"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "es de",
+      "object": "Plinio"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "es de",
+      "object": "enunciación"
+    },
+    {
+      "subject": "repetición",
+      "predicate": "es",
+      "object": "periódica"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "cruza hacia",
+      "object": "Banda Oriental"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "sale del",
+      "object": "paradigma"
+    },
+    {
+      "subject": "componente",
+      "predicate": "es",
+      "object": "elemento"
+    },
+    {
+      "subject": "idea fija",
+      "predicate": "se repite",
+      "object": "siempre"
+    },
+    {
+      "subject": "adjetivo",
+      "predicate": "no es",
+      "object": "nombre"
+    },
+    {
+      "subject": "noche",
+      "predicate": "es cuando se acuesta",
+      "object": "cuerpo"
+    },
+    {
+      "subject": "ropero",
+      "predicate": "contiene",
+      "object": "pastillas de menta"
+    },
+    {
+      "subject": "verano",
+      "predicate": "es",
+      "object": "algunos"
+    },
+    {
+      "subject": "respuesta",
+      "predicate": "es",
+      "object": "pregunta"
+    },
+    {
+      "subject": "pastillas de menta",
+      "predicate": "son masticadas",
+      "object": "por hombre"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "es",
+      "object": "viejísimo y nuevo"
+    },
+    {
+      "subject": "Alejandro",
+      "predicate": "es",
+      "object": "niño"
+    },
+    {
+      "subject": "Beatriz Viterbo",
+      "predicate": "es",
+      "object": "mujer comenzada a olvidar"
+    },
+    {
+      "subject": "diálogo",
+      "predicate": "incluye",
+      "object": "respuesta"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "hace irrumpir caos en",
+      "object": "biblioteca"
+    },
+    {
+      "subject": "relato",
+      "predicate": "es",
+      "object": "La Mujer parecida a mí"
+    },
+    {
+      "subject": "tópico",
+      "predicate": "es",
+      "object": "tema"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "es autor de",
+      "object": "Los tiempos de Clemente Colling"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es",
+      "object": "sencillo"
+    },
+    {
+      "subject": "carácter",
+      "predicate": "es",
+      "object": "naturaleza"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "es devorador",
+      "object": "gran"
+    },
+    {
+      "subject": "pronombre",
+      "predicate": "es",
+      "object": "explícito"
+    },
+    {
+      "subject": "latín",
+      "predicate": "es desconocido por",
+      "object": "Funes"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "es autor de",
+      "object": "La Mujer parecida a mí"
+    },
+    {
+      "subject": "maestra",
+      "predicate": "corrige a",
+      "object": "Alejandro"
+    },
+    {
+      "subject": "sección",
+      "predicate": "es parte de",
+      "object": "capítulo"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "viene al",
+      "object": "presente"
+    },
+    {
+      "subject": "método",
+      "predicate": "es",
+      "object": "aproximación"
+    },
+    {
+      "subject": "ente",
+      "predicate": "es",
+      "object": "ser"
+    },
+    {
+      "subject": "obra",
+      "predicate": "es",
+      "object": "no literaria"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "se enlaza a",
+      "object": "presente"
+    },
+    {
+      "subject": "problema",
+      "predicate": "es",
+      "object": "conflicto"
+    },
+    {
+      "subject": "maestra",
+      "predicate": "se parece a",
+      "object": "caballo"
+    },
+    {
+      "subject": "Freud",
+      "predicate": "es asociado con",
+      "object": "Block Maravilloso"
+    },
+    {
+      "subject": "Luis Thonis",
+      "predicate": "es autor de",
+      "object": "La risa del tiempo"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "acaece por imposibilidad de seguir",
+      "object": "enunciación imposible"
+    },
+    {
+      "subject": "El Zahir",
+      "predicate": "es",
+      "object": "objeto conjetural"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es",
+      "object": "castellano"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "discernía",
+      "object": "caries"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "hace irrumpir",
+      "object": "caos"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "hay otro tipo de",
+      "object": "sujeto"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "se fragmenta",
+      "object": "en ausencia de norma"
+    },
+    {
+      "subject": "ingrediente",
+      "predicate": "es",
+      "object": "componente"
+    },
+    {
+      "subject": "gramática",
+      "predicate": "tiene",
+      "object": "personas"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "lleva en valija",
+      "object": "libros"
+    },
+    {
+      "subject": "Gilbert Ryle",
+      "predicate": "dice sobre",
+      "object": "tortuga"
+    },
+    {
+      "subject": "narrador",
+      "predicate": "es de",
+      "object": "Borges"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "es",
+      "object": "individuo"
+    },
+    {
+      "subject": "Valéry",
+      "predicate": "era molestado por",
+      "object": "memoria"
+    },
+    {
+      "subject": "puente de madera",
+      "predicate": "es hecho sonar por",
+      "object": "caballo"
+    },
+    {
+      "subject": "sucesión",
+      "predicate": "es",
+      "object": "sin ley"
+    },
+    {
+      "subject": "caos",
+      "predicate": "es",
+      "object": "caballeidad"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "es",
+      "object": "bergsoniana"
+    },
+    {
+      "subject": "El Aleph",
+      "predicate": "contiene",
+      "object": "zaguán"
+    },
+    {
+      "subject": "disyunción",
+      "predicate": "es",
+      "object": "falsa"
+    },
+    {
+      "subject": "aproximación",
+      "predicate": "es",
+      "object": "enfoque"
+    },
+    {
+      "subject": "factor",
+      "predicate": "es",
+      "object": "ingrediente"
+    },
+    {
+      "subject": "retroceso",
+      "predicate": "es de",
+      "object": "flecha"
+    },
+    {
+      "subject": "La Guerra de las Galias",
+      "predicate": "contiene comentarios sobre",
+      "object": "territorio"
+    },
+    {
+      "subject": "designación",
+      "predicate": "es de",
+      "object": "superstición de pertenencia"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "desprende",
+      "object": "colecciones"
+    },
+    {
+      "subject": "cosa",
+      "predicate": "es",
+      "object": "entidad"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "no es",
+      "object": "ejemplar"
+    },
+    {
+      "subject": "galpón",
+      "predicate": "es como lugar donde viene",
+      "object": "idea fija"
+    },
+    {
+      "subject": "self",
+      "predicate": "es",
+      "object": "ego"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "acuesta su",
+      "object": "cuerpo"
+    },
+    {
+      "subject": "pianista",
+      "predicate": "es",
+      "object": "Felisberto"
+    },
+    {
+      "subject": "duración",
+      "predicate": "es disímil a",
+      "object": "tiempo"
+    },
+    {
+      "subject": "manos",
+      "predicate": "están",
+      "object": "contrapunteadas"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "es",
+      "object": "argumentada"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "es",
+      "object": "dimensión"
+    },
+    {
+      "subject": "procedimiento",
+      "predicate": "es",
+      "object": "técnica"
+    },
+    {
+      "subject": "galpón",
+      "predicate": "es de",
+      "object": "casa"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "es del",
+      "object": "enunciado"
+    },
+    {
+      "subject": "suspensión",
+      "predicate": "es de",
+      "object": "tiempo"
+    },
+    {
+      "subject": "paso",
+      "predicate": "da",
+      "object": "tortuga"
+    },
+    {
+      "subject": "antepasados",
+      "predicate": "tienen",
+      "object": "voz viva"
+    },
+    {
+      "subject": "recuerdo",
+      "predicate": "se desborda como",
+      "object": "río"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "tropieza",
+      "object": "siempre"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "discernía",
+      "object": "fatiga"
+    },
+    {
+      "subject": "tropiezo",
+      "predicate": "es del",
+      "object": "paso"
+    },
+    {
+      "subject": "tortuga",
+      "predicate": "es un ser que no puede",
+      "object": "pensar"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "es mencionado junto con",
+      "object": "Beckett"
+    },
+    {
+      "subject": "verbo",
+      "predicate": "ser",
+      "object": "no basta"
+    },
+    {
+      "subject": "idea fija",
+      "predicate": "viene por la",
+      "object": "noche"
+    },
+    {
+      "subject": "pastillas de menta",
+      "predicate": "están en",
+      "object": "ropero"
+    },
+    {
+      "subject": "Zenón",
+      "predicate": "es asociado con",
+      "object": "flecha"
+    },
+    {
+      "subject": "recuerdo",
+      "predicate": "está exento de",
+      "object": "olvido"
+    },
+    {
+      "subject": "Macedonio Fernández",
+      "predicate": "decía sobre",
+      "object": "sistemas pesimistas"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "es mencionado junto con",
+      "object": "Proust"
+    },
+    {
+      "subject": "capítulo",
+      "predicate": "es parte de",
+      "object": "libro"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "es",
+      "object": "funesta"
+    },
+    {
+      "subject": "objeto",
+      "predicate": "es",
+      "object": "cosa"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "duerme por la",
+      "object": "noche"
+    },
+    {
+      "subject": "espacio",
+      "predicate": "es",
+      "object": "formulario"
+    },
+    {
+      "subject": "identidad",
+      "predicate": "es rota por",
+      "object": "figuras"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "recoge tiempo como",
+      "object": "basura"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "es",
+      "object": "acumulada"
+    },
+    {
+      "subject": "contenido",
+      "predicate": "es",
+      "object": "materia"
+    },
+    {
+      "subject": "día",
+      "predicate": "es cuando corren",
+      "object": "recuerdos"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "es",
+      "object": "común"
+    },
+    {
+      "subject": "idea fija",
+      "predicate": "implica",
+      "object": "metamorfosis"
+    },
+    {
+      "subject": "repetición",
+      "predicate": "es de",
+      "object": "idea fija"
+    },
+    {
+      "subject": "frase",
+      "predicate": "se cierra en",
+      "object": "fragmento"
+    },
+    {
+      "subject": "recurso",
+      "predicate": "es",
+      "object": "medio"
+    },
+    {
+      "subject": "idea fija",
+      "predicate": "viene como a",
+      "object": "galpón"
+    },
+    {
+      "subject": "metonimia",
+      "predicate": "está esperando ser",
+      "object": "repetida"
+    },
+    {
+      "subject": "naturaleza",
+      "predicate": "es",
+      "object": "esencia"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es",
+      "object": "originaria"
+    },
+    {
+      "subject": "analogía",
+      "predicate": "es",
+      "object": "imperfecta"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "hizo aprendizaje de",
+      "object": "Proust"
+    },
+    {
+      "subject": "nombre",
+      "predicate": "es término",
+      "object": "neutro"
+    },
+    {
+      "subject": "risa",
+      "predicate": "tropieza en su",
+      "object": "paso"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es",
+      "object": "suspendido"
+    },
+    {
+      "subject": "sucesión",
+      "predicate": "se enlaza a",
+      "object": "presente"
+    },
+    {
+      "subject": "material",
+      "predicate": "es",
+      "object": "recurso"
+    },
+    {
+      "subject": "metamorfosis",
+      "predicate": "es en",
+      "object": "caballo"
+    },
+    {
+      "subject": "presente",
+      "predicate": "es",
+      "object": "demasiado presente"
+    },
+    {
+      "subject": "enunciación imposible",
+      "predicate": "es de",
+      "object": "extraser"
+    },
+    {
+      "subject": "puente de madera",
+      "predicate": "es",
+      "object": "gran"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "es",
+      "object": "cimarrona"
+    },
+    {
+      "subject": "texto",
+      "predicate": "diverge en",
+      "object": "repetición"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "es autor de",
+      "object": "El Aleph"
+    },
+    {
+      "subject": "enunciación imposible",
+      "predicate": "implica",
+      "object": "cuarta persona"
+    },
+    {
+      "subject": "idea fija",
+      "predicate": "es de haber sido",
+      "object": "caballo"
+    },
+    {
+      "subject": "El Aleph",
+      "predicate": "contiene",
+      "object": "todos los puntos"
+    },
+    {
+      "subject": "adjetivo",
+      "predicate": "es",
+      "object": "adjetivo"
+    },
+    {
+      "subject": "novela",
+      "predicate": "es",
+      "object": "primera"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "procede por",
+      "object": "fragmentos"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "hace sonar",
+      "object": "puente de madera"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "es",
+      "object": "vernácula"
+    },
+    {
+      "subject": "nombre",
+      "predicate": "es",
+      "object": "impropio"
+    },
+    {
+      "subject": "lector",
+      "predicate": "debe reír",
+      "object": "risa del tiempo"
+    },
+    {
+      "subject": "verano",
+      "predicate": "es cuando empezó",
+      "object": "idea"
+    },
+    {
+      "subject": "George Bataille",
+      "predicate": "dice que escribe para no volverse",
+      "object": "loco"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "implica",
+      "object": "enunciación imposible"
+    },
+    {
+      "subject": "párrafo",
+      "predicate": "es parte de",
+      "object": "sección"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "decía",
+      "object": "Eso se escribe"
+    },
+    {
+      "subject": "presente",
+      "predicate": "es",
+      "object": "pleno"
+    },
+    {
+      "subject": "personaje",
+      "predicate": "no puede",
+      "object": "escribirse"
+    },
+    {
+      "subject": "repetición",
+      "predicate": "es",
+      "object": "sin simplicidad"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "es mencionado junto con",
+      "object": "Borges"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "es",
+      "object": "viejísima y nueva"
+    },
+    {
+      "subject": "sucesión",
+      "predicate": "es en la que viene",
+      "object": "pasado simple"
+    },
+    {
+      "subject": "enunciación imposible",
+      "predicate": "complica",
+      "object": "designaciones"
+    },
+    {
+      "subject": "espacio",
+      "predicate": "es desencadenado por",
+      "object": "escritura"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "tiene",
+      "object": "eco profundo"
+    },
+    {
+      "subject": "novela",
+      "predicate": "es",
+      "object": "Los tiempos de Clemente Colling"
+    },
+    {
+      "subject": "paso",
+      "predicate": "es",
+      "object": "recomenzado"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "se fragmenta en ausencia de",
+      "object": "norma"
+    },
+    {
+      "subject": "sujeto",
+      "predicate": "es",
+      "object": "extraser"
+    },
+    {
+      "subject": "risa",
+      "predicate": "es",
+      "object": "ausente"
+    },
+    {
+      "subject": "objeto",
+      "predicate": "usurpa",
+      "object": "nombre"
+    },
+    {
+      "subject": "tomo",
+      "predicate": "es",
+      "object": "volumen"
+    },
+    {
+      "subject": "cuestión",
+      "predicate": "es",
+      "object": "problema"
+    },
+    {
+      "subject": "proposición",
+      "predicate": "es",
+      "object": "cláusula"
+    },
+    {
+      "subject": "suspensión",
+      "predicate": "es de",
+      "object": "flecha"
+    },
+    {
+      "subject": "narrador",
+      "predicate": "se separa del que",
+      "object": "escribe"
+    },
+    {
+      "subject": "James Joyce",
+      "predicate": "hace pasar por laberintos",
+      "object": "escombros"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "tiene",
+      "object": "belfo superior"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "está poblada de",
+      "object": "catástrofes"
+    },
+    {
+      "subject": "Juan García Ponce",
+      "predicate": "menciona a",
+      "object": "Klossowski"
+    },
+    {
+      "subject": "sucesión",
+      "predicate": "da paso a",
+      "object": "infinito olvido"
+    },
+    {
+      "subject": "proceso",
+      "predicate": "es",
+      "object": "procedimiento"
+    },
+    {
+      "subject": "sistema",
+      "predicate": "es",
+      "object": "mecanismo"
+    },
+    {
+      "subject": "parecido",
+      "predicate": "desencadena",
+      "object": "risa"
+    },
+    {
+      "subject": "frase",
+      "predicate": "alcanza su",
+      "object": "término"
+    },
+    {
+      "subject": "simultaneidad",
+      "predicate": "encaja en",
+      "object": "leyes de dispersión"
+    },
+    {
+      "subject": "analogía",
+      "predicate": "es exacta en lo",
+      "object": "incalculable"
+    },
+    {
+      "subject": "persona",
+      "predicate": "es",
+      "object": "self"
+    },
+    {
+      "subject": "niño",
+      "predicate": "mira",
+      "object": "dientes"
+    },
+    {
+      "subject": "Juan García Ponce",
+      "predicate": "menciona a",
+      "object": "Musil"
+    },
+    {
+      "subject": "recuerdo",
+      "predicate": "corre por",
+      "object": "memoria"
+    },
+    {
+      "subject": "medio",
+      "predicate": "es",
+      "object": "implemento"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "es como",
+      "object": "basural"
+    },
+    {
+      "subject": "diferencia",
+      "predicate": "es",
+      "object": "mínima"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "echa a andar en",
+      "object": "tiempo"
+    },
+    {
+      "subject": "relato",
+      "predicate": "tiene",
+      "object": "comienzo"
+    },
+    {
+      "subject": "Block Maravilloso",
+      "predicate": "es una",
+      "object": "escritura"
+    },
+    {
+      "subject": "filiación",
+      "predicate": "es olvidada",
+      "object": "por escritura"
+    },
+    {
+      "subject": "enunciación imposible",
+      "predicate": "desconcierta",
+      "object": "espacio"
+    },
+    {
+      "subject": "Julio César",
+      "predicate": "es autor de",
+      "object": "La Guerra de las Galias"
+    },
+    {
+      "subject": "simultaneidad",
+      "predicate": "causa",
+      "object": "catástrofe generalizada"
+    },
+    {
+      "subject": "La Guerra de las Galias",
+      "predicate": "contiene comentarios sobre",
+      "object": "lengua"
+    },
+    {
+      "subject": "narrador",
+      "predicate": "da tiempo al",
+      "object": "tiempo"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "es",
+      "object": "local"
+    },
+    {
+      "subject": "El Zahir",
+      "predicate": "es como",
+      "object": "moneda"
+    },
+    {
+      "subject": "repetición",
+      "predicate": "genera",
+      "object": "escena"
+    },
+    {
+      "subject": "presente",
+      "predicate": "está liberado de",
+      "object": "pasado"
+    },
+    {
+      "subject": "El Aleph",
+      "predicate": "contiene rostro de",
+      "object": "Beatriz Viterbo"
+    },
+    {
+      "subject": "frase",
+      "predicate": "regresa a",
+      "object": "enunciación imposible"
+    },
+    {
+      "subject": "olvido",
+      "predicate": "es de",
+      "object": "antepasados"
+    },
+    {
+      "subject": "parecido",
+      "predicate": "es del",
+      "object": "caballo"
+    },
+    {
+      "subject": "Felisberto Hernández",
+      "predicate": "es",
+      "object": "pianista"
+    },
+    {
+      "subject": "Clemente Colling",
+      "predicate": "es personaje de",
+      "object": "Los tiempos de Clemente Colling"
+    },
+    {
+      "subject": "volumen",
+      "predicate": "es",
+      "object": "libro"
+    },
+    {
+      "subject": "pastillas de menta",
+      "predicate": "son comidas por",
+      "object": "hombre"
+    },
+    {
+      "subject": "tradición literaria",
+      "predicate": "tiene",
+      "object": "líneas homogéneas"
+    },
+    {
+      "subject": "río",
+      "predicate": "es de",
+      "object": "país"
+    },
+    {
+      "subject": "risa",
+      "predicate": "es",
+      "object": "ficticia"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "escribe sobre",
+      "object": "olvido"
+    },
+    {
+      "subject": "pronombre",
+      "predicate": "es",
+      "object": "personal"
+    },
+    {
+      "subject": "río",
+      "predicate": "se desborda",
+      "object": "a veces"
+    },
+    {
+      "subject": "ropero",
+      "predicate": "es recordado por",
+      "object": "hombre"
+    },
+    {
+      "subject": "lector",
+      "predicate": "es",
+      "object": "plural neutro"
+    },
+    {
+      "subject": "niño",
+      "predicate": "dice sobre",
+      "object": "caballo"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "tiene",
+      "object": "risa"
+    },
+    {
+      "subject": "fragmento",
+      "predicate": "es",
+      "object": "fragmentario"
+    },
+    {
+      "subject": "parecido",
+      "predicate": "es",
+      "object": "falso"
+    },
+    {
+      "subject": "tropiezo",
+      "predicate": "es donde",
+      "object": "pasar"
+    },
+    {
+      "subject": "espacio",
+      "predicate": "es",
+      "object": "representativo"
+    },
+    {
+      "subject": "risa",
+      "predicate": "hace estallar",
+      "object": "inanidad del ser"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "remite a",
+      "object": "clase vacía"
+    },
+    {
+      "subject": "extraser",
+      "predicate": "está más acá o más allá del",
+      "object": "ser"
+    },
+    {
+      "subject": "designación",
+      "predicate": "es complicada por",
+      "object": "enunciación imposible"
+    },
+    {
+      "subject": "presente",
+      "predicate": "viene",
+      "object": "recuerdo"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "es",
+      "object": "caballuno"
+    },
+    {
+      "subject": "lengua",
+      "predicate": "es",
+      "object": "intraducible"
+    },
+    {
+      "subject": "narrador",
+      "predicate": "es de",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "futuro",
+      "predicate": "es mencionado en relación con",
+      "object": "protensiones"
+    },
+    {
+      "subject": "conjunción",
+      "predicate": "se produce",
+      "object": "entonces"
+    },
+    {
+      "subject": "enfoque",
+      "predicate": "es",
+      "object": "punto de vista"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "notaba progresos de",
+      "object": "muerte"
+    },
+    {
+      "subject": "metonimia",
+      "predicate": "no es",
+      "object": "caballo"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "es",
+      "object": "viejo"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "procede",
+      "object": "uno por uno"
+    },
+    {
+      "subject": "parecido",
+      "predicate": "es",
+      "object": "tropiezo"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "dice de ausencia de",
+      "object": "obra"
+    },
+    {
+      "subject": "filiación",
+      "predicate": "tiene",
+      "object": "líneas de transmisión"
+    },
+    {
+      "subject": "monólogo",
+      "predicate": "es opuesto a",
+      "object": "diálogo"
+    },
+    {
+      "subject": "esencia",
+      "predicate": "es",
+      "object": "sustancia"
+    },
+    {
+      "subject": "tema",
+      "predicate": "es",
+      "object": "asunto"
+    },
+    {
+      "subject": "risa",
+      "predicate": "es del",
+      "object": "tiempo"
+    },
+    {
+      "subject": "sí mismo",
+      "predicate": "es",
+      "object": "yo"
+    },
+    {
+      "subject": "Bergson",
+      "predicate": "es asociado con",
+      "object": "duración"
+    },
+    {
+      "subject": "duración",
+      "predicate": "fulgura en",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "es recordado por",
+      "object": "hombre"
+    },
+    {
+      "subject": "controversia",
+      "predicate": "es",
+      "object": "polémica"
+    },
+    {
+      "subject": "aparato",
+      "predicate": "es",
+      "object": "sistema"
+    },
+    {
+      "subject": "implemento",
+      "predicate": "es",
+      "object": "utensilio"
+    },
+    {
+      "subject": "enunciado",
+      "predicate": "es",
+      "object": "proposición"
+    },
+    {
+      "subject": "fragmento",
+      "predicate": "procede por",
+      "object": "escritura"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "es",
+      "object": "viejísimo y nuevo"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es de",
+      "object": "Felisberto Hernández"
+    },
+    {
+      "subject": "zaguán",
+      "predicate": "es de la casa de",
+      "object": "Fray Bentos"
+    },
+    {
+      "subject": "pasado",
+      "predicate": "enmascara",
+      "object": "presente"
+    },
+    {
+      "subject": "caos",
+      "predicate": "irrumpe en",
+      "object": "biblioteca"
+    },
+    {
+      "subject": "pregunta",
+      "predicate": "requiere",
+      "object": "respuesta"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "tiene movimiento",
+      "object": "interrumpido"
+    },
+    {
+      "subject": "identidad",
+      "predicate": "es",
+      "object": "individualidad"
+    },
+    {
+      "subject": "paso",
+      "predicate": "da",
+      "object": "caballo"
+    },
+    {
+      "subject": "avance",
+      "predicate": "no hay en",
+      "object": "enunciación imposible"
+    },
+    {
+      "subject": "tortuga",
+      "predicate": "no puede",
+      "object": "pensar"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "recuerda haber sido",
+      "object": "hombre"
+    },
+    {
+      "subject": "objeto",
+      "predicate": "es",
+      "object": "conjetural"
+    },
+    {
+      "subject": "nombre",
+      "predicate": "es",
+      "object": "común"
+    },
+    {
+      "subject": "tiempo",
+      "predicate": "se suspende",
+      "object": "en risa"
+    },
+    {
+      "subject": "río",
+      "predicate": "desborda",
+      "object": "goce"
+    },
+    {
+      "subject": "obra",
+      "predicate": "dice de ausencia de",
+      "object": "obra"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "no deja de implicar",
+      "object": "deseo"
+    },
+    {
+      "subject": "flecha",
+      "predicate": "está en retroceso",
+      "object": "abismal"
+    },
+    {
+      "subject": "memoria",
+      "predicate": "es de tipo",
+      "object": "bergsoniana"
+    },
+    {
+      "subject": "retroceso",
+      "predicate": "no va hacia",
+      "object": "atrás"
+    },
+    {
+      "subject": "día",
+      "predicate": "se alterna con",
+      "object": "noche"
+    },
+    {
+      "subject": "charla",
+      "predicate": "es",
+      "object": "conversación"
+    },
+    {
+      "subject": "caballo",
+      "predicate": "anda su",
+      "object": "recuerdo"
+    },
+    {
+      "subject": "extraser",
+      "predicate": "es",
+      "object": "caballo"
+    },
+    {
+      "subject": "suspensión",
+      "predicate": "es parecida a",
+      "object": "risa"
+    },
+    {
+      "subject": "polémica",
+      "predicate": "es",
+      "object": "debate"
+    },
+    {
+      "subject": "biblioteca",
+      "predicate": "tiene irrupción de",
+      "object": "caos"
+    },
+    {
+      "subject": "Funes",
+      "predicate": "es",
+      "object": "memorioso"
+    },
+    {
+      "subject": "antepasados",
+      "predicate": "son de",
+      "object": "tradición"
+    },
+    {
+      "subject": "conflicto",
+      "predicate": "es",
+      "object": "disputa"
+    },
+    {
+      "subject": "duración",
+      "predicate": "es",
+      "object": "flujo"
+    },
+    {
+      "subject": "recuerdo",
+      "predicate": "viene con facilidad al",
+      "object": "presente"
+    },
+    {
+      "subject": "olvido",
+      "predicate": "se entrelaza con",
+      "object": "recuerdo"
+    }
+  ],
+  "stats": {
+    "num_entities": 938,
+    "num_edge_types": 209,
+    "num_relations": 467
+  }
+}

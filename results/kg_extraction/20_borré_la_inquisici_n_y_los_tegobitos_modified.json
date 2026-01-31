@@ -1,0 +1,375 @@
+{
+  "source_file": "20_Omar Borré_La inquisición y los Tegobitos.txt",
+  "text_id": "20_borré_la_inquisici_n_y_los_tegobitos",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:54.555848",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 5017,
+  "entities": [
+    "mesa",
+    "faz de la tierra",
+    "sombrero",
+    "cielo",
+    "individuo",
+    "infierno",
+    "horóscopos",
+    "huevo",
+    "italiano",
+    "pies",
+    "viejito Vienés",
+    "telescopio",
+    "España",
+    "capuchas",
+    "La inquisición",
+    "caballo",
+    "saco",
+    "españoles",
+    "mundo",
+    "matto grosso",
+    "papiros",
+    "matorrales",
+    "sueño",
+    "inquisidores",
+    "reina",
+    "biblia",
+    "Omar Borré",
+    "tierra",
+    "América",
+    "tipo",
+    "cabeza",
+    "antepasado",
+    "corazonada",
+    "libro de los Jueces",
+    "sabios",
+    "sol",
+    "iglesia",
+    "ojos",
+    "método",
+    "solapa",
+    "pregunta",
+    "plumas de ganso",
+    "porvenir",
+    "familia",
+    "machacador de huevos",
+    "alma",
+    "Tegobitos",
+    "Salamanca",
+    "moros",
+    "astros",
+    "Dios",
+    "monjes",
+    "gente",
+    "órgano de los sentidos",
+    "manzanas",
+    "señor",
+    "mar",
+    "viejo mundo",
+    "judío",
+    "respuesta",
+    "pueblito",
+    "capas"
+  ],
+  "edges": [
+    "contiene",
+    "cabalgaba por",
+    "vivía en",
+    "no se caía a",
+    "usaban",
+    "se fue al",
+    "perseguía a",
+    "creía que todo es",
+    "tenía",
+    "acusaban de leer",
+    "se abre como grietas de",
+    "estaba compuesta por",
+    "era pariente de",
+    "no creía en",
+    "desapareció de",
+    "decía que nada se pierde",
+    "acusaban de enjuiciar",
+    "gira alrededor del",
+    "fue interceptado por",
+    "no hizo reverencia a",
+    "corrió por",
+    "caían en",
+    "persiguió a",
+    "confundía moros con",
+    "hablaba usando",
+    "se vestían de",
+    "contenían",
+    "se basaban en",
+    "montaba",
+    "preguntaron sobre",
+    "incendió a",
+    "es autor de",
+    "usaba",
+    "apoyaba a",
+    "inventó",
+    "pensaban que el mundo estaba sobre",
+    "machacaba",
+    "vendió",
+    "dijo que La inquisición estaba en",
+    "pertenecía a",
+    "insultaba en",
+    "engaña a través de",
+    "estaba en",
+    "miraba"
+  ],
+  "relations": [
+    {
+      "subject": "La inquisición",
+      "predicate": "incendió a",
+      "object": "antepasado"
+    },
+    {
+      "subject": "señor",
+      "predicate": "vivía en",
+      "object": "pueblito"
+    },
+    {
+      "subject": "machacador de huevos",
+      "predicate": "machacaba",
+      "object": "huevo"
+    },
+    {
+      "subject": "reina",
+      "predicate": "confundía moros con",
+      "object": "matto grosso"
+    },
+    {
+      "subject": "individuo",
+      "predicate": "creía que todo es",
+      "object": "relativo"
+    },
+    {
+      "subject": "tierra",
+      "predicate": "gira alrededor del",
+      "object": "sol"
+    },
+    {
+      "subject": "reina",
+      "predicate": "cabalgaba por",
+      "object": "España"
+    },
+    {
+      "subject": "sueño",
+      "predicate": "engaña a través de",
+      "object": "ojos"
+    },
+    {
+      "subject": "sueño",
+      "predicate": "se abre como grietas de",
+      "object": "infierno"
+    },
+    {
+      "subject": "machacador de huevos",
+      "predicate": "insultaba en",
+      "object": "italiano"
+    },
+    {
+      "subject": "La inquisición",
+      "predicate": "desapareció de",
+      "object": "faz de la tierra"
+    },
+    {
+      "subject": "monjes",
+      "predicate": "usaban",
+      "object": "capas"
+    },
+    {
+      "subject": "Omar Borré",
+      "predicate": "es autor de",
+      "object": "La inquisición y los Tegobitos"
+    },
+    {
+      "subject": "manzanas",
+      "predicate": "caían en",
+      "object": "cabeza"
+    },
+    {
+      "subject": "señor",
+      "predicate": "vendió",
+      "object": "telescopio"
+    },
+    {
+      "subject": "machacador de huevos",
+      "predicate": "usaba",
+      "object": "sombrero"
+    },
+    {
+      "subject": "pregunta",
+      "predicate": "contiene",
+      "object": "respuesta"
+    },
+    {
+      "subject": "antepasado",
+      "predicate": "fue interceptado por",
+      "object": "La inquisición"
+    },
+    {
+      "subject": "inquisidores",
+      "predicate": "acusaban de leer",
+      "object": "biblia"
+    },
+    {
+      "subject": "machacador de huevos",
+      "predicate": "se fue al",
+      "object": "mar"
+    },
+    {
+      "subject": "La inquisición",
+      "predicate": "estaba compuesta por",
+      "object": "monjes"
+    },
+    {
+      "subject": "Tegobitos",
+      "predicate": "corrió por",
+      "object": "viejo mundo"
+    },
+    {
+      "subject": "judío",
+      "predicate": "tenía",
+      "object": "familia"
+    },
+    {
+      "subject": "astros",
+      "predicate": "contenían",
+      "object": "porvenir"
+    },
+    {
+      "subject": "viejito Vienés",
+      "predicate": "inventó",
+      "object": "método"
+    },
+    {
+      "subject": "moros",
+      "predicate": "se vestían de",
+      "object": "españoles"
+    },
+    {
+      "subject": "señor",
+      "predicate": "era pariente de",
+      "object": "Omar Borré"
+    },
+    {
+      "subject": "gente",
+      "predicate": "hablaba usando",
+      "object": "método"
+    },
+    {
+      "subject": "alma",
+      "predicate": "no se caía a",
+      "object": "pies"
+    },
+    {
+      "subject": "pueblito",
+      "predicate": "estaba en",
+      "object": "Salamanca"
+    },
+    {
+      "subject": "monjes",
+      "predicate": "preguntaron sobre",
+      "object": "mundo"
+    },
+    {
+      "subject": "mundo",
+      "predicate": "gira alrededor del",
+      "object": "sol"
+    },
+    {
+      "subject": "gente",
+      "predicate": "inventó",
+      "object": "horóscopos"
+    },
+    {
+      "subject": "gente",
+      "predicate": "no creía en",
+      "object": "América"
+    },
+    {
+      "subject": "inquisidores",
+      "predicate": "acusaban de enjuiciar",
+      "object": "libro de los Jueces"
+    },
+    {
+      "subject": "reina",
+      "predicate": "montaba",
+      "object": "caballo"
+    },
+    {
+      "subject": "viejito Vienés",
+      "predicate": "dijo que La inquisición estaba en",
+      "object": "solapa"
+    },
+    {
+      "subject": "solapa",
+      "predicate": "pertenecía a",
+      "object": "saco"
+    },
+    {
+      "subject": "reina",
+      "predicate": "confundía moros con",
+      "object": "matorrales"
+    },
+    {
+      "subject": "antepasado",
+      "predicate": "no hizo reverencia a",
+      "object": "iglesia"
+    },
+    {
+      "subject": "monjes",
+      "predicate": "usaban",
+      "object": "capuchas"
+    },
+    {
+      "subject": "horóscopos",
+      "predicate": "se basaban en",
+      "object": "astros"
+    },
+    {
+      "subject": "machacador de huevos",
+      "predicate": "tenía",
+      "object": "corazonada"
+    },
+    {
+      "subject": "tipo",
+      "predicate": "decía que nada se pierde",
+      "object": "todo se transforma"
+    },
+    {
+      "subject": "reina",
+      "predicate": "perseguía a",
+      "object": "moros"
+    },
+    {
+      "subject": "gente",
+      "predicate": "miraba",
+      "object": "cielo"
+    },
+    {
+      "subject": "sabios",
+      "predicate": "pensaban que el mundo estaba sobre",
+      "object": "mesa"
+    },
+    {
+      "subject": "reina",
+      "predicate": "apoyaba a",
+      "object": "machacador de huevos"
+    },
+    {
+      "subject": "Tegobitos",
+      "predicate": "persiguió a",
+      "object": "viejito Vienés"
+    },
+    {
+      "subject": "La inquisición",
+      "predicate": "perseguía a",
+      "object": "judío"
+    }
+  ],
+  "stats": {
+    "num_entities": 62,
+    "num_edge_types": 44,
+    "num_relations": 50
+  }
+}

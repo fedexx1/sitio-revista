@@ -1,0 +1,154 @@
+{
+  "source_file": "10_Luis Gusmán_Nota introductoria.txt",
+  "text_id": "10_gusmán_nota_introductoria",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:18.738283",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 1530,
+  "entities": [
+    "mármol",
+    "revistas literarias",
+    "muecas",
+    "traducción",
+    "busto literario",
+    "Sudamericana",
+    "lectura",
+    "oreja",
+    "prólogo",
+    "W. Gombrowicz",
+    "investigación histórica de la literatura",
+    "Luis Gusmán",
+    "E. Sábato",
+    "gesto gombrosiano",
+    "mosca",
+    "amistad",
+    "mano",
+    "edición",
+    "escritura",
+    "agradecimiento",
+    "cortesía",
+    "Ferdydurke",
+    "Editorial Argos"
+  ],
+  "edges": [
+    "recorren zona de",
+    "contiene",
+    "acompaña",
+    "disponen",
+    "es de",
+    "apareció en",
+    "puede interrumpir",
+    "fue publicado por",
+    "es una forma de",
+    "agrietan",
+    "involucra",
+    "es autor de",
+    "escribió",
+    "está hecho de",
+    "se lleva a",
+    "fue publicada por",
+    "puede dar lugar a"
+  ],
+  "relations": [
+    {
+      "subject": "busto literario",
+      "predicate": "está hecho de",
+      "object": "mármol"
+    },
+    {
+      "subject": "gesto gombrosiano",
+      "predicate": "involucra",
+      "object": "mano"
+    },
+    {
+      "subject": "mosca",
+      "predicate": "puede interrumpir",
+      "object": "lectura"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es de",
+      "object": "W. Gombrowicz"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "apareció en",
+      "object": "edición"
+    },
+    {
+      "subject": "Luis Gusmán",
+      "predicate": "es autor de",
+      "object": "prólogo"
+    },
+    {
+      "subject": "E. Sábato",
+      "predicate": "escribió",
+      "object": "prólogo"
+    },
+    {
+      "subject": "muecas",
+      "predicate": "agrietan",
+      "object": "busto literario"
+    },
+    {
+      "subject": "amistad",
+      "predicate": "puede dar lugar a",
+      "object": "lectura"
+    },
+    {
+      "subject": "prólogo",
+      "predicate": "acompaña",
+      "object": "Ferdydurke"
+    },
+    {
+      "subject": "revistas literarias",
+      "predicate": "recorren zona de",
+      "object": "investigación histórica de la literatura"
+    },
+    {
+      "subject": "edición",
+      "predicate": "contiene",
+      "object": "traducción"
+    },
+    {
+      "subject": "W. Gombrowicz",
+      "predicate": "escribió",
+      "object": "prólogo"
+    },
+    {
+      "subject": "prólogo",
+      "predicate": "es una forma de",
+      "object": "cortesía"
+    },
+    {
+      "subject": "edición",
+      "predicate": "fue publicada por",
+      "object": "Sudamericana"
+    },
+    {
+      "subject": "agradecimiento",
+      "predicate": "puede dar lugar a",
+      "object": "lectura"
+    },
+    {
+      "subject": "muecas",
+      "predicate": "disponen",
+      "object": "escritura"
+    },
+    {
+      "subject": "mano",
+      "predicate": "se lleva a",
+      "object": "oreja"
+    },
+    {
+      "subject": "Ferdydurke",
+      "predicate": "fue publicado por",
+      "object": "Editorial Argos"
+    }
+  ],
+  "stats": {
+    "num_entities": 23,
+    "num_edge_types": 17,
+    "num_relations": 19
+  }
+}

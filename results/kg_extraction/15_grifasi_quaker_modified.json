@@ -1,0 +1,404 @@
+{
+  "source_file": "15_Héctor Grifasi_Quaker.txt",
+  "text_id": "15_grifasi_quaker",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:48.094790",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 19786,
+  "entities": [
+    "mesa",
+    "Quaker",
+    "bandoneón",
+    "madre",
+    "oficina",
+    "tíos",
+    "sifón",
+    "patio",
+    "diablo",
+    "botellas",
+    "amigo",
+    "Quácker",
+    "Tita Merello",
+    "cocina",
+    "gitana",
+    "San Pablo",
+    "patrón",
+    "plato",
+    "baño",
+    "ajedrez",
+    "lámpara",
+    "príncipe",
+    "canilla",
+    "Perito Moreno",
+    "Perito Mercantil",
+    "bañadera",
+    "sangre",
+    "maceta",
+    "hombros",
+    "cabeza",
+    "Héctor Grifasi",
+    "cuchillo",
+    "Rosedal",
+    "cartas",
+    "Clarín",
+    "hombres",
+    "Constructora",
+    "agua",
+    "padre",
+    "orquesta típica",
+    "auto",
+    "San Pedro",
+    "familia",
+    "frazada",
+    "puerta",
+    "licor",
+    "linyera",
+    "Margarita",
+    "Dios",
+    "tango",
+    "destino",
+    "pie",
+    "Correo",
+    "almohadones",
+    "Subterráneo",
+    "hule",
+    "sobretodo",
+    "exilio",
+    "Empresa"
+  ],
+  "edges": [
+    "parece",
+    "es",
+    "contiene",
+    "se celebra con",
+    "bebe",
+    "aguarda",
+    "no se sostiene en",
+    "ofreció trabajo en",
+    "recibía",
+    "es castigo de",
+    "sangraba",
+    "es esposo de",
+    "transcurría en",
+    "tenía",
+    "trabajaba en",
+    "aparece en",
+    "juega",
+    "tiene",
+    "ordenó pintar",
+    "da",
+    "golpeaba",
+    "contrató",
+    "cerró",
+    "recibe",
+    "se fundió",
+    "se cortó",
+    "hará daño a",
+    "volcó",
+    "arroja",
+    "rompió",
+    "es autor de",
+    "pertenece a",
+    "sufren",
+    "es como",
+    "estrenó",
+    "tocaba",
+    "predice",
+    "fue al",
+    "buscó",
+    "cayó cerca de",
+    "se instala sobre"
+  ],
+  "relations": [
+    {
+      "subject": "protagonista",
+      "predicate": "es",
+      "object": "Perito Mercantil"
+    },
+    {
+      "subject": "padre",
+      "predicate": "trabajaba en",
+      "object": "Subterráneo"
+    },
+    {
+      "subject": "Héctor Grifasi",
+      "predicate": "es autor de",
+      "object": "Quaker"
+    },
+    {
+      "subject": "padre",
+      "predicate": "es esposo de",
+      "object": "madre"
+    },
+    {
+      "subject": "príncipe",
+      "predicate": "tiene",
+      "object": "cabeza"
+    },
+    {
+      "subject": "mesa",
+      "predicate": "tenía",
+      "object": "plato"
+    },
+    {
+      "subject": "canilla",
+      "predicate": "pertenece a",
+      "object": "bañadera"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "juega",
+      "object": "ajedrez"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "es",
+      "object": "linyera"
+    },
+    {
+      "subject": "gitana",
+      "predicate": "predice",
+      "object": "destino"
+    },
+    {
+      "subject": "amigo",
+      "predicate": "ofreció trabajo en",
+      "object": "Empresa"
+    },
+    {
+      "subject": "diablo",
+      "predicate": "tiene",
+      "object": "astucia"
+    },
+    {
+      "subject": "Constructora",
+      "predicate": "se fundió",
+      "object": "empresa"
+    },
+    {
+      "subject": "padre",
+      "predicate": "tocaba",
+      "object": "bandoneón"
+    },
+    {
+      "subject": "castigo",
+      "predicate": "es",
+      "object": "exilio"
+    },
+    {
+      "subject": "lámpara",
+      "predicate": "da",
+      "object": "luz"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "volcó",
+      "object": "Quácker"
+    },
+    {
+      "subject": "trabajo",
+      "predicate": "es castigo de",
+      "object": "Dios"
+    },
+    {
+      "subject": "Tita Merello",
+      "predicate": "estrenó",
+      "object": "tango"
+    },
+    {
+      "subject": "patrón",
+      "predicate": "contrató",
+      "object": "personal"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "rompió",
+      "object": "plato"
+    },
+    {
+      "subject": "familia",
+      "predicate": "recibía",
+      "object": "sobretodo"
+    },
+    {
+      "subject": "cabeza",
+      "predicate": "no se sostiene en",
+      "object": "hombros"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "sufren",
+      "object": "exilio"
+    },
+    {
+      "subject": "Margarita",
+      "predicate": "aparece en",
+      "object": "Rosedal"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "es",
+      "object": "diablo"
+    },
+    {
+      "subject": "patrón",
+      "predicate": "ordenó pintar",
+      "object": "oficina"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "parece",
+      "object": "príncipe"
+    },
+    {
+      "subject": "familia",
+      "predicate": "recibía",
+      "object": "frazada"
+    },
+    {
+      "subject": "padre",
+      "predicate": "buscó",
+      "object": "cuchillo"
+    },
+    {
+      "subject": "patrón",
+      "predicate": "es",
+      "object": "amigo"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "hará daño a",
+      "object": "protagonista"
+    },
+    {
+      "subject": "San Pedro",
+      "predicate": "se celebra con",
+      "object": "San Pablo"
+    },
+    {
+      "subject": "mesa",
+      "predicate": "tenía",
+      "object": "botellas"
+    },
+    {
+      "subject": "pelea",
+      "predicate": "transcurría en",
+      "object": "patio"
+    },
+    {
+      "subject": "hombres",
+      "predicate": "aguarda",
+      "object": "destino"
+    },
+    {
+      "subject": "madre",
+      "predicate": "pertenece a",
+      "object": "familia"
+    },
+    {
+      "subject": "padre",
+      "predicate": "golpeaba",
+      "object": "mesa"
+    },
+    {
+      "subject": "padre",
+      "predicate": "fue al",
+      "object": "baño"
+    },
+    {
+      "subject": "Correo",
+      "predicate": "recibe",
+      "object": "cartas"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "bebe",
+      "object": "licor"
+    },
+    {
+      "subject": "bañadera",
+      "predicate": "arroja",
+      "object": "agua"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "cerró",
+      "object": "puerta"
+    },
+    {
+      "subject": "familia",
+      "predicate": "tenía",
+      "object": "auto"
+    },
+    {
+      "subject": "mesa",
+      "predicate": "tenía",
+      "object": "sifón"
+    },
+    {
+      "subject": "Perito Mercantil",
+      "predicate": "es como",
+      "object": "Perito Moreno"
+    },
+    {
+      "subject": "sangre",
+      "predicate": "cayó cerca de",
+      "object": "maceta"
+    },
+    {
+      "subject": "padre",
+      "predicate": "se cortó",
+      "object": "pie"
+    },
+    {
+      "subject": "príncipe",
+      "predicate": "tiene",
+      "object": "destino"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "se instala sobre",
+      "object": "almohadones"
+    },
+    {
+      "subject": "Clarín",
+      "predicate": "contiene",
+      "object": "clasificados"
+    },
+    {
+      "subject": "padre",
+      "predicate": "tenía",
+      "object": "orquesta típica"
+    },
+    {
+      "subject": "pie",
+      "predicate": "sangraba",
+      "object": "sangre"
+    },
+    {
+      "subject": "tíos",
+      "predicate": "pertenece a",
+      "object": "familia"
+    },
+    {
+      "subject": "padre",
+      "predicate": "pertenece a",
+      "object": "familia"
+    },
+    {
+      "subject": "mesa",
+      "predicate": "tenía",
+      "object": "hule"
+    },
+    {
+      "subject": "Margarita",
+      "predicate": "es",
+      "object": "gitana"
+    }
+  ],
+  "stats": {
+    "num_entities": 59,
+    "num_edge_types": 41,
+    "num_relations": 57
+  }
+}

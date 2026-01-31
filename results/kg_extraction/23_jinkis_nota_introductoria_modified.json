@@ -1,0 +1,325 @@
+{
+  "source_file": "23_Jorge Jinkis_Nota introductoria.txt",
+  "text_id": "23_jinkis_nota_introductoria",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:58.441551",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 3709,
+  "entities": [
+    "Perú",
+    "Max Ernst",
+    "submarino",
+    "Portugal",
+    "campo de concentración",
+    "documento",
+    "teléfono mudo",
+    "Dama",
+    "confusión de lenguas",
+    "colección L'Age d'Or",
+    "Benjamin Péret",
+    "francés",
+    "Madrid",
+    "Jorge Jinkis",
+    "México",
+    "España",
+    "Corte",
+    "Editions de la Revue Fontaine",
+    "Lisboa",
+    "enfermedad de Madrid",
+    "enfermera",
+    "Santander",
+    "hermetista",
+    "texto",
+    "París",
+    "enfermera alemana nazi",
+    "África",
+    "revista Las Moradas",
+    "doctor Mabille",
+    "Embajada Británica",
+    "guerra",
+    "Leonora Carrington",
+    "Jeanne Mégnen",
+    "Lima",
+    "intestino",
+    "compañía Imperial Chemicals",
+    "psiquiatra",
+    "disentería",
+    "Francia",
+    "César Moro",
+    "surrealistas",
+    "literatura",
+    "Abajo",
+    "ocultista",
+    "Renato Leduc",
+    "poeta",
+    "pueblo hipnotizado de Madrid",
+    "experiencia",
+    "hospital para enfermos mentales",
+    "Consulado Mexicano",
+    "visado",
+    "Pierre Mabille",
+    "guardiana alemana",
+    "Inglaterra"
+  ],
+  "edges": [
+    "arrived in",
+    "spoke through",
+    "was to take to",
+    "traveled to",
+    "provided",
+    "escaped in",
+    "was requested by",
+    "accompanied by",
+    "conceived",
+    "published in",
+    "translated",
+    "would include notes by",
+    "allowed travel to",
+    "collected",
+    "was interned in",
+    "heard in",
+    "was sent to",
+    "affected",
+    "surrounded",
+    "helped",
+    "caused internment of",
+    "passed through",
+    "was to leave",
+    "arranged for",
+    "became",
+    "came from",
+    "was published by",
+    "is author of",
+    "was written in",
+    "was part of",
+    "married",
+    "is located in"
+  ],
+  "relations": [
+    {
+      "subject": "Abajo",
+      "predicate": "was written in",
+      "object": "México"
+    },
+    {
+      "subject": "documento",
+      "predicate": "would include notes by",
+      "object": "hermetista"
+    },
+    {
+      "subject": "Pierre Mabille",
+      "predicate": "conceived",
+      "object": "documento"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "passed through",
+      "object": "Madrid"
+    },
+    {
+      "subject": "visado",
+      "predicate": "allowed travel to",
+      "object": "México"
+    },
+    {
+      "subject": "compañía Imperial Chemicals",
+      "predicate": "arranged for",
+      "object": "guardiana alemana"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "arrived in",
+      "object": "París"
+    },
+    {
+      "subject": "enfermera",
+      "predicate": "was to take to",
+      "object": "África"
+    },
+    {
+      "subject": "enfermedad de Madrid",
+      "predicate": "affected",
+      "object": "intestino"
+    },
+    {
+      "subject": "Jorge Jinkis",
+      "predicate": "is author of",
+      "object": "texto"
+    },
+    {
+      "subject": "Max Ernst",
+      "predicate": "was interned in",
+      "object": "campo de concentración"
+    },
+    {
+      "subject": "Jeanne Mégnen",
+      "predicate": "helped",
+      "object": "Leonora Carrington"
+    },
+    {
+      "subject": "Embajada Británica",
+      "predicate": "is located in",
+      "object": "Francia"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "came from",
+      "object": "Inglaterra"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "was sent to",
+      "object": "hospital para enfermos mentales"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "escaped in",
+      "object": "Lisboa"
+    },
+    {
+      "subject": "Jeanne Mégnen",
+      "predicate": "collected",
+      "object": "texto"
+    },
+    {
+      "subject": "texto",
+      "predicate": "became",
+      "object": "literatura"
+    },
+    {
+      "subject": "documento",
+      "predicate": "would include notes by",
+      "object": "ocultista"
+    },
+    {
+      "subject": "pueblo hipnotizado de Madrid",
+      "predicate": "spoke through",
+      "object": "teléfono mudo"
+    },
+    {
+      "subject": "César Moro",
+      "predicate": "translated",
+      "object": "texto"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "heard in",
+      "object": "teléfono mudo"
+    },
+    {
+      "subject": "enfermera alemana nazi",
+      "predicate": "accompanied by",
+      "object": "Leonora Carrington"
+    },
+    {
+      "subject": "colección L'Age d'Or",
+      "predicate": "was published by",
+      "object": "Editions de la Revue Fontaine"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "accompanied by",
+      "object": "Max Ernst"
+    },
+    {
+      "subject": "guardiana alemana",
+      "predicate": "was to leave",
+      "object": "Portugal"
+    },
+    {
+      "subject": "documento",
+      "predicate": "would include notes by",
+      "object": "poeta"
+    },
+    {
+      "subject": "Renato Leduc",
+      "predicate": "provided",
+      "object": "visado"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "married",
+      "object": "Renato Leduc"
+    },
+    {
+      "subject": "César Moro",
+      "predicate": "published in",
+      "object": "revista Las Moradas"
+    },
+    {
+      "subject": "texto",
+      "predicate": "was part of",
+      "object": "colección L'Age d'Or"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "escaped in",
+      "object": "Consulado Mexicano"
+    },
+    {
+      "subject": "Benjamin Péret",
+      "predicate": "conceived",
+      "object": "documento"
+    },
+    {
+      "subject": "disentería",
+      "predicate": "affected",
+      "object": "Leonora Carrington"
+    },
+    {
+      "subject": "Abajo",
+      "predicate": "was requested by",
+      "object": "doctor Mabille"
+    },
+    {
+      "subject": "guardiana alemana",
+      "predicate": "was to leave",
+      "object": "Leonora Carrington"
+    },
+    {
+      "subject": "guerra",
+      "predicate": "caused internment of",
+      "object": "Max Ernst"
+    },
+    {
+      "subject": "documento",
+      "predicate": "would include notes by",
+      "object": "psiquiatra"
+    },
+    {
+      "subject": "texto",
+      "predicate": "was published by",
+      "object": "francés"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "was sent to",
+      "object": "Santander"
+    },
+    {
+      "subject": "revista Las Moradas",
+      "predicate": "was published by",
+      "object": "Lima"
+    },
+    {
+      "subject": "revista Las Moradas",
+      "predicate": "was published by",
+      "object": "Perú"
+    },
+    {
+      "subject": "Corte",
+      "predicate": "surrounded",
+      "object": "Leonora Carrington"
+    },
+    {
+      "subject": "Leonora Carrington",
+      "predicate": "traveled to",
+      "object": "Portugal"
+    }
+  ],
+  "stats": {
+    "num_entities": 54,
+    "num_edge_types": 32,
+    "num_relations": 44
+  }
+}

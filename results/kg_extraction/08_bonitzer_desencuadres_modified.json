@@ -1,0 +1,1016 @@
+{
+  "source_file": "08_Pascal Bonitzer_Desencuadres.txt",
+  "text_id": "08_bonitzer_desencuadres",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:05:53.142470",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 15336,
+  "entities": [
+    "invisible",
+    "despedazamiento",
+    "cámara",
+    "interrogante",
+    "espacio circundante",
+    "deseo de potencia",
+    "invisibilidad parcial",
+    "escena trunca",
+    "cuartos de amantes",
+    "Une sale histoire",
+    "centrifugación",
+    "declaraciones",
+    "goce",
+    "monstruosidad",
+    "busto",
+    "Durero",
+    "espejo",
+    "vacías",
+    "derecho de mirada",
+    "montaje",
+    "enigma",
+    "parte oculta",
+    "centro",
+    "representación",
+    "posibilidades",
+    "relato",
+    "película",
+    "apariencia",
+    "solución de continuidad",
+    "temas",
+    "diacronía",
+    "lavabos",
+    "drugstores desiertos",
+    "Godard",
+    "ángulos insólitos",
+    "visible",
+    "trabajo",
+    "pulsión agresiva",
+    "Antonello da Messina",
+    "focalización",
+    "Jean Eustache",
+    "amo",
+    "marco estático",
+    "Piq/Lonsdale",
+    "penoso",
+    "actores",
+    "compartimentos de tren",
+    "contracampo",
+    "líneas",
+    "sentido de lo real",
+    "desencuadres",
+    "surrealistas",
+    "identidad",
+    "denuncia",
+    "fotografía",
+    "narrativa",
+    "hiperrealismo",
+    "evocación",
+    "lección ético-teórica",
+    "palabra",
+    "óptica geométrica euclidiana",
+    "rechazo",
+    "displacentero",
+    "mujer",
+    "utensilios de baños",
+    "acontecimientos",
+    "charco de orina",
+    "efecto cinematográfico",
+    "ojo habituado",
+    "reencuadre",
+    "educado",
+    "procedimiento",
+    "interrogación",
+    "suelo",
+    "desplazamiento",
+    "mesa de cocina",
+    "operador",
+    "marco",
+    "dominio",
+    "misterio",
+    "angustia",
+    "pintor",
+    "mirada",
+    "fading",
+    "ciegos cadavéricos",
+    "lagunas",
+    "espejos turbios",
+    "postura",
+    "carnes enloquecidas",
+    "suspenso",
+    "mejilla",
+    "sadismo",
+    "objetos",
+    "masa",
+    "meditación",
+    "visión oblicua",
+    "abrazo",
+    "apólogo",
+    "oculto",
+    "dominio cruel",
+    "figuras",
+    "duración",
+    "despedazante",
+    "seducción",
+    "lugar del amo",
+    "aspecto mortificante",
+    "sadismo aparente",
+    "máscaras",
+    "cortesano",
+    "espectáculo",
+    "nuevas disposiciones",
+    "instantánea",
+    "Truffaut",
+    "satisfacción",
+    "catástrofe no trágica",
+    "dispositivo",
+    "imagen",
+    "cine",
+    "piso",
+    "Las Meninas",
+    "Edit. de Minuit",
+    "historieta",
+    "Felipe IV",
+    "Dino Buzzati",
+    "Panofsky",
+    "humor",
+    "espacio ilimitado",
+    "Renacimiento",
+    "oblicuidad",
+    "Antonioni",
+    "pantalla",
+    "bascular",
+    "decorado",
+    "hechos",
+    "Las Palabras y las Cosas",
+    "film",
+    "excentricidad radical",
+    "ventana",
+    "transnarrativa",
+    "arte",
+    "composición",
+    "saber",
+    "realismo",
+    "irrealidad",
+    "beso",
+    "Velázquez",
+    "alegre confesión",
+    "mundo exterior",
+    "efectos de vacío",
+    "Psicosis",
+    "escena",
+    "rostro",
+    "frustración",
+    "ojos emparchados",
+    "agujero",
+    "personajes",
+    "multiplicador",
+    "esfera del Yo",
+    "generador",
+    "punto de vista",
+    "terra incognita",
+    "hábitat",
+    "pintura",
+    "Cremonini",
+    "Straub",
+    "reflejos",
+    "horror",
+    "ángulo",
+    "doble maníaco",
+    "estériles",
+    "función",
+    "San Jerónimo",
+    "encanto",
+    "presencia simbólica",
+    "Adami",
+    "exaltación equívoca",
+    "sentimiento de dignidad",
+    "sexualización",
+    "carácter enigmático",
+    "desarrollo diacrónico",
+    "neo-dominio histérico",
+    "Duras",
+    "Ralph Goings",
+    "causa",
+    "escenográfica",
+    "pecado",
+    "Cavaliers",
+    "cuadro",
+    "construcción",
+    "zonas muertas",
+    "términos deleuzianos",
+    "aparato",
+    "narración",
+    "gestos",
+    "unidad clásica perdida",
+    "gran irónico",
+    "Vertiges",
+    "Bresson",
+    "pedazo de realidad",
+    "historia",
+    "ironía",
+    "repetición",
+    "cuerpos parcelados",
+    "gag",
+    "poder",
+    "espacio",
+    "extrañeza",
+    "arbitrario",
+    "dibujos",
+    "espectador",
+    "movimiento",
+    "El cine según Hitchcock",
+    "voces",
+    "leyenda",
+    "zonas sombrías",
+    "desafío",
+    "cabellos",
+    "verdad",
+    "soberanos",
+    "imágenes",
+    "escritorio",
+    "situaciones",
+    "superficie",
+    "humorístico-masoquista",
+    "punto de fuga",
+    "ejercicio",
+    "salas de baño",
+    "amantes",
+    "encuadre",
+    "hombre medio",
+    "querellas teóricas",
+    "artista",
+    "Les parenthéses de l'eau",
+    "siniestro",
+    "inmovilidad dominante",
+    "sádico",
+    "periferia",
+    "arquitectura",
+    "divisor",
+    "autos vacíos",
+    "tela",
+    "Montaje 38",
+    "primer plano",
+    "Boufs Tués",
+    "voyeur",
+    "Monory",
+    "expresión",
+    "dirección",
+    "bordes",
+    "semi-pesadilla",
+    "distancia",
+    "tensión",
+    "obsesión",
+    "objetos triviales",
+    "insistencia",
+    "autor",
+    "Pascal Bonitzer",
+    "6x2",
+    "irónico",
+    "Bacon",
+    "desviación",
+    "Notas sobre el cinematógrafo",
+    "Eisenstein",
+    "castigo",
+    "ciencia",
+    "cinematógrafo",
+    "Posti occupati",
+    "objetividad",
+    "Reflexiones de un cineasta",
+    "Hitchcock",
+    "perspectiva",
+    "ojos",
+    "plano y plano",
+    "campos vacíos",
+    "idealidades matemáticas",
+    "rodillas",
+    "miembros truncos",
+    "Charlie mensual Mensuel",
+    "planos fijos",
+    "perversión",
+    "Michel Foucault",
+    "La Perspectiva como forma simbólica",
+    "Alex Barbier",
+    "cadavérico",
+    "viviente",
+    "trazas de video",
+    "hiancia",
+    "filo cortante",
+    "maestro",
+    "ley",
+    "cuerpos figurados"
+  ],
+  "edges": [
+    "evoca",
+    "es",
+    "produce",
+    "pertenece al",
+    "usa",
+    "constituye",
+    "fue publicado por",
+    "pone",
+    "están situados en",
+    "está ocupado por",
+    "mantiene",
+    "se someten a",
+    "genera",
+    "apoya",
+    "amplía",
+    "son",
+    "está en",
+    "sitúa",
+    "fue pintado por",
+    "no es",
+    "está sobre",
+    "es de",
+    "somete",
+    "aparece en",
+    "están en",
+    "aparecen en",
+    "va al",
+    "aparecen en obras de",
+    "hace",
+    "rozan",
+    "analizó",
+    "representa",
+    "está situado en",
+    "sistematiza",
+    "juega con",
+    "trabaja",
+    "caracterizan obras de",
+    "rechaza",
+    "es encuentro de",
+    "está contra",
+    "es arte de",
+    "es autor de",
+    "es juego de",
+    "sexualiza",
+    "inventó",
+    "son de",
+    "es triunfo de",
+    "está dirigida hacia",
+    "expresa",
+    "es usado como",
+    "habita en",
+    "mutila",
+    "escribió",
+    "hizo",
+    "pintó",
+    "es implicada por"
+  ],
+  "relations": [
+    {
+      "subject": "Cremonini",
+      "predicate": "sexualiza",
+      "object": "lavabos"
+    },
+    {
+      "subject": "mirada",
+      "predicate": "no es",
+      "object": "punto de vista"
+    },
+    {
+      "subject": "construcción",
+      "predicate": "mantiene",
+      "object": "espectador"
+    },
+    {
+      "subject": "Ralph Goings",
+      "predicate": "es",
+      "object": "hiperrealistas"
+    },
+    {
+      "subject": "cine",
+      "predicate": "inventó",
+      "object": "cuerpos parcelados"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "amplía",
+      "object": "esfera del Yo"
+    },
+    {
+      "subject": "Bacon",
+      "predicate": "pintó",
+      "object": "carnes enloquecidas"
+    },
+    {
+      "subject": "sentido de lo real",
+      "predicate": "constituye",
+      "object": "distancia"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "pintó",
+      "object": "Boufs Tués"
+    },
+    {
+      "subject": "Michel Foucault",
+      "predicate": "analizó",
+      "object": "Las Meninas"
+    },
+    {
+      "subject": "cuerpos figurados",
+      "predicate": "se someten a",
+      "object": "idealidades matemáticas"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "es",
+      "object": "multiplicador"
+    },
+    {
+      "subject": "Ralph Goings",
+      "predicate": "pintó",
+      "object": "drugstores desiertos"
+    },
+    {
+      "subject": "Las Meninas",
+      "predicate": "representa",
+      "object": "escena"
+    },
+    {
+      "subject": "movimiento",
+      "predicate": "es",
+      "object": "ley"
+    },
+    {
+      "subject": "acontecimientos",
+      "predicate": "son de",
+      "object": "gestos"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "es encuentro de",
+      "object": "óptica geométrica euclidiana"
+    },
+    {
+      "subject": "fotografía",
+      "predicate": "es arte de",
+      "object": "desencuadre"
+    },
+    {
+      "subject": "representación",
+      "predicate": "es juego de",
+      "object": "verdad"
+    },
+    {
+      "subject": "Piq/Lonsdale",
+      "predicate": "es",
+      "object": "historia"
+    },
+    {
+      "subject": "San Jerónimo",
+      "predicate": "fue pintado por",
+      "object": "Antonello da Messina"
+    },
+    {
+      "subject": "espejo",
+      "predicate": "está situado en",
+      "object": "punto de fuga"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "pintó",
+      "object": "Les parenthéses de l'eau"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "es triunfo de",
+      "object": "sentido de lo real"
+    },
+    {
+      "subject": "soberanos",
+      "predicate": "son",
+      "object": "presencia simbólica"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "genera",
+      "object": "nuevas disposiciones"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "sexualiza",
+      "object": "utensilios de baños"
+    },
+    {
+      "subject": "Pascal Bonitzer",
+      "predicate": "es autor de",
+      "object": "Desencuadres"
+    },
+    {
+      "subject": "cine",
+      "predicate": "inventó",
+      "object": "campos vacíos"
+    },
+    {
+      "subject": "Eisenstein",
+      "predicate": "escribió",
+      "object": "Montaje 38"
+    },
+    {
+      "subject": "representación",
+      "predicate": "evoca",
+      "object": "oculto"
+    },
+    {
+      "subject": "cuartos de amantes",
+      "predicate": "aparecen en obras de",
+      "object": "Cremonini"
+    },
+    {
+      "subject": "voyeur",
+      "predicate": "apoya",
+      "object": "mejilla"
+    },
+    {
+      "subject": "fotografía",
+      "predicate": "es arte de",
+      "object": "instantánea"
+    },
+    {
+      "subject": "verdad",
+      "predicate": "juega con",
+      "object": "poder"
+    },
+    {
+      "subject": "duración",
+      "predicate": "produce",
+      "object": "acontecimientos"
+    },
+    {
+      "subject": "deseo de potencia",
+      "predicate": "habita en",
+      "object": "hombre medio"
+    },
+    {
+      "subject": "Une sale histoire",
+      "predicate": "es",
+      "object": "apólogo"
+    },
+    {
+      "subject": "Hitchcock",
+      "predicate": "es",
+      "object": "maestro"
+    },
+    {
+      "subject": "alegre confesión",
+      "predicate": "es de",
+      "object": "trabajo"
+    },
+    {
+      "subject": "Ralph Goings",
+      "predicate": "pintó",
+      "object": "autos vacíos"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "pintó",
+      "object": "ciegos cadavéricos"
+    },
+    {
+      "subject": "Montaje 38",
+      "predicate": "está en",
+      "object": "Reflexiones de un cineasta"
+    },
+    {
+      "subject": "Monory",
+      "predicate": "es",
+      "object": "hiperrealistas"
+    },
+    {
+      "subject": "salas de baño",
+      "predicate": "aparecen en obras de",
+      "object": "Cremonini"
+    },
+    {
+      "subject": "compartimentos de tren",
+      "predicate": "aparecen en obras de",
+      "object": "Cremonini"
+    },
+    {
+      "subject": "Jean Eustache",
+      "predicate": "hizo",
+      "object": "Une sale histoire"
+    },
+    {
+      "subject": "sentido de lo real",
+      "predicate": "constituye",
+      "object": "objetividad"
+    },
+    {
+      "subject": "punto de vista",
+      "predicate": "está en",
+      "object": "centro"
+    },
+    {
+      "subject": "Truffaut",
+      "predicate": "escribió",
+      "object": "El cine según Hitchcock"
+    },
+    {
+      "subject": "mujer",
+      "predicate": "expresa",
+      "object": "horror"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "es",
+      "object": "irónico"
+    },
+    {
+      "subject": "gag",
+      "predicate": "es",
+      "object": "efecto cinematográfico"
+    },
+    {
+      "subject": "Alex Barbier",
+      "predicate": "hace",
+      "object": "dibujos"
+    },
+    {
+      "subject": "cine",
+      "predicate": "inventó",
+      "object": "ángulos insólitos"
+    },
+    {
+      "subject": "La Perspectiva como forma simbólica",
+      "predicate": "fue publicado por",
+      "object": "Edit. de Minuit"
+    },
+    {
+      "subject": "Bresson",
+      "predicate": "escribió",
+      "object": "Notas sobre el cinematógrafo"
+    },
+    {
+      "subject": "encuadre",
+      "predicate": "es usado como",
+      "object": "filo cortante"
+    },
+    {
+      "subject": "ciencia",
+      "predicate": "pertenece al",
+      "object": "Renacimiento"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "están situados en",
+      "object": "exterior"
+    },
+    {
+      "subject": "Michel Foucault",
+      "predicate": "escribió",
+      "object": "Las Palabras y las Cosas"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "pone",
+      "object": "ironía"
+    },
+    {
+      "subject": "postura",
+      "predicate": "produce",
+      "object": "sentimiento de dignidad"
+    },
+    {
+      "subject": "espectador",
+      "predicate": "está en",
+      "object": "exterior"
+    },
+    {
+      "subject": "catástrofe no trágica",
+      "predicate": "es",
+      "object": "efecto cinematográfico"
+    },
+    {
+      "subject": "despedazamiento",
+      "predicate": "es",
+      "object": "efecto cinematográfico"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "pintó",
+      "object": "Posti occupati"
+    },
+    {
+      "subject": "ley",
+      "predicate": "es de",
+      "object": "cine"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "trabaja",
+      "object": "máscaras"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "rechaza",
+      "object": "abrazo"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "es",
+      "object": "sádico"
+    },
+    {
+      "subject": "fotografía",
+      "predicate": "es arte de",
+      "object": "composición"
+    },
+    {
+      "subject": "humor",
+      "predicate": "es",
+      "object": "alegre confesión"
+    },
+    {
+      "subject": "mirada",
+      "predicate": "está dirigida hacia",
+      "object": "Felipe IV"
+    },
+    {
+      "subject": "primer plano",
+      "predicate": "es",
+      "object": "efecto cinematográfico"
+    },
+    {
+      "subject": "superficie",
+      "predicate": "es de",
+      "object": "pantalla"
+    },
+    {
+      "subject": "trazas de video",
+      "predicate": "están en",
+      "object": "superficie"
+    },
+    {
+      "subject": "Panofsky",
+      "predicate": "escribió",
+      "object": "La Perspectiva como forma simbólica"
+    },
+    {
+      "subject": "Hitchcock",
+      "predicate": "hizo",
+      "object": "Psicosis"
+    },
+    {
+      "subject": "Bacon",
+      "predicate": "trabaja",
+      "object": "máscaras"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "es",
+      "object": "perversión"
+    },
+    {
+      "subject": "Bresson",
+      "predicate": "mutila",
+      "object": "cuerpos"
+    },
+    {
+      "subject": "Godard",
+      "predicate": "usa",
+      "object": "trazas de video"
+    },
+    {
+      "subject": "mejilla",
+      "predicate": "está contra",
+      "object": "piso"
+    },
+    {
+      "subject": "Dino Buzzati",
+      "predicate": "pintó",
+      "object": "tela"
+    },
+    {
+      "subject": "Hitchcock",
+      "predicate": "es",
+      "object": "gran irónico"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "trabaja",
+      "object": "desencuadres"
+    },
+    {
+      "subject": "función",
+      "predicate": "es de",
+      "object": "cine"
+    },
+    {
+      "subject": "hiperrealismo",
+      "predicate": "es",
+      "object": "neo-dominio histérico"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "es triunfo de",
+      "object": "deseo de potencia"
+    },
+    {
+      "subject": "Durero",
+      "predicate": "usa",
+      "object": "distancia"
+    },
+    {
+      "subject": "Felipe IV",
+      "predicate": "aparece en",
+      "object": "espejo"
+    },
+    {
+      "subject": "tela",
+      "predicate": "representa",
+      "object": "mujer"
+    },
+    {
+      "subject": "Straub",
+      "predicate": "es",
+      "object": "pintor"
+    },
+    {
+      "subject": "Adami",
+      "predicate": "trabaja",
+      "object": "máscaras"
+    },
+    {
+      "subject": "ironía",
+      "predicate": "está sobre",
+      "object": "función"
+    },
+    {
+      "subject": "extrañeza",
+      "predicate": "es implicada por",
+      "object": "desencuadre"
+    },
+    {
+      "subject": "Godard",
+      "predicate": "hizo",
+      "object": "6x2"
+    },
+    {
+      "subject": "ojo habituado",
+      "predicate": "va al",
+      "object": "centro"
+    },
+    {
+      "subject": "centro",
+      "predicate": "está ocupado por",
+      "object": "presencia simbólica"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "sistematiza",
+      "object": "mundo exterior"
+    },
+    {
+      "subject": "cabellos",
+      "predicate": "rozan",
+      "object": "charco de orina"
+    },
+    {
+      "subject": "Durero",
+      "predicate": "usa",
+      "object": "visión oblicua"
+    },
+    {
+      "subject": "acontecimientos",
+      "predicate": "son de",
+      "object": "voces"
+    },
+    {
+      "subject": "Monory",
+      "predicate": "pintó",
+      "object": "ojos emparchados"
+    },
+    {
+      "subject": "dibujos",
+      "predicate": "aparecen en",
+      "object": "Charlie mensual Mensuel"
+    },
+    {
+      "subject": "extrañeza",
+      "predicate": "es de",
+      "object": "punto de vista"
+    },
+    {
+      "subject": "Une sale histoire",
+      "predicate": "es",
+      "object": "film"
+    },
+    {
+      "subject": "sentimiento de dignidad",
+      "predicate": "está sobre",
+      "object": "palabra"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "pintó",
+      "object": "Vertiges"
+    },
+    {
+      "subject": "función",
+      "predicate": "es de",
+      "object": "pintura"
+    },
+    {
+      "subject": "Antonioni",
+      "predicate": "es",
+      "object": "pintor"
+    },
+    {
+      "subject": "Las Meninas",
+      "predicate": "fue pintado por",
+      "object": "Velázquez"
+    },
+    {
+      "subject": "Adami",
+      "predicate": "trabaja",
+      "object": "desencuadres"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "pintó",
+      "object": "Cavaliers"
+    },
+    {
+      "subject": "planos fijos",
+      "predicate": "están en",
+      "object": "6x2"
+    },
+    {
+      "subject": "verdad",
+      "predicate": "juega con",
+      "object": "saber"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "es encuentro de",
+      "object": "pintura"
+    },
+    {
+      "subject": "Une sale histoire",
+      "predicate": "es",
+      "object": "lección ético-teórica"
+    },
+    {
+      "subject": "San Jerónimo",
+      "predicate": "sitúa",
+      "object": "punto de vista"
+    },
+    {
+      "subject": "función",
+      "predicate": "es de",
+      "object": "fotografía"
+    },
+    {
+      "subject": "Duras",
+      "predicate": "es",
+      "object": "pintor"
+    },
+    {
+      "subject": "perspectiva",
+      "predicate": "somete",
+      "object": "cuerpos figurados"
+    },
+    {
+      "subject": "Cremonini",
+      "predicate": "rechaza",
+      "object": "viviente"
+    },
+    {
+      "subject": "personajes",
+      "predicate": "están en",
+      "object": "lugar del espectador"
+    },
+    {
+      "subject": "Bacon",
+      "predicate": "trabaja",
+      "object": "desencuadres"
+    },
+    {
+      "subject": "ángulos insólitos",
+      "predicate": "caracterizan obras de",
+      "object": "Cremonini"
+    },
+    {
+      "subject": "fotografía",
+      "predicate": "es arte de",
+      "object": "encuadre"
+    },
+    {
+      "subject": "abrazo",
+      "predicate": "es de",
+      "object": "amantes"
+    },
+    {
+      "subject": "desencuadre",
+      "predicate": "es",
+      "object": "generador"
+    }
+  ],
+  "stats": {
+    "num_entities": 291,
+    "num_edge_types": 56,
+    "num_relations": 130
+  }
+}

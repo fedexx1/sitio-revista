@@ -1,0 +1,681 @@
+{
+  "source_file": "21_Sylvia Molloy_Voracidad y solipsismo en la poesía de Darío.txt",
+  "text_id": "21_molloy_voracidad_y_solipsismo_en_la_p",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:55.774535",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 19195,
+  "entities": [
+    "Palabras liminares",
+    "Epístolas",
+    "vacío",
+    "La página blanca",
+    "Ecce Homo",
+    "Prosas profanas",
+    "espacio blanco",
+    "mecenas",
+    "anxiety of influence",
+    "unicornio",
+    "A Ricardo Contreras",
+    "Junín",
+    "El canto errante",
+    "Le Mauvais Moine",
+    "Cantos",
+    "Heredia",
+    "Salomón",
+    "Olmedo",
+    "El poeta a las musas",
+    "Valéry",
+    "Divagación",
+    "Leonardo",
+    "voz poética",
+    "fe",
+    "Hugo",
+    "ruiseñor",
+    "Borges",
+    "caravana",
+    "Hispanoamérica",
+    "dolor",
+    "Max Henríquez Ureña",
+    "machine désirante",
+    "Azul",
+    "modernismo",
+    "ansia",
+    "copas",
+    "Estrada Cabrera",
+    "solipsismo",
+    "Mater Admirabilis",
+    "Lezama Lima",
+    "sepulcros",
+    "desierto de hielo",
+    "Otro Dezir",
+    "Medoro",
+    "caballo alado",
+    "Yo soy aquel",
+    "Flaminio Rufo",
+    "El inmortal",
+    "Señor",
+    "Muerte",
+    "ánforas",
+    "Mía",
+    "América",
+    "Heraldos",
+    "Epístolas y poemas",
+    "abismo",
+    "Pedro Salinas",
+    "dromedarios",
+    "Sum",
+    "Cantos de vida y esperanza",
+    "musas",
+    "Darío",
+    "horror vacui",
+    "urnas",
+    "armonías",
+    "Triste, muy tristemente",
+    "Autumnal",
+    "El salmo de la pluma",
+    "Angélica",
+    "sangre negra",
+    "pluma",
+    "bricoleur",
+    "Belkiss",
+    "Pálida",
+    "otro",
+    "Pegaso",
+    "Cornelio Agrippa",
+    "tinta",
+    "Orfeo",
+    "camellos",
+    "Victor Hugo",
+    "yo",
+    "página blanca",
+    "Baudelaire",
+    "Sylvia Molloy",
+    "voracidad",
+    "idea",
+    "aurora",
+    "postmodernismo",
+    "dandismo"
+  ],
+  "edges": [
+    "belongs to",
+    "describes",
+    "is guide of",
+    "is lost in",
+    "is attitude of",
+    "will have",
+    "is proclaimed by",
+    "is theme of",
+    "needs to be filled with",
+    "are invoked by",
+    "has",
+    "are in",
+    "motivates",
+    "is characteristic of",
+    "influenced",
+    "is dedicated to",
+    "is filled by",
+    "gave lesson to",
+    "is produced by",
+    "is described as",
+    "appears in",
+    "criticizes",
+    "mentions",
+    "precedes",
+    "are used for",
+    "is blood of",
+    "acude a",
+    "produces",
+    "is complement of",
+    "is where",
+    "lacks",
+    "disdains",
+    "analyzes",
+    "is son of",
+    "are at the edge of",
+    "finds voice in",
+    "emerges in",
+    "entona",
+    "is",
+    "influences",
+    "dies according to",
+    "is contemporary of",
+    "is exercise of",
+    "is precursor of",
+    "vierte",
+    "is characterized by",
+    "is also",
+    "is quoted by",
+    "listens to",
+    "calls it",
+    "is felt by",
+    "mounts",
+    "is author of",
+    "is written by",
+    "is mentioned by",
+    "feels",
+    "parte de"
+  ],
+  "relations": [
+    {
+      "subject": "yo",
+      "predicate": "feels",
+      "object": "abismo"
+    },
+    {
+      "subject": "página blanca",
+      "predicate": "is filled by",
+      "object": "tinta"
+    },
+    {
+      "subject": "Pálida",
+      "predicate": "is",
+      "object": "Muerte"
+    },
+    {
+      "subject": "Baudelaire",
+      "predicate": "is son of",
+      "object": "Hugo"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "is described as",
+      "object": "escritor binario"
+    },
+    {
+      "subject": "tinta",
+      "predicate": "is blood of",
+      "object": "idea"
+    },
+    {
+      "subject": "Leonardo",
+      "predicate": "is quoted by",
+      "object": "Darío"
+    },
+    {
+      "subject": "vacío",
+      "predicate": "needs to be filled with",
+      "object": "palabra"
+    },
+    {
+      "subject": "espacio blanco",
+      "predicate": "is where",
+      "object": "voz poética"
+    },
+    {
+      "subject": "Prosas profanas",
+      "predicate": "is described as",
+      "object": "texto teatral"
+    },
+    {
+      "subject": "La página blanca",
+      "predicate": "is exercise of",
+      "object": "horror vacui"
+    },
+    {
+      "subject": "urnas",
+      "predicate": "are used for",
+      "object": "verter"
+    },
+    {
+      "subject": "mecenas",
+      "predicate": "are invoked by",
+      "object": "voz poética"
+    },
+    {
+      "subject": "Angélica",
+      "predicate": "gave lesson to",
+      "object": "Medoro"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "is characterized by",
+      "object": "solipsismo"
+    },
+    {
+      "subject": "yo",
+      "predicate": "calls it",
+      "object": "Señor"
+    },
+    {
+      "subject": "Sum",
+      "predicate": "belongs to",
+      "object": "El canto errante"
+    },
+    {
+      "subject": "sepulcros",
+      "predicate": "are at the edge of",
+      "object": "gritar"
+    },
+    {
+      "subject": "voz poética",
+      "predicate": "belongs to",
+      "object": "Darío"
+    },
+    {
+      "subject": "machine désirante",
+      "predicate": "is produced by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "is characterized by",
+      "object": "voracidad"
+    },
+    {
+      "subject": "La página blanca",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Prosas profanas",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "ruiseñor",
+      "predicate": "listens to",
+      "object": "melodía"
+    },
+    {
+      "subject": "aurora",
+      "predicate": "is guide of",
+      "object": "yo"
+    },
+    {
+      "subject": "solipsismo",
+      "predicate": "is attitude of",
+      "object": "modernismo"
+    },
+    {
+      "subject": "Heredia",
+      "predicate": "is precursor of",
+      "object": "modernismo"
+    },
+    {
+      "subject": "Otro Dezir",
+      "predicate": "belongs to",
+      "object": "Prosas profanas"
+    },
+    {
+      "subject": "modernismo",
+      "predicate": "lacks",
+      "object": "anxiety of influence"
+    },
+    {
+      "subject": "tinta",
+      "predicate": "is",
+      "object": "sangre negra"
+    },
+    {
+      "subject": "copas",
+      "predicate": "are used for",
+      "object": "verter"
+    },
+    {
+      "subject": "yo",
+      "predicate": "is lost in",
+      "object": "voracidad"
+    },
+    {
+      "subject": "voz poética",
+      "predicate": "acude a",
+      "object": "mecenas"
+    },
+    {
+      "subject": "pluma",
+      "predicate": "produces",
+      "object": "tinta"
+    },
+    {
+      "subject": "Victor Hugo",
+      "predicate": "is precursor of",
+      "object": "Darío"
+    },
+    {
+      "subject": "voz poética",
+      "predicate": "acude a",
+      "object": "otro"
+    },
+    {
+      "subject": "Lezama Lima",
+      "predicate": "calls it",
+      "object": "voracidad de sentido"
+    },
+    {
+      "subject": "abismo",
+      "predicate": "has",
+      "object": "cuatro horizontes"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "belongs to",
+      "object": "modernismo"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "disdains",
+      "object": "América"
+    },
+    {
+      "subject": "dromedarios",
+      "predicate": "will have",
+      "object": "rosas"
+    },
+    {
+      "subject": "otro",
+      "predicate": "is also",
+      "object": "yo"
+    },
+    {
+      "subject": "Orfeo",
+      "predicate": "feels",
+      "object": "dolor"
+    },
+    {
+      "subject": "Le Mauvais Moine",
+      "predicate": "is written by",
+      "object": "Baudelaire"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "finds voice in",
+      "object": "Prosas profanas"
+    },
+    {
+      "subject": "espacio blanco",
+      "predicate": "is",
+      "object": "página blanca"
+    },
+    {
+      "subject": "fe",
+      "predicate": "dies according to",
+      "object": "yo"
+    },
+    {
+      "subject": "vacío",
+      "predicate": "is characteristic of",
+      "object": "modernismo"
+    },
+    {
+      "subject": "voracidad",
+      "predicate": "is attitude of",
+      "object": "modernismo"
+    },
+    {
+      "subject": "caravana",
+      "predicate": "is theme of",
+      "object": "Darío"
+    },
+    {
+      "subject": "Cantos",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Divagación",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Belkiss",
+      "predicate": "gave lesson to",
+      "object": "Salomón"
+    },
+    {
+      "subject": "dromedarios",
+      "predicate": "will have",
+      "object": "miel"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "is contemporary of",
+      "object": "modernismo"
+    },
+    {
+      "subject": "A Ricardo Contreras",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Divagación",
+      "predicate": "belongs to",
+      "object": "Prosas profanas"
+    },
+    {
+      "subject": "Divagación",
+      "predicate": "is described as",
+      "object": "geografía erótica"
+    },
+    {
+      "subject": "Autumnal",
+      "predicate": "belongs to",
+      "object": "Azul"
+    },
+    {
+      "subject": "sangre negra",
+      "predicate": "belongs to",
+      "object": "idea"
+    },
+    {
+      "subject": "voz poética",
+      "predicate": "parte de",
+      "object": "no ser"
+    },
+    {
+      "subject": "ánforas",
+      "predicate": "are used for",
+      "object": "verter"
+    },
+    {
+      "subject": "Ecce Homo",
+      "predicate": "belongs to",
+      "object": "Epístolas y poemas"
+    },
+    {
+      "subject": "Triste, muy tristemente",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "calls it",
+      "object": "palabra como única representación"
+    },
+    {
+      "subject": "El poeta a las musas",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "El inmortal",
+      "predicate": "is written by",
+      "object": "Borges"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "is",
+      "object": "bricoleur"
+    },
+    {
+      "subject": "ansia",
+      "predicate": "appears in",
+      "object": "Azul"
+    },
+    {
+      "subject": "voz poética",
+      "predicate": "acude a",
+      "object": "musas"
+    },
+    {
+      "subject": "unicornio",
+      "predicate": "has",
+      "object": "cuerno de oro"
+    },
+    {
+      "subject": "El canto errante",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Ecce Homo",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "camellos",
+      "predicate": "are in",
+      "object": "desierto de hielo"
+    },
+    {
+      "subject": "Valéry",
+      "predicate": "mentions",
+      "object": "umbral del yo"
+    },
+    {
+      "subject": "Pegaso",
+      "predicate": "belongs to",
+      "object": "El canto errante"
+    },
+    {
+      "subject": "Sylvia Molloy",
+      "predicate": "is author of",
+      "object": "Voracidad y solipsismo en la poesía de Darío"
+    },
+    {
+      "subject": "Heraldos",
+      "predicate": "belongs to",
+      "object": "Prosas profanas"
+    },
+    {
+      "subject": "Cornelio Agrippa",
+      "predicate": "is mentioned by",
+      "object": "Flaminio Rufo"
+    },
+    {
+      "subject": "Hugo",
+      "predicate": "influenced",
+      "object": "Baudelaire"
+    },
+    {
+      "subject": "modernismo",
+      "predicate": "precedes",
+      "object": "postmodernismo"
+    },
+    {
+      "subject": "Flaminio Rufo",
+      "predicate": "appears in",
+      "object": "El inmortal"
+    },
+    {
+      "subject": "modernismo",
+      "predicate": "emerges in",
+      "object": "Hispanoamérica"
+    },
+    {
+      "subject": "yo",
+      "predicate": "entona",
+      "object": "voz poética"
+    },
+    {
+      "subject": "dandismo",
+      "predicate": "influences",
+      "object": "modernismo"
+    },
+    {
+      "subject": "El poeta a las musas",
+      "predicate": "belongs to",
+      "object": "Epístolas"
+    },
+    {
+      "subject": "alma",
+      "predicate": "vierte",
+      "object": "armonías"
+    },
+    {
+      "subject": "Sum",
+      "predicate": "is complement of",
+      "object": "Yo soy aquel"
+    },
+    {
+      "subject": "Pedro Salinas",
+      "predicate": "analyzes",
+      "object": "Darío"
+    },
+    {
+      "subject": "yo",
+      "predicate": "mounts",
+      "object": "Pegaso"
+    },
+    {
+      "subject": "Max Henríquez Ureña",
+      "predicate": "criticizes",
+      "object": "Palabras liminares"
+    },
+    {
+      "subject": "Olmedo",
+      "predicate": "is precursor of",
+      "object": "modernismo"
+    },
+    {
+      "subject": "musas",
+      "predicate": "are invoked by",
+      "object": "voz poética"
+    },
+    {
+      "subject": "Mater Admirabilis",
+      "predicate": "is dedicated to",
+      "object": "Estrada Cabrera"
+    },
+    {
+      "subject": "El salmo de la pluma",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Pegaso",
+      "predicate": "is",
+      "object": "caballo alado"
+    },
+    {
+      "subject": "dolor",
+      "predicate": "is felt by",
+      "object": "yo"
+    },
+    {
+      "subject": "Mía",
+      "predicate": "is proclaimed by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Palabras liminares",
+      "predicate": "belongs to",
+      "object": "Prosas profanas"
+    },
+    {
+      "subject": "ansia",
+      "predicate": "motivates",
+      "object": "voracidad"
+    },
+    {
+      "subject": "Mater Admirabilis",
+      "predicate": "is written by",
+      "object": "Darío"
+    },
+    {
+      "subject": "Darío",
+      "predicate": "describes",
+      "object": "Divagación"
+    },
+    {
+      "subject": "Cantos de vida y esperanza",
+      "predicate": "is written by",
+      "object": "Darío"
+    }
+  ],
+  "stats": {
+    "num_entities": 90,
+    "num_edge_types": 57,
+    "num_relations": 103
+  }
+}

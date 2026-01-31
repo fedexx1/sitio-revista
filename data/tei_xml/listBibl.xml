@@ -1,0 +1,1677 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listBibl xmlns="http://www.tei-c.org/ns/1.0">
+    
+    <bibl xml:id="donne_biathanatos">
+        <author ref="#john_donne">Donne, John</author>
+        <title level="m">Biathanatos</title>
+        <date when="1647"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2900884</idno>
+    </bibl>
+    
+    <bibl xml:id="strauss_philosophie_gesetz">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m" xml:lang="de">Philosophie und Gesetz: Beiträge zum Verständnis Maimunis und seiner Vorläufer</title>
+        <date when="1935"/>
+    </bibl>
+    
+    <bibl xml:id="strauss_on_tyranny">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m">On Tyranny: An Interpretation of Xenophon's Hiero</title>
+        <date when="1948"/>
+    </bibl>
+    
+    <bibl xml:id="strauss_persecution_writing">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m">Persecution and the Art of Writing</title>
+        <date when="1952"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q7170053</idno>
+    </bibl>
+    
+    <bibl xml:id="strauss_socrates_aristophanes">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m">Socrates and Aristophanes</title>
+        <date when="1966"/>
+    </bibl>
+    
+    <bibl xml:id="strauss_liberalism_ancient">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m">Liberalism Ancient and Modern</title>
+        <date when="1968"/>
+    </bibl>
+    
+    <bibl xml:id="strauss_plato_laws">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m">The Argument and the Action of Plato's Laws</title>
+        <date when="1975"/>
+    </bibl>
+    
+    <bibl xml:id="strauss_essays">
+        <author ref="#leo_strauss">Strauss, Leo</author>
+        <title level="m">Political Philosophy: Six Essays by Leo Strauss</title>
+        <date when="1975"/>
+    </bibl>
+    
+    <bibl xml:id="eusebio_historia">
+        <author ref="#eusebio_de_cesarea">Eusebio de Cesarea</author>
+        <title level="m">Historia Eclesiástica</title>
+        <date when="0324"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1235854</idno>
+    </bibl>
+    
+    <bibl xml:id="montesquieu_espiritu_leyes">
+        <author ref="#montesquieu">Montesquieu</author>
+        <title level="m" xml:lang="fr">El espíritu de las leyes</title>
+        <date when="1748"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q514727</idno>
+    </bibl>
+    
+    <bibl xml:id="platon_banquete">
+        <author ref="#platon">Platón</author>
+        <title level="m">El Banquete</title>
+        <date when="-0385"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q486727</idno>
+    </bibl>
+    
+    <bibl xml:id="rabelais_gargantua_pantagruel">
+        <author ref="#rabelais">Rabelais, François</author>
+        <title level="m" xml:lang="fr">Gargantúa y Pantagruel</title>
+        <date from="1532" to="1564">1532-1564</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q822290</idno>
+    </bibl>
+    
+    <bibl xml:id="luciano_historias_verdaderas">
+        <author ref="#luciano_samosata">Luciano de Samósata</author>
+        <title level="m">Historia verdadera</title>
+        <date when="0160"/>
+        <idno type="URI" subtype="wikipedia">https://en.wikipedia.org/wiki/A_True_Story</idno>
+    </bibl>
+    
+    <bibl xml:id="moro_utopia">
+        <author ref="#tomas_moro">Moro, Tomás</author>
+        <title level="m">Utopía</title>
+        <date when="1516"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q404158</idno>
+    </bibl>
+    
+    <bibl xml:id="odisea">
+        <author ref="#homero">Homero</author>
+        <title level="m">Odisea</title>
+        <date when="-0725"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q35160</idno>
+    </bibl>
+    
+    <bibl xml:id="cervantes_quijote">
+        <author ref="#cervantes">Cervantes, Miguel de</author>
+        <title level="m">El ingenioso hidalgo don Quijote de la Mancha</title>
+        <date from="1605" to="1615">1605-1615</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q480</idno>
+    </bibl>
+    
+    <bibl xml:id="quinto_libro_pantagruel">
+        <author ref="#rabelais">Rabelais, François</author>
+        <title level="m" xml:lang="fr">Quinto y último libro de Pantagruel</title>
+        <date when="1564"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q12900710</idno>
+    </bibl>
+    
+    <bibl xml:id="masotta_arlt">
+        <author ref="#oscar_masotta">Masotta, Oscar</author>
+        <title level="a">Roberto Arlt, yo mismo</title>
+        <date when="1965"/>
+    </bibl>
+    
+    <bibl xml:id="panofsky_perspectiva_simbolica">
+        <author ref="#erwin_panofsky">Panofsky, Erwin</author>
+        <title level="m">La perspectiva como forma simbólica</title>
+        <date when="1927"/>
+    </bibl>
+    
+    <bibl xml:id="foucault_palabras_cosas">
+        <author ref="#michel_foucault">Foucault, Michel</author>
+        <title level="m">Las palabras y las cosas</title>
+        <date when="1966"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1215306</idno>
+    </bibl>
+    
+    <bibl xml:id="bazin_cine">
+        <author ref="#andre_bazin">Bazin, André</author>
+        <title level="m" xml:lang="fr">¿Qué es el cine?</title>
+        <date from="1958" to="1962">1958-1962</date>
+    </bibl>
+    
+    <bibl xml:id="eisenstein_reflexiones_cineasta">
+        <author ref="#sergei_eisenstein">Eisenstein, Sergei</author>
+        <title level="m">Reflexiones de un cineasta</title>
+        <date when="1958"/>
+    </bibl>
+    
+    <bibl xml:id="oudart_suture">
+        <author ref="#jean_pierre_oudart">Oudart, Jean-Pierre</author>
+        <title level="a" xml:lang="fr">La Suture</title>
+        <date when="1969"/>
+    </bibl>
+    
+    <bibl xml:id="althusser_cremonini">
+        <author ref="#louis_althusser">Althusser, Louis</author>
+        <title level="a" xml:lang="fr">Cremonini, peintre de l'abstrait</title>
+        <date when="1966"/>
+    </bibl>
+    
+    <bibl xml:id="deleuze_presentacion_sacher_masoch">
+        <author ref="#gilles_deleuze">Deleuze, Gilles</author>
+        <title level="m">Presentación de Sacher-Masoch</title>
+        <date when="1967"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q21055175</idno>
+    </bibl>
+    
+    <bibl xml:id="deleuze_dialogues">
+        <author ref="#gilles_deleuze">Deleuze, Gilles</author>
+        <author ref="#claire_parnet">Parnet, Claire</author>
+        <title level="m" xml:lang="fr">Dialogues</title>
+        <date when="1977"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q20747601</idno>
+    </bibl>
+    
+    <bibl xml:id="newton_femmes_secretes">
+        <author ref="#helmut_newton">Newton, Helmut</author>
+        <title level="m" xml:lang="fr">Femmes secrètes</title>
+        <date when="1976"/>
+    </bibl>
+    
+    <bibl xml:id="truffaut_hitchcock">
+        <author ref="#francois_truffaut">Truffaut, François</author>
+        <title level="m" xml:lang="fr">El cine según Hitchcock</title>
+        <date when="1966"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1951421</idno>
+    </bibl>
+    
+    <bibl xml:id="barthes_sz">
+        <author ref="#roland_barthes">Barthes, Roland</author>
+        <title level="m" xml:lang="fr">S/Z</title>
+        <date when="1970"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2379903</idno>
+    </bibl>
+    
+    <bibl xml:id="todorov_intro_lit_fant">
+        <author ref="#todorov">Todorov, Tzvetan</author>
+        <title level="m" xml:lang="fr">Introduction à la littérature fantastique</title>
+        <date when="1970"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2425412</idno>
+    </bibl>
+    
+    <bibl xml:id="barrenechea_ensayo_lit_fant">
+        <author ref="#ana_barrenechea">Barrenechea, Ana María</author>
+        <title level="a">Ensayo de una tipología de la literatura fantástica</title>
+        <date when="1972"/>
+    </bibl>
+    
+    <bibl xml:id="textos_hispanoamericanos">
+        <author ref="#ana_barrenechea">Barrenechea, Ana María</author>
+        <title level="m">Textos hispanoamericanos: de Sarmiento a Sarduy</title>
+        <date when="1978"/>
+    </bibl>
+    
+    <bibl xml:id="borges_aleph">
+        <author ref="#borges">Borges, Jorge Luis</author>
+        <title level="m">El Aleph</title>
+        <date when="1949"/>
+        <idno type="URI" subtype="wikidata">https://www.wikidata.org/wiki/Q743304</idno>
+    </bibl>
+    
+    <bibl xml:id="bellemin_formes_fantastiques">
+        <author ref="#bellemin_noel">Bellemin-Noël, Jean</author>
+        <title level="a" xml:lang="fr">Des formes fantastiques aux thèmes fantasmatiques</title>
+        <date when="1971"/>
+    </bibl>
+    
+    <bibl xml:id="gautier_notes_fant">
+        <author ref="#bellemin_noel">Bellemin-Noël, Jean</author>
+        <title level="a" xml:lang="fr">Notes sur le fantastique (Textes de Théophile Gautier)</title>
+        <date when="1972"/>
+    </bibl>
+    
+    <bibl xml:id="bioy_invencion_morel">
+        <author ref="#bioy_casares">Bioy Casares, Adolfo</author>
+        <title level="m">La invención de Morel</title>
+        <date when="1940"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2563052</idno>
+    </bibl>
+    
+    <bibl xml:id="antologia_lit_fant">
+        <editor ref="#borges">Borges, Jorge Luis</editor>
+        <editor ref="#bioy_casares">Bioy Casares, Adolfo</editor>
+        <editor ref="#silvina_ocampo">Ocampo, Silvina</editor>
+        <title level="m">Antología de la literatura fantástica</title>
+        <date when="1940"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q7719224</idno>
+    </bibl>
+    
+    <bibl xml:id="cortazar_axolotl">
+        <author ref="#julio_cortazar">Cortázar, Julio</author>
+        <title level="a">Axolotl</title>
+        <date when="1956"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q109657845</idno>
+    </bibl>
+    
+    <bibl xml:id="cortazar_otro_cielo">
+        <author ref="#julio_cortazar">Cortázar, Julio</author>
+        <title level="a">El otro cielo</title>
+        <date when="1966"/>
+    </bibl>
+    
+    <bibl xml:id="cortazar_lejana">
+        <author ref="#julio_cortazar">Cortázar, Julio</author>
+        <title level="a">Lejana</title>
+        <date when="1951"/>
+    </bibl>
+    
+    <bibl xml:id="carpentier_viaje_semilla">
+        <author ref="#alejo_carpentier">Carpentier, Alejo</author>
+        <title level="a">Viaje a la semilla</title>
+        <date when="1944"/>
+    </bibl>
+    
+    <bibl xml:id="duran_viaje_semilla">
+        <author ref="#manuel_duran">Durán, Manuel</author>
+        <title level="a">Viaje a la semilla: el cómo y el porqué de una pequeña obra maestra</title>
+        <date when="1972"/>
+    </bibl>
+    
+    <bibl xml:id="asedios_carpentier">
+        <title level="m">Asedios a Carpentier: once ensayos críticos sobre el novelista cubano</title>
+        <date when="1972"/>
+    </bibl>
+    
+    <bibl xml:id="recopilacion_textos_carpentier">
+        <title level="m">Recopilación de textos sobre Alejo Carpentier</title>
+        <date when="1977"/>
+    </bibl>
+    
+    <bibl xml:id="assardo_viaje_semilla">
+        <author>Assardo, Roberto M.</author>
+        <title level="a">Viaje a la semilla</title>
+        <date when="1972"/>
+    </bibl>
+    
+    <bibl xml:id="explicacion_textos_literarios">
+        <title level="j">Explicación de textos literarios</title>
+        <date from="1972"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q15749892</idno>
+    </bibl>
+    
+    <bibl xml:id="gonzalez_viaje_siglo">
+        <author>Gonzalez, Eduardo G.</author>
+        <title level="a">“Viaje a la semilla” y El Siglo de las Luces: conjugación de dos textos</title>
+        <date when="1975"/>
+    </bibl>
+    
+    <bibl xml:id="imbert_gato_cheshire">
+        <author ref="#anderson_imbert">Anderson Imbert, Enrique</author>
+        <title level="m">El gato de Cheshire</title>
+        <date when="1965"/>
+    </bibl>
+    
+    <bibl xml:id="imbert_vertigos">
+        <author ref="#anderson_imbert">Anderson Imbert, Enrique</author>
+        <title level="a">Vértigos</title>
+        <date when="1961"/>
+    </bibl>
+    
+    <bibl xml:id="imbert_paraiso">
+        <author ref="#anderson_imbert">Anderson Imbert, Enrique</author>
+        <title level="a">Paraíso</title>
+        <date when="1961"/>
+    </bibl>
+    
+    <bibl xml:id="borges_ficciones">
+        <author ref="#borges">Borges, Jorge Luis</author>
+        <title level="m">Ficciones</title>
+        <date when="1944"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2483432</idno>
+    </bibl>
+    
+    <bibl xml:id="libro_cielo_infierno">
+        <editor ref="#borges">Borges, Jorge Luis</editor>
+        <editor ref="#bioy_casares">Bioy Casares, Adolfo</editor>
+        <title level="m">Libro del cielo y del infierno</title>
+        <date when="1960"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q112136101</idno>
+    </bibl>
+    
+    <bibl xml:id="piniera_vino_salvarme">
+        <author ref="#virgilio_piniera">Piñera, Virgilio</author>
+        <title level="m">El que vino a salvarme</title>
+        <date when="1970"/>
+    </bibl>
+    
+    <bibl xml:id="garcia_marquez_funerales_mama">
+        <author ref="#garcia_marquez">García Márquez, Gabriel</author>
+        <title level="m">Los funerales de la Mamá Grande</title>
+        <date when="1962"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1977971</idno>
+    </bibl>
+    
+    <bibl xml:id="rodriguez_monegal_novedad_anacronismo">
+        <author ref="#emir_rodriguez_monegal">Rodríguez Monegal, Emir</author>
+        <title level="a">Novedad y anacronismo de Cien años de soledad</title>
+        <date when="1971"/>
+    </bibl>
+    
+    <bibl xml:id="garcia_marquez_cien_anios">
+        <author ref="#garcia_marquez">García Márquez, Gabriel</author>
+        <title level="m">Cien años de soledad</title>
+        <date when="1967"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q178869</idno>
+    </bibl>
+    
+    <bibl xml:id="garcia_marquez_viejo_alas">
+        <author ref="#garcia_marquez">García Márquez, Gabriel</author>
+        <title level="a">Un señor muy viejo con unas alas enormes</title>
+        <date when="1955"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4340672</idno>
+    </bibl>
+    
+    <bibl xml:id="gombrowicz_ferdydurke">
+        <author ref="#witold_gombrowicz">Gombrowicz, Witold</author>
+        <title level="m">Ferdydurke</title>
+        <date when="1937"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3057258</idno>
+    </bibl>
+    
+    <bibl xml:id="gombrowicz_memorias_maduracion">
+        <author ref="#witold_gombrowicz">Gombrowicz, Witold</author>
+        <title level="m">Memorias del período de la maduración</title>
+        <date when="1933"/>
+    </bibl>
+    
+    <bibl xml:id="felisberto_mujer_parecida">
+        <author ref="#felisberto_hernandez">Hernández, Felisberto</author>
+        <title level="a">La mujer parecida a mí</title>
+        <date when="1943"/>
+    </bibl>
+    
+    <bibl xml:id="plinio_historia_natural">
+        <author ref="#plinio">Plinio el Viejo</author>
+        <title level="m">Historia Natural</title>
+        <date when="0077"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q442</idno>
+    </bibl>
+    
+    <bibl xml:id="felisberto_tiempos_clemente">
+        <author ref="#felisberto_hernandez">Hernández, Felisberto</author>
+        <title level="m">Los tiempos de Clemente Colling</title>
+        <date when="1942"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q124369328</idno>
+    </bibl>
+    
+    <bibl xml:id="ponce_errancia_sinfin">
+        <author ref="#juan_garcia_ponce">García Ponce, Juan</author>
+        <title level="m">La errancia sin fin: Musil, Borges, Klossowski</title>
+        <date when="1981"/>
+    </bibl>
+    
+    <bibl xml:id="echavarren_espacio_verdad">
+        <author ref="#roberto_echavarren">Echavarren, Roberto</author>
+        <title level="m">El espacio de la verdad: práctica del texto en Felisberto Hernández</title>
+        <date when="1981"/>
+    </bibl>
+    
+    <bibl xml:id="bloy_salvacion">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Le Salut par les Juifs</title>
+        <title level="m" type="translated" xml:lang="es">La salvación por los judíos</title>
+        <date when="1892"/>
+    </bibl>
+    
+    <bibl xml:id="drumont_france">
+        <author ref="#edouard_drumont">Drumont, Édouard</author>
+        <title level="m" xml:lang="fr">La France juive</title>
+        <date when="1886"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3209230</idno>
+    </bibl>
+    
+    <bibl xml:id="zola_argent">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">L'Argent</title>
+        <title level="m" type="translated" xml:lang="es">El dinero</title>
+        <date when="1891"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q607232</idno>
+    </bibl>
+    
+    <bibl xml:id="martel_bolsa">
+        <author ref="#julian_martel">Martel, Julián</author>
+        <title level="m">La Bolsa</title>
+        <date when="1891"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q25990708</idno>
+    </bibl>
+ 
+    <bibl xml:id="garay_crisis90">
+        <author>Garay, Rogelio</author>
+        <title level="a">La crisis del 90 noventa años después; de La Bolsa al Escándalo bancario</title>
+        <title level="j" ref="#diario_la_prensa">La Prensa</title>
+        <date when="1981-07-27"/>
+    </bibl>
+ 
+    <bibl xml:id="escandalo_bancario">
+        <author ref="#silvina_bullrich">Bullrich, Silvina</author>
+        <title level="m">Escándalo bancario</title>
+        <date when="1980"/>
+    </bibl>
+ 
+    <bibl xml:id="moyano_capitalismo">
+        <author ref="#carlos_moyano_llerena">Moyano Llerena, Carlos</author>
+        <title level="a">El capitalismo y las virtudes teologales</title>
+        <title level="j" ref="#diario_la_nacion">La Nación</title>
+        <date when="1981-05-24"/>
+    </bibl>
+ 
+    <bibl xml:id="gilder_riqueza_pobreza">
+        <author ref="#george_gilder">Gilder, George</author>
+        <title level="m">Riqueza y pobreza</title>
+        <date when="1981"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q30078182</idno>
+    </bibl>
+ 
+    <bibl xml:id="libro_kahal">
+        <author ref="#jacob_brafman">Brafman, Jacob</author>
+        <title level="m" xml:lang="ru">Kniga Kahala</title>
+        <title level="m" type="translated" xml:lang="es">Libro del Kahal</title>
+        <date when="1869">1869</date>
+    </bibl>
+ 
+    <bibl xml:id="talmudjude">
+        <author ref="#august_rohling">Rohling, August</author>
+        <title level="m" xml:lang="de">Der Talmudjude</title>
+        <title level="m" type="translated" xml:lang="es">El judío del Talmud</title>
+        <date when="1871">1871</date>
+    </bibl>
+ 
+    <bibl xml:id="protocolos_sion">
+        <title level="m">Protocolos de los Sabios de Sión</title>
+        <date when="1903">1903</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q26193</idno>
+    </bibl>
+ 
+    <bibl xml:id="wast_oro">
+        <author ref="#hugo_wast">Wast, Hugo</author>
+        <title level="m">Oro</title>
+        <date when="1935"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5822265</idno>
+    </bibl>
+ 
+    <bibl xml:id="wast_kahal">
+        <author ref="#hugo_wast">Wast, Hugo</author>
+        <title level="m">El Kahal</title>
+        <date when="1935"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5822265</idno>
+    </bibl>
+ 
+    <bibl xml:id="gerchunoff_gauchos_judios">
+        <author ref="#alberto_gerchunoff">Gerchunoff, Alberto</author>
+        <title level="m">Los gauchos judíos</title>
+        <date when="1910"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3232940</idno>
+    </bibl>
+ 
+    <bibl xml:id="herzl_estado_judio">
+        <author ref="#theodor_herzl">Herzl, Theodor</author>
+        <title level="m" xml:lang="de">Der Judenstaat</title>
+        <title level="m" type="translated" xml:lang="es">El estado judío</title>
+        <date when="1896"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1141090</idno>
+    </bibl>
+ 
+    <bibl xml:id="zola_la_debacle">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">La Débâcle</title>
+        <date when="1892"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2409203</idno>
+    </bibl>
+ 
+    <bibl xml:id="par_scandale">
+        <title level="j" xml:lang="fr">Par le Scandale</title>
+        <editor ref="#leon_bloy">Bloy, Léon</editor>
+        <date from="1899" to="1900">1899-1900</date>
+    </bibl>
+ 
+    <bibl xml:id="seconde_enfance_zola">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="a" xml:lang="fr">La seconde enfance de Zola</title>
+        <title level="j" ref="#par_scandale">Par le Scandale</title>
+        <date when="1899"/>
+    </bibl>
+ 
+    <bibl xml:id="bloy_accuse">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Je m'accuse...</title>
+        <date when="1900"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q111892369</idno>
+    </bibl>
+ 
+    <bibl xml:id="dernieres_cotonnes">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Les Dernières Colonnes de l'Église</title>
+        <date when="1903"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19210054</idno>
+    </bibl>
+ 
+    <bibl xml:id="daniel_deronda">
+        <author ref="#george_eliot">Eliot, George</author>
+        <title level="m">Daniel Deronda</title>
+        <date when="1876"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q552238</idno>
+    </bibl>
+ 
+    <bibl xml:id="pour_juifs">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="a" xml:lang="fr">Pour les juifs</title>
+        <title level="j" ref="#diario_figaro">Le Figaro</title>
+        <date when="1896-05-16"/>
+    </bibl>
+ 
+    <bibl xml:id="jesus_israel">
+        <author ref="#jules_isaac">Isaac, Jules</author>
+        <title level="m" xml:lang="fr">Jésus et Israël</title>
+        <date when="1948"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3191126</idno>
+    </bibl>
+ 
+    <bibl xml:id="scott_ivanhoe">
+        <author ref="#walter_scott">Scott, Walter</author>
+        <title level="m">Ivanhoe</title>
+        <date when="1820"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q840974</idno>
+    </bibl>
+ 
+    <bibl xml:id="ultimo_chouan">
+        <author ref="#balzac">Balzac, Honoré de</author>
+        <title level="m">El último Chouan</title>
+        <date when="1829"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2631465</idno>
+    </bibl>
+ 
+    <bibl xml:id="cuento_priora">
+        <author ref="#chaucer">Chaucer, Geoffrey</author>
+        <title level="a">Cuento de la priora</title>
+        <title level="m" xml:lang="en">The Canterbury Tales</title>
+        <date notBefore="1387" notAfter="1400">c. 1387-1400</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1625291</idno>
+    </bibl>
+ 
+    <bibl xml:id="wawerley">
+        <author ref="#walter_scott">Scott, Walter</author>
+        <title level="m">Waverley</title>
+        <date when="1814"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q678251</idno>
+    </bibl>
+ 
+    <bibl xml:id="comedia_humana">
+        <author ref="#balzac">Balzac, Honoré de</author>
+        <title level="m">La Comedia Humana</title>
+        <date from="1829" to="1848">1829-1848</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q50188</idno>
+    </bibl>
+ 
+    <bibl xml:id="casa_nucingen">
+        <author ref="#balzac">Balzac, Honoré de</author>
+        <title level="m">La casa Nucingen</title>
+        <date when="1838"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3210327</idno>
+    </bibl>
+ 
+    <bibl xml:id="grandeza_miseria_cortesanas">
+        <author ref="#balzac">Balzac, Honoré de</author>
+        <title level="m">Esplendores y miserias de las cortesanas</title>
+        <date from="1838" to="1847">1838-1847</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1529231</idno>
+    </bibl>
+ 
+    <bibl xml:id="mont_oriol">
+        <author ref="#maupassant">Maupassant, Guy de</author>
+        <title level="m" xml:lang="fr">Mont-Oriol</title>
+        <date when="1887"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3321615</idno>
+    </bibl>
+ 
+    <bibl xml:id="chien_caillou">
+        <author ref="#champfleury">Champfleury</author>
+        <title level="m" xml:lang="fr">Chien-Caillou</title>
+        <date when="1847"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q107287360</idno>
+    </bibl>
+ 
+    <bibl xml:id="manette_salomon">
+        <author ref="#edmond_goncourt">Goncourt, Edmond de</author>
+        <author ref="#jules_goncourt">Goncourt, Jules de</author>
+        <title level="m" xml:lang="fr">Manette Salomon</title>
+        <date when="1867"/>
+    </bibl>
+ 
+    <bibl xml:id="baudelaire_flores_mal">
+        <author ref="#baudelaire">Baudelaire, Charles</author>
+        <title level="m">Las flores del mal</title>
+        <date when="1857"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q216578</idno>
+    </bibl>
+ 
+    <bibl xml:id="el_nabab">
+        <author ref="#alphonse_daudet">Daudet, Alphonse</author>
+        <title level="m">El nabab</title>
+        <date when="1877"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q107529563</idno>
+    </bibl>
+ 
+    <bibl xml:id="marx_capital">
+        <author ref="#karl_marx">Marx, Karl</author>
+        <title level="m">El capital</title>
+        <date when="1867"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q58784</idno>
+    </bibl>
+ 
+    <bibl xml:id="marx_critica_economia_politica">
+        <author ref="#karl_marx">Marx, Karl</author>
+        <title level="m">Elementos fundamentales para la crítica de la economía política</title>
+        <date when="1939"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q527370</idno>
+    </bibl>
+ 
+    <bibl xml:id="marx_cuestion_judia">
+        <author ref="#karl_marx">Marx, Karl</author>
+        <title level="m">Sobre la cuestión judía</title>
+        <date when="1844"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q230307</idno>
+    </bibl>
+ 
+    <bibl xml:id="zola_lettre_jeunesse">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">Lettre à la jeunesse</title>
+        <date when="1897"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19214671</idno>
+    </bibl>
+ 
+    <bibl xml:id="zola_lettre_france">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">Lettre à la France</title>
+        <date when="1898"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19214668</idno>
+    </bibl>
+ 
+    <bibl xml:id="zola_accuse">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="a" xml:lang="fr">J'accuse...!</title>
+        <date when="1898-01-13"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q741304</idno>
+    </bibl>
+ 
+    <bibl xml:id="belle_helene">
+        <author ref="#ludovico_halevy">Halévy, Ludovic</author>
+        <title level="m" xml:lang="fr">La Belle Hélène</title>
+        <date when="1864"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1219408</idno>
+    </bibl>
+ 
+    <bibl xml:id="origen_especies">
+        <author ref="#charles_darwin">Darwin, Charles</author>
+        <title level="m">El origen de las especies</title>
+        <date when="1859"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q20124</idno>
+    </bibl>
+ 
+    <bibl xml:id="bopp_gramatica_comparada">
+        <author ref="#franz_bopp">Bopp, Franz</author>
+        <title level="m">Gramática comparada</title>
+        <date from="1833" to="1852">1833-1852</date>
+    </bibl>
+ 
+    <bibl xml:id="eddas">
+        <title level="m">Eddas (Edda poética y Edda prosaica)</title>
+        <date from="1220" to="1270">c. 1220-1270</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q108652</idno>
+    </bibl>
+ 
+    <bibl xml:id="zola_notas_manuscritas">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m">Notas Manuscritas (Dossiers préparatoires)</title>
+        <date when="1890">c. 1890</date>
+    </bibl>
+ 
+    <bibl xml:id="zola_curee">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">La Curée</title>
+        <date when="1871"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q962265</idno>
+    </bibl>
+ 
+    <bibl xml:id="bloy_desesperado">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Le Désespéré</title>
+        <title level="m" type="translated" xml:lang="es">El desesperado</title>
+        <date when="1887"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q42184501</idno>
+    </bibl>
+ 
+    <bibl xml:id="bloy_viejo_montania">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m">El viejo de la montaña</title>
+        <date when="1911"/>
+    </bibl>
+ 
+    <bibl xml:id="maritain_conferencia_judios">
+        <author ref="#jacques_maritain">Maritain, Jacques</author>
+        <title level="m">Los judíos entre las naciones</title>
+        <date when="1938"/>
+    </bibl>
+ 
+    <bibl xml:id="cantos_maldoror">
+        <author ref="#lautreamont">Lautréamont, Comte de (Isidore Ducasse)</author>
+        <title level="m">Los cantos de Maldoror</title>
+        <date when="1869"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1213025</idno>
+    </bibl>
+ 
+    <bibl xml:id="dario_los_raros">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Los raros</title>
+        <date when="1896"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5981146</idno>
+    </bibl>
+ 
+    <bibl xml:id="bloy_mujer_pobre">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m">La mujer pobre</title>
+        <date when="1897"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q24952383</idno>
+    </bibl>
+ 
+    <bibl xml:id="bloy_exegesis">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m">Exégesis de los lugares comunes</title>
+        <date when="1902"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19170272</idno>
+    </bibl>
+ 
+    <bibl xml:id="gaya_ciencia">
+        <author ref="#friedrich_nietzsche">Nietzsche, Friedrich</author>
+        <title level="m">La gaya ciencia</title>
+        <date when="1882"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1061693</idno>
+    </bibl>
+ 
+    <bibl xml:id="epistola_romanos">
+        <author ref="#san_pablo_persona">Pablo de Tarso</author>
+        <title level="m">Epístola a los Romanos</title>
+        <date notBefore="0055" notAfter="0058">c. 55-58 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q48203</idno>
+    </bibl>
+ 
+    <bibl xml:id="pascal_pensamientos">
+        <author ref="#pascal">Pascal, Blaise</author>
+        <title level="m">Pensamientos</title>
+        <date when="1670"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q17360856</idno>
+    </bibl>
+ 
+    <bibl xml:id="lamentaciones">
+        <author ref="#jeremias">Jeremías</author>
+        <title level="m">Lamentaciones</title>
+        <date when="-0586">c. 586 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q179058</idno>
+    </bibl>
+ 
+    <bibl xml:id="bloy_sangre_pobre">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Le Sang du Pauvre</title>
+        <title level="m" type="translated" xml:lang="es">La sangre del pobre</title>
+        <date when="1909"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19199446</idno>
+    </bibl>
+ 
+    <bibl xml:id="beguin_bloy">
+        <author ref="#albert_beguin">Béguin, Albert</author>
+        <title level="m" xml:lang="fr">Léon Bloy l'impatient</title>
+        <date when="1944"/>
+    </bibl>
+ 
+    <bibl xml:id="bernanos_grand_peur">
+        <author ref="#georges_bernanos">Bernanos, Georges</author>
+        <title level="m" xml:lang="fr">La Grande Peur des bien-pensants</title>
+        <date when="1931"/>
+    </bibl>
+ 
+    <bibl xml:id="bollery_bloy">
+        <author ref="#joseph_bollery">Bollery, Joseph</author>
+        <title level="m" xml:lang="fr">Léon Bloy, essai de biographie</title>
+        <date from="1947" to="1954">1947-1954</date>
+    </bibl>
+ 
+    <bibl xml:id="bloy_complete">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">L'Oeuvre Complète de Léon Bloy</title>
+        <date from="1927" to="1929">1927-1929</date>
+    </bibl>
+ 
+    <bibl xml:id="brafman_libro">
+        <author ref="#jacob_brafman">Brafman, Jacob</author>
+        <title level="m" xml:lang="de">Das Buch vom Kahal. Auf Grund einer neuen Verdeutschung des russischen Originals</title>
+        <date when="1928"/>
+    </bibl>
+ 
+    <bibl xml:id="colleye_ame_bloy">
+        <author ref="#hubert_colleye">Colleye, Hubert</author>
+        <title level="m" xml:lang="fr">L'âme de Léon Bloy</title>
+        <date when="1930"/>
+    </bibl>
+ 
+    <bibl xml:id="delhorbe_affaire_dreyfus">
+        <author ref="#cecile_delhorbe">Delhorbe, Cécile</author>
+        <title level="m" xml:lang="fr">L'Affaire Dreyfus et les écrivains français</title>
+        <date when="1932"/>
+    </bibl>
+ 
+    <bibl xml:id="drumont_france_juive_opinion">
+        <author ref="#edouard_drumont">Drumont, Édouard</author>
+        <title level="m" xml:lang="fr">La France Juive devant l'opinion</title>
+        <date when="1886"/>
+    </bibl>
+ 
+    <bibl xml:id="drumont_fin_monde">
+        <author ref="#edouard_drumont">Drumont, Édouard</author>
+        <title level="m" xml:lang="fr">La Fin d'un monde</title>
+        <date when="1889"/>
+    </bibl>
+ 
+    <bibl xml:id="drumont_testament_antisemite">
+        <author ref="#edouard_drumont">Drumont, Édouard</author>
+        <title level="m" xml:lang="fr">Le Testament d'un antisémite</title>
+        <date when="1891"/>
+    </bibl>
+ 
+    <bibl xml:id="elbogen_century_jewish_life">
+        <author ref="#ismar_elbogen">Elbogen, Ismar</author>
+        <title level="m" xml:lang="en">A Century of Jewish Life</title>
+        <date when="1944"/>
+    </bibl>
+ 
+    <bibl xml:id="fumet_mission_bloy">
+        <author ref="#stanislas_fumet">Fumet, Stanislas</author>
+        <title level="m" xml:lang="fr">Mission de Léon Bloy</title>
+        <date when="1935"/>
+    </bibl>
+ 
+    <bibl xml:id="janouch_kafka">
+        <author ref="#gustav_janouch">Janouch, Gustav</author>
+        <title level="m" xml:lang="de">Gespräche mit Kafka</title>
+        <date when="1951"/>
+    </bibl>
+ 
+    <bibl xml:id="journet_destinees_israel">
+        <author ref="#charles_journet">Journet, Charles</author>
+        <title level="m" xml:lang="fr">Destinées d'Israël. À propos du salut par les Juifs</title>
+        <date when="1945"/>
+    </bibl>
+ 
+    <bibl xml:id="lazare_fumier_job">
+        <author ref="#bernard_lazare">Lazare, Bernard</author>
+        <title level="m" xml:lang="fr">Le Fumier de Job</title>
+        <date when="1910"/>
+    </bibl>
+ 
+    <bibl xml:id="lory_pensee_religieuse">
+        <author ref="#marie_joseph_lory">Lory, Marie-Joseph</author>
+        <title level="m" xml:lang="fr">La Pensée religieuse de Léon Bloy</title>
+        <date when="1951"/>
+    </bibl>
+ 
+    <bibl xml:id="maritain_grandes_amities">
+        <author ref="#raissa_umansof">Maritain, Raissa</author>
+        <title level="m" xml:lang="fr">Les Grandes Amitiés</title>
+        <date when="1941"/>
+    </bibl>
+ 
+    <bibl xml:id="maupassant_oeuvres_completes">
+        <author ref="#maupassant">Maupassant, Guy de</author>
+        <title level="s" xml:lang="fr">Oeuvres complètes de Guy de Maupassant</title>
+        <date from="1908" to="1910">1908-1910</date>
+    </bibl>
+ 
+    <bibl xml:id="waverley_novels">
+        <author ref="#walter_scott">Scott, Walter</author>
+        <title level="s" xml:lang="en">The Waverley Novels</title>
+        <date from="1814" to="1832">1814-1832</date>
+    </bibl>
+ 
+    <bibl xml:id="sartre_reflexiones">
+        <author ref="#jean_paul_sartre">Sartre, Jean-Paul</author>
+        <title level="m">Reflexiones sobre la cuestión judía</title>
+        <date when="1946"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3454755</idno>
+    </bibl>
+ 
+    <bibl xml:id="zola_une_campagne">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">Une campagne</title>
+        <date when="1882"/>
+    </bibl>
+ 
+    <bibl xml:id="zola_nouvelle_campagne">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="m" xml:lang="fr">Nouvelle campagne</title>
+        <date when="1897"/>
+    </bibl>
+ 
+    <bibl xml:id="zola_oeuvre_complete">
+        <author ref="#emile_zola">Zola, Émile</author>
+        <title level="s" xml:lang="fr">L'Oeuvre Complète de Emile Zola</title>
+        <date from="1927" to="1929">1927-1929</date>
+    </bibl>
+ 
+    <bibl xml:id="bloy_mon_journal">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Mon Journal</title>
+        <date when="1904"/>
+    </bibl>
+ 
+    <bibl xml:id="plauto_menecmos">
+        <author ref="#plauto">Plauto</author>
+        <title level="m" xml:lang="la">Menaechmi</title>
+        <title level="m" type="translated" xml:lang="es">Los dos Menecmos</title>
+        <date notBefore="-0254" notAfter="-0184">c. 200 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1240100</idno>
+    </bibl>
+ 
+    <bibl xml:id="bloy_colon">
+        <author ref="#leon_bloy">Bloy, Léon</author>
+        <title level="m" xml:lang="fr">Christophe Colomb devant les Taureaux</title>
+        <date when="1890"/>
+    </bibl>
+ 
+    <bibl xml:id="cabrera_infante_habana">
+        <author ref="#cabrera_infante">Cabrera Infante, Guillermo</author>
+        <title level="m">La Habana para un infante difunto</title>
+        <date when="1979"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q125544481</idno>
+    </bibl>
+ 
+    <bibl xml:id="conrad_corazon_tinieblas">
+        <author ref="#joseph_conrad">Conrad, Joseph</author>
+        <title level="m" xml:lang="en">Heart of Darkness</title>
+        <date when="1899"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q129778</idno>
+    </bibl>
+ 
+    <bibl xml:id="montgomery_dama_lago">
+        <author ref="#robert_montgomery">Montgomery, Robert</author>
+        <title level="m">La dama del lago</title>
+        <date when="1947"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1884921</idno>
+    </bibl>
+ 
+    <bibl xml:id="joyce_ulises">
+        <author ref="#james_joyce">Joyce, James</author>
+        <title level="m" xml:lang="en">Ulysses</title>
+        <title level="m" type="translated" xml:lang="es">Ulises</title>
+        <date when="1922"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q6511</idno>
+    </bibl>
+ 
+    <bibl xml:id="borges_sur">
+        <author ref="#borges">Borges, Jorge Luis</author>
+        <title level="a">El Sur</title>
+        <date when="1953"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q951413</idno>
+    </bibl>
+ 
+    <bibl xml:id="borges_pierre_menard">
+        <author ref="#borges">Borges, Jorge Luis</author>
+        <title level="a">Pierre Menard, autor del Quijote</title>
+        <date when="1939"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2470062</idno>
+    </bibl>
+ 
+    <bibl xml:id="grass_rodaballo">
+        <author ref="#gunter_grass">Grass, Günter</author>
+        <title level="m">El rodaballo</title>
+        <date when="1977"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q842750</idno>
+    </bibl>
+ 
+    <bibl xml:id="echeverria_autobiograficas">
+        <author ref="#esteban_echeverria">Echeverría, Esteban</author>
+        <title level="m">Páginas autobiográficas</title>
+        <date when="1962"/>
+    </bibl>
+ 
+    <bibl xml:id="echeverria_afectos">
+        <author ref="#esteban_echeverria">Echeverría, Esteban</author>
+        <title level="m">Afectos íntimos</title>
+        <date when="1870"/>
+    </bibl>
+ 
+    <bibl xml:id="ocampo_la_furia">
+        <author ref="#silvina_ocampo">Ocampo, Silvina</author>
+        <title level="m">La furia</title>
+        <date when="1959"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5966785</idno>
+    </bibl>
+ 
+    <bibl xml:id="barthes_plaisir_texte">
+        <author ref="#roland_barthes">Barthes, Roland</author>
+        <title level="m" xml:lang="fr">Le Plaisir du texte</title>
+        <date when="1973"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1214641</idno>
+    </bibl>
+ 
+    <bibl xml:id="fait_divers">
+        <author ref="#silvina_ocampo">Ocampo, Silvina</author>
+        <title level="m" xml:lang="fr">Faits divers de la Terre et du Ciel</title>
+        <date when="1974"/>
+    </bibl>
+ 
+    <bibl xml:id="james_vuelta_tuerca">
+        <author ref="#henry_james">James, Henry</author>
+        <title level="m">Otra vuelta de tuerca</title>
+        <date when="1898"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q625923</idno>
+    </bibl>
+ 
+    <bibl xml:id="james_art_novel">
+        <author ref="#henry_james">James, Henry</author>
+        <title level="m" xml:lang="en">The Art of the Novel: Critical Prefaces</title>
+        <date when="1934"/>
+    </bibl>
+ 
+    <bibl xml:id="barrenechea_lit_fantastica">
+        <author ref="#ana_barrenechea">Barrenechea, Ana María</author>
+        <title level="a">La literatura fantástica: función de los códigos socioculturales en la constitución de un género</title>
+        <title level="j" ref="#revista_sitio">Sitio</title>
+        <biblScope unit="issue">1</biblScope>
+        <date when="1981"/>
+    </bibl>
+ 
+    <bibl xml:id="molloy_exageracion_lenguaje">
+        <author ref="#sylvia_molloy">Molloy, Sylvia</author>
+        <title level="a">Silvina Ocampo: la exageración como lenguaje</title>
+        <date when="1969"/>
+    </bibl>
+ 
+    <bibl xml:id="valery_oeuvres">
+        <author ref="#paul_valery">Valéry, Paul</author>
+        <title level="m" xml:lang="fr">Oeuvres</title>
+        <title level="s" ref="#pleiade">Bibliothèque de la Pléiade</title>
+        <date from="1957" to="1960">1957-1960</date>
+    </bibl>
+ 
+    <bibl xml:id="pleiade">
+        <title level="s" xml:lang="fr">Bibliothèque de la Pléiade</title>
+        <publisher>Gallimard</publisher>
+        <date from="1931"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q856656</idno>
+    </bibl>
+ 
+    <bibl xml:id="dario_poesia">
+        <title level="m">Poesía</title>
+        <author ref="#ruben_dario"/>
+        <editor>Edición de Ernesto Mejía Sánchez; prólogo de Ángel Rama</editor>
+        <date when="1977">1977</date>
+    </bibl>
+ 
+    <bibl xml:id="dario_azul">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Azul...</title>
+        <date when="1888"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q5715218</idno>
+    </bibl>
+ 
+    <bibl xml:id="dario_epistolas">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Epístolas y poemas</title>
+        <date when="1885"/>
+    </bibl>
+ 
+    <bibl xml:id="dario_prosas_profanas">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Prosas profanas y otros poemas</title>
+        <date when="1896"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q30141638</idno>
+    </bibl>
+ 
+    <bibl xml:id="dario_poesias_completas">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Poesías completas</title>
+        <date when="1968"/>
+    </bibl>
+ 
+    <bibl xml:id="dario_cantos">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Cantos de vida y esperanza, los cisnes y otros poemas</title>
+        <date when="1905"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19418810</idno>
+    </bibl>
+ 
+    <bibl xml:id="dario_canto_errante">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">El canto errante</title>
+        <date when="1907"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19435583</idno>
+    </bibl>
+ 
+    <bibl xml:id="baudelaire_mauvais_moine">
+        <author ref="#baudelaire">Baudelaire, Charles</author>
+        <title level="a" xml:lang="fr">Le Mauvais Moine</title>
+        <title level="m" ref="#baudelaire_flores_mal">Les Fleurs du mal</title>
+        <date when="1857"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q19196198</idno>
+    </bibl>
+ 
+    <bibl xml:id="dario_completa">
+        <author ref="#ruben_dario">Darío, Rubén</author>
+        <title level="m">Obras completas</title>
+        <date when="1955">1955</date>
+    </bibl>
+ 
+    <bibl xml:id="urenia_modernismo">
+        <author ref="#henriquez_urenia">Henríquez Ureña, Pedro</author>
+        <title level="m">Breve historia del modernismo</title>
+        <date when="1954"/>
+    </bibl>
+ 
+    <bibl xml:id="paz_cuadrivio">
+        <author ref="#octavio_paz">Paz, Octavio</author>
+        <title level="m">Cuadrivio</title>
+        <date when="1965"/>
+    </bibl>
+
+    <bibl xml:id="deleuze_machines_desirantes">
+        <author ref="#gilles_deleuze">Deleuze, Gilles</author>
+        <author ref="#felix_guattari">Guattari, Félix</author>
+        <title level="a" xml:lang="fr">Les machines désirantes</title>
+        <date when="1972"/>
+    </bibl>
+
+    <bibl xml:id="deleuze_capitalisme_schizo">
+        <author ref="#gilles_deleuze">Deleuze, Gilles</author>
+        <author ref="#felix_guattari">Guattari, Félix</author>
+        <title level="m" xml:lang="fr">Capitalisme et Schizophrénie : L'Anti-Œdipe</title>
+        <date when="1972"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1235943</idno>
+    </bibl>
+
+    <bibl xml:id="borges_inmortal">
+        <author ref="#borges">Borges, Jorge Luis</author>
+        <title level="a">El inmortal</title>
+        <date when="1947"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3821383</idno>
+    </bibl>
+
+    <bibl xml:id="borges_obras_completas">
+        <author ref="#borges">Borges, Jorge Luis</author>
+        <title level="m">Obras completas</title>
+        <date when="1974"/>
+    </bibl>
+
+    <bibl xml:id="steiner_apres_babel">
+        <author ref="#george_steiner">Steiner, George</author>
+        <title level="m" type="translated" xml:lang="fr">Après Babel. Une poétique du dire et de la traduction</title>
+        <date when="1975"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4690472</idno>
+    </bibl>
+
+    <bibl xml:id="forster_poesia">
+        <author ref="#leonard_forster">Forster, Leonard</author>
+        <title level="m">La poesía en lenguas extranjeras</title>
+        <date when="1970"/>
+    </bibl>
+
+    <bibl xml:id="said_oriente">
+        <author ref="#edward_said">Said, Edward</author>
+        <title level="m">Orientalismo</title>
+        <date when="1978"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1574967</idno>
+    </bibl>
+
+    <bibl xml:id="benjamin_tarea_traductor">
+        <author ref="#walter_benjamin">Benjamin, Walter</author>
+        <title level="a">La tarea del traductor</title>
+        <date when="1923"/>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q130329311</idno>
+    </bibl>
+
+    <bibl xml:id="improperios">
+        <title level="m">Improperios</title>
+        <date notBefore="0800" notAfter="0900">Siglo IX</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q283912</idno>
+    </bibl>
+
+    <bibl xml:id="evangelio_san_juan">
+        <author ref="#san_juan_persona">Juan el Evangelista</author>
+        <title level="m">Evangelio según San Juan</title>
+        <date notBefore="0090" notAfter="0100">c. 90-100 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q36766</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_genesis">
+        <author>Anónimo (Tradición Mosaica)</author>
+        <title level="m">Génesis</title>
+        <date notBefore="-0600" notAfter="-0400">c. Siglo VI-V a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q9184</idno>
+    </bibl>
+
+    <bibl xml:id="dos_macabeos">
+        <author>Anónimo (Resumen de la obra de Jasón de Cirene)</author>
+        <title level="m">2 Macabeos</title>
+        <date notBefore="-0150" notAfter="-0120">c. 124 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q209748</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_salmos">
+        <author>Anónimo (Tradición Davídica)</author>
+        <title level="m">Salmos</title>
+        <date notBefore="-1000" notAfter="-0400">c. Siglos X-V a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q41064</idno>
+    </bibl>
+
+    <bibl xml:id="dos_reyes">
+        <author>Anónimo (Tradición de Jeremías)</author>
+        <title level="m">2 Reyes</title>
+        <date notBefore="-0560" notAfter="-0538">c. 560-540 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q209746</idno>
+    </bibl>
+
+    <bibl xml:id="jueces">
+        <author>Anónimo (Tradición de Samuel)</author>
+        <title level="m">Jueces</title>
+        <date notBefore="-0600" notAfter="-0550">c. Siglo VI a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q81240</idno>
+    </bibl>
+
+    <bibl xml:id="apocalipsis">
+        <author>Juan de Patmos</author>
+        <title level="m">Apocalipsis</title>
+        <date notBefore="0090" notAfter="0096">c. 90-96 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q42040</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_jeremias">
+        <author>Anónimo (Tradición de Jeremías)</author>
+        <title level="m">Jeremías</title>
+        <date notBefore="-0626" notAfter="-0587">c. 626-587 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q131590</idno>
+    </bibl>
+
+    <bibl xml:id="sabiduria">
+        <author>Anónimo (Pseudo-Salomón)</author>
+        <title level="m">Sabiduría</title>
+        <date notBefore="-0050" notAfter="-0030">c. Siglo I a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q202135</idno>
+    </bibl>
+
+    <bibl xml:id="proverbios">
+        <author>Anónimo (Tradición de Salomón)</author>
+        <title level="m">Proverbios</title>
+        <date notBefore="-0900" notAfter="-0300">c. Siglos X-IV a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4579</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_lucas">
+        <author ref="#san_lucas">Lucas el Evangelista</author>
+        <title level="m">Lucas</title>
+        <date notBefore="0080" notAfter="0090">c. 80-90 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q39939</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_job">
+        <author>Anónimo</author>
+        <title level="m">Job</title>
+        <date notBefore="-0600" notAfter="-0400">c. Siglo VI-IV a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q4577</idno>
+    </bibl>
+
+    <bibl xml:id="dos_paralipomenos">
+        <author>Anónimo (El Cronista)</author>
+        <title level="m">2 Paralipómenos (2 Crónicas)</title>
+        <date notBefore="-0400" notAfter="-0250">c. 400-250 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q209720</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_deuteronomio">
+        <author>Anónimo (Tradición Mosaica / Deuteronomista)</author>
+        <title level="m">Deuteronomio</title>
+        <date notBefore="-0640" notAfter="-0609">c. Siglo VII a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q42614</idno>
+    </bibl>
+
+    <bibl xml:id="oficio_tinieblas">
+        <title level="m">Oficio de Tinieblas</title>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q602900</idno>
+    </bibl>
+
+    <bibl xml:id="st_brigida_revelaciones">
+        <author ref="#santa_brigida">Santa Brígida de Suecia</author>
+        <title level="m">Revelaciones</title>
+        <date notBefore="1344" notAfter="1373">c. 1344-1373</date>
+    </bibl>
+
+    <bibl xml:id="oficio_siete_dolores">
+        <title level="m">Oficio de los Siete Dolores</title>
+        <date when="1727"/>
+    </bibl>
+
+    <bibl xml:id="biblia_mateo">
+        <author ref="#mateo_apostol">Mateo el Apóstol (Atribuido)</author>
+        <title level="m">Mateo</title>
+        <date notBefore="0080" notAfter="0090">c. 80-90 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q392302</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_romanos">
+        <author ref="#san_pablo_persona">Pablo de Tarso</author>
+        <title level="m">Epístola a los Romanos</title>
+        <date notBefore="0055" notAfter="0058">c. 55-58 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q48203</idno>
+    </bibl>
+
+    <bibl xml:id="oficio_jueves">
+        <title level="m">Oficio Matutino del Jueves Santo</title>
+    </bibl>
+
+    <bibl xml:id="biblia_marcos">
+        <author ref="#marcos_evangelista">Marcos el Evangelista (Atribuido)</author>
+        <title level="m">Marcos</title>
+        <date notBefore="0066" notAfter="0070">c. 66-70 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q107388</idno>
+    </bibl>
+
+    <bibl xml:id="epistola_santiago">
+        <author ref="#santiago_el_justo">Santiago el Justo (Atribuido)</author>
+        <title level="m">Epístola de Santiago</title>
+        <date notBefore="0070" notAfter="0100">c. 70-100 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q131097</idno>
+    </bibl>
+
+    <bibl xml:id="dos_corintios">
+        <author ref="#san_pablo_persona">Pablo de Tarso</author>
+        <title level="m">2 Corintios</title>
+        <date notBefore="0055" notAfter="0057">c. 55-57 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q123808</idno>
+    </bibl>
+
+    <bibl xml:id="paralipomenos">
+        <author>Anónimo (El Cronista)</author>
+        <title level="m">1 Paralipómenos (1 Crónicas)</title>
+        <date notBefore="-0400" notAfter="-0250">c. 400-250 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q161953</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_reyes">
+        <author>Anónimo (Tradición de Jeremías)</author>
+        <title level="m">3 Reyes (1 Reyes)</title>
+        <date notBefore="-0560" notAfter="-0538">c. 560-540 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q131066</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_ezequiel">
+        <author>Anónimo (Tradición de Ezequiel)</author>
+        <title level="m">Ezequiel</title>
+        <date notBefore="-0593" notAfter="-0571">c. 593-571 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q178390</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_eclesiastico">
+        <author>Ben Sira (Jesús ben Sirac)</author>
+        <title level="m">Eclesiástico (Sirácida)</title>
+        <date notBefore="-0190" notAfter="-0175">c. 190-175 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q155980</idno>
+    </bibl>
+
+    <bibl xml:id="vulgata">
+        <author ref="#san_jeronimo">San Jerónimo (Traductor)</author>
+        <title level="m" xml:lang="la">Biblia Sacra Vulgata</title>
+        <title level="m" type="translated" xml:lang="es">Vulgata</title>
+        <date from="0382" to="0405">c. 382-405 d.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q131175</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_exodo">
+        <author>Anónimo (Tradición Mosaica)</author>
+        <title level="m">Éxodo</title>
+        <date notBefore="-0600" notAfter="-0400">c. Siglo VI-V a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q9190</idno>
+    </bibl>
+
+    <bibl xml:id="biblia_zacarias">
+        <author>Anónimo (Tradición de Zacarías)</author>
+        <title level="m">Zacarías</title>
+        <date notBefore="-0520" notAfter="-0400">c. 520-400 a.C.</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q179769</idno>
+    </bibl>
+
+    <bibl xml:id="revista_literal">
+        <title level="j">Literal</title>
+        <editor ref="#german_garcia">García, Germán</editor>
+        <editor ref="#osvaldo_lamborghini">Lamborghini, Osvaldo</editor>
+        <editor ref="#luis_gusman">Gusmán, Luis</editor>
+        <pubPlace ref="#buenos_aires_ciudad">Buenos Aires, Argentina</pubPlace>
+        <date from="1973" to="1977">1973-1977</date>
+        <extent>5 números</extent>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q6107045</idno>
+    </bibl>
+
+    <bibl xml:id="revista_charlie_mensuel">
+        <title level="j" xml:lang="fr">Charlie Mensuel</title>
+        <editor ref="#georges_wolinski">Wolinski, Georges</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1969" to="1986">1969-1986</date>
+        <extent>181 números</extent>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2960874</idno>
+    </bibl>
+
+    <bibl xml:id="revista_cahiers_cinema">
+        <title level="j" xml:lang="fr">Cahiers du Cinéma</title>
+        <editor ref="#andre_bazin">Bazin, André</editor>
+        <editor ref="#jacques_doniol_valcroze">Doniol-Valcroze, Jacques</editor>
+        <editor ref="#joseph_marie_lo_duca">Lo Duca, Joseph-Marie</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1951">1951-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q909176</idno>
+    </bibl>
+
+    <bibl xml:id="revista_iberoamericana">
+        <title level="j">Revista Iberoamericana</title>
+        <editor ref="#alfredo_roggiano">Roggiano, Alfredo A.</editor>
+        <pubPlace ref="#pittsburgh">Pittsburgh, Estados Unidos</pubPlace>
+        <date from="1939">1939-presente</date>
+    </bibl>
+
+    <bibl xml:id="revista_tel_quel">
+        <title level="j" xml:lang="fr">Tel Quel</title>
+        <editor ref="#philippe_sollers">Sollers, Philippe</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1960" to="1982">1960-1982</date>
+        <extent>94 números</extent>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1331414</idno>
+    </bibl>
+
+    <bibl xml:id="revista_communications">
+        <title level="j" xml:lang="fr">Communications</title>
+        <editor ref="#roland_barthes">Barthes, Roland</editor>
+        <editor ref="#edgar_morin">Morin, Edgar</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1961">1961-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2989676</idno>
+    </bibl>
+
+    <bibl xml:id="revista_poetique">
+        <title level="j" xml:lang="fr">Poétique</title>
+        <editor ref="#gerard_genette">Genette, Gérard</editor>
+        <editor ref="#todorov">Todorov, Tzvetan</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1970">1970-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3401121</idno>
+    </bibl>
+
+    <bibl xml:id="revista_ornicar">
+        <title level="j" xml:lang="fr">Ornicar?</title>
+        <editor ref="#jacques_alain_miller">Miller, Jacques-Alain</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1975">1975-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q27716215</idno>
+    </bibl>
+
+    <bibl xml:id="revista_diwan">
+        <title level="j">Diwan</title>
+        <editor ref="#alberto_cardin">Cardín, Alberto</editor>
+        <pubPlace ref="#barcelona">Barcelona, España</pubPlace>
+        <date from="1978" to="1981">1978-1981</date>
+    </bibl>
+
+    <bibl xml:id="diario_figaro">
+        <title level="j">Le Figaro</title>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1826">1826-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q216047</idno>
+    </bibl>
+
+    <bibl xml:id="revista_gil_blas">
+        <title level="j">Gil Blas</title>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1879" to="1940">1879-1940</date>
+        <idno type="URI" subtype="wikipedia">https://en.wikipedia.org/wiki/Gil_Blas_(periodical)</idno>
+    </bibl>
+
+    <bibl xml:id="nueva_gaceta_renana">
+        <title level="j">Nueva Gaceta Renana</title>
+        <editor ref="#karl_marx">Marx, Karl</editor>
+        <pubPlace ref="#colonia_alemania">Colonia, Prusia</pubPlace>
+        <date from="1848" to="1849">1848-1849</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q429850</idno>
+    </bibl>
+
+    <bibl xml:id="diario_le_temps">
+        <title level="j">Le Temps</title>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1861" to="1942">1861-1942</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q639137</idno>
+    </bibl>
+
+    <bibl xml:id="diario_la_prensa">
+        <title level="j">La Prensa</title>
+        <pubPlace ref="#buenos_aires_ciudad">Buenos Aires, Argentina</pubPlace>
+        <date from="1869">1869-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1632268</idno>
+    </bibl>
+
+    <bibl xml:id="diario_la_nacion">
+        <title level="j">La Nación</title>
+        <pubPlace ref="#buenos_aires_ciudad">Buenos Aires, Argentina</pubPlace>
+        <date from="1870">1870-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q1507630</idno>
+    </bibl>
+
+    <bibl xml:id="diario_libre_parole">
+        <title level="j">La Libre Parole</title>
+        <editor ref="#edouard_drumont">Drumont, Édouard</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1892" to="1924">1892-1924</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q3210026</idno>
+    </bibl>
+
+    <bibl xml:id="revista_sur">
+        <title level="j">Sur</title>
+        <editor ref="#victoria_ocampo">Ocampo, Victoria</editor>
+        <pubPlace ref="#buenos_aires_ciudad">Buenos Aires, Argentina</pubPlace>
+        <date from="1931" to="1992">1931-1992</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2269998</idno>
+    </bibl>
+
+    <bibl xml:id="diario_gaulois">
+        <title level="j">Le Gaulois</title>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1868" to="1929">1868-1929</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q2082831</idno>
+    </bibl>
+
+    <bibl xml:id="cahiers_quinzaine">
+        <title level="j" xml:lang="fr">Les Cahiers de la Quinzaine</title>
+        <editor ref="#charles_peguy">Péguy, Charles</editor>
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1900" to="1914">1900-1914</date>
+        <idno type="URI" subtype="wikipedia">https://fr.wikipedia.org/wiki/Cahiers_de_la_Quinzaine</idno>
+    </bibl>
+
+    <bibl xml:id="gonzalez_poesia_argentina">
+        <author ref="#jonio_gonzalez">González, Jonio</author>
+        <title level="a">Poesía argentina: algo huele mal</title>
+        <date when="1981-04"/>
+    </bibl>
+
+    <bibl xml:id="revista_danza_raton">
+        <title level="j">La Danza del Ratón</title>
+        <editor ref="#jonio_gonzalez">González, Jonio</editor>
+        <pubPlace ref="#buenos_aires_ciudad">Buenos Aires, Argentina</pubPlace>
+        <date from="1981-04" to="2001-11">1981-2001</date>
+        <extent>20 números</extent>
+    </bibl>
+
+    <bibl xml:id="revista_litterature">
+        <title level="j" xml:lang="fr">Littérature</title>
+        <editor>Université de Paris VIII</editor> 
+        <pubPlace ref="#paris">París, Francia</pubPlace>
+        <date from="1971">1971-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q15760642</idno>
+    </bibl>
+
+    <bibl xml:id="nueva_narr_hisp">
+        <title level="j">Nueva Narrativa Hispanoamericana</title>
+        <editor>Adelphi University (Helmy F. Giacoman)</editor>
+        <pubPlace ref="#nueva_york">Garden City, Nueva York</pubPlace>
+        <date from="1971" to="1975">1971-1975</date>
+    </bibl>
+
+    <bibl xml:id="jewish_social_studies">
+        <title level="j">Jewish Social Studies</title>
+        <editor>Conference on Jewish Relations</editor>
+        <pubPlace ref="#nueva_york">Nueva York, EE. UU.</pubPlace>
+        <date from="1939">1939-presente</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q15755037</idno>
+    </bibl>
+
+    <bibl xml:id="carrington_abajo">
+        <title level="m" xml:lang="es">Abajo</title>
+        <author ref="#leonora_carrington"/>
+        <date when="1943">1943</date>
+        <idno type="URI" subtype="wikidata">http://www.wikidata.org/entity/Q118274543</idno>
+    </bibl>
+
+    <bibl xml:id="revista_las_moradas">
+        <title level="j">Las Moradas</title>
+        <editor ref="#cesar_moro"/>
+        <pubPlace ref="#lima">Lima, Perú</pubPlace>
+        <date from="1947" to="1949">1947-1949</date>
+    </bibl>
+
+    <bibl xml:id="age_dors">
+        <title level="s" xml:lang="fr">Collection "L'Âge d'or"</title>
+        <editor>Dirigida por Henri Parisot</editor>
+        <publisher ref="#ed_revue_fontaine"/>
+        <date from="1945">1945-presente</date>
+    </bibl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</listBibl>
+
+

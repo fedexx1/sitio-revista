@@ -1,0 +1,18 @@
+# KG Extraction
+kg-gen>=0.1.0
+litellm>=1.0.0
+
+# TEI/XML Processing
+lxml>=4.9.0
+
+# Network Analysis
+networkx>=3.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Visualization (for regenerating HTML)
+# D3.js is loaded via CDN in HTML files
+
+# Optional: for embeddings analysis
+# sentence-transformers>=2.2.0

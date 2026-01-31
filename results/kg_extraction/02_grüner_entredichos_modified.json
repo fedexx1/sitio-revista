@@ -1,0 +1,438 @@
+{
+  "source_file": "02_Eduardo Grüner_Entredichos.txt",
+  "text_id": "02_grüner_entredichos",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:05:45.511104",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 8316,
+  "entities": [
+    "origen",
+    "obligación",
+    "Nietzsche",
+    "musicalidad",
+    "Faulkner",
+    "Borges",
+    "forma",
+    "ut pictura poesis",
+    "goce",
+    "poesía",
+    "pintura",
+    "sujetos",
+    "Joyce",
+    "Eduardo Grüner",
+    "utilidad",
+    "compromiso",
+    "identificaciones",
+    "ideología",
+    "lenguaje",
+    "traición",
+    "Kafka",
+    "esperanza",
+    "Beckett",
+    "sitio",
+    "literariedad",
+    "sentido",
+    "límites",
+    "tierra",
+    "cucaracha",
+    "causa",
+    "real",
+    "transgresión",
+    "esclavitud",
+    "Simónides",
+    "contradicción",
+    "Pound",
+    "Céline",
+    "poder",
+    "nombres",
+    "Valéry",
+    "belleza",
+    "gramática",
+    "fascistas",
+    "literatura",
+    "rapsodas",
+    "muerte",
+    "Estado",
+    "paradoja",
+    "palabra",
+    "escritura",
+    "preguntas",
+    "deseo",
+    "comunicabilidad",
+    "Dios",
+    "experiencia",
+    "razón",
+    "destino",
+    "arte",
+    "saber",
+    "Horacio",
+    "Nada",
+    "ley",
+    "práctica"
+  ],
+  "edges": [
+    "se hizo pagar por",
+    "crea",
+    "se refiere a",
+    "es reverso de",
+    "caracterizó",
+    "produce",
+    "es",
+    "se ejerce sobre",
+    "se intercambia por",
+    "da cuenta de",
+    "no puede hacer",
+    "se definen porque",
+    "es esclava de",
+    "genera",
+    "restringen",
+    "trasciende oposición entre",
+    "igualó métodos de",
+    "afirman",
+    "requiere defensa mediante",
+    "se invoca por",
+    "dijo sobre",
+    "tiene distancia con",
+    "tiene",
+    "está ausente de",
+    "cree que representa",
+    "se transforma en",
+    "se define por",
+    "traiciona",
+    "obliga a decir",
+    "auxilia a",
+    "es autor de",
+    "se formulan en",
+    "compromete en culpabilidad",
+    "se cruza con",
+    "condensó en",
+    "grita en",
+    "habló de",
+    "flexibiliza",
+    "no tiene",
+    "se opone a",
+    "soportan"
+  ],
+  "relations": [
+    {
+      "subject": "Beckett",
+      "predicate": "compromete en culpabilidad",
+      "object": "escritura"
+    },
+    {
+      "subject": "ideología",
+      "predicate": "auxilia a",
+      "object": "literatura"
+    },
+    {
+      "subject": "comunicabilidad",
+      "predicate": "tiene",
+      "object": "límites"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "rencor"
+    },
+    {
+      "subject": "Simónides",
+      "predicate": "igualó métodos de",
+      "object": "poesía"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "trasciende oposición entre",
+      "object": "musicalidad"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "se intercambia por",
+      "object": "sentido"
+    },
+    {
+      "subject": "razón",
+      "predicate": "se opone a",
+      "object": "Estado"
+    },
+    {
+      "subject": "Céline",
+      "predicate": "compromete en culpabilidad",
+      "object": "escritura"
+    },
+    {
+      "subject": "transgresión",
+      "predicate": "flexibiliza",
+      "object": "ley"
+    },
+    {
+      "subject": "forma",
+      "predicate": "produce",
+      "object": "sentido"
+    },
+    {
+      "subject": "origen",
+      "predicate": "está ausente de",
+      "object": "esperanza"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "obliga a decir",
+      "object": "palabra"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "tiene",
+      "object": "causa"
+    },
+    {
+      "subject": "Nietzsche",
+      "predicate": "dijo sobre",
+      "object": "gramática"
+    },
+    {
+      "subject": "sujetos",
+      "predicate": "se definen porque",
+      "object": "lenguaje"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "compromete en culpabilidad",
+      "object": "escritura"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "tiene",
+      "object": "inocencia"
+    },
+    {
+      "subject": "límites",
+      "predicate": "restringen",
+      "object": "experiencia"
+    },
+    {
+      "subject": "saber",
+      "predicate": "se refiere a",
+      "object": "real"
+    },
+    {
+      "subject": "saber",
+      "predicate": "se transforma en",
+      "object": "transgresión"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "traición"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "compromete en culpabilidad",
+      "object": "escritura"
+    },
+    {
+      "subject": "muerte",
+      "predicate": "es",
+      "object": "amo"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se invoca por",
+      "object": "utilidad"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "se intercambia por",
+      "object": "dinero"
+    },
+    {
+      "subject": "Beckett",
+      "predicate": "grita en",
+      "object": "Nada"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "no tiene",
+      "object": "arte"
+    },
+    {
+      "subject": "nombres",
+      "predicate": "afirman",
+      "object": "tierra"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es esclava de",
+      "object": "utilidad"
+    },
+    {
+      "subject": "Joyce",
+      "predicate": "grita en",
+      "object": "Nada"
+    },
+    {
+      "subject": "Simónides",
+      "predicate": "se hizo pagar por",
+      "object": "poesía"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "traiciona",
+      "object": "lenguaje"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "impureza"
+    },
+    {
+      "subject": "deseo",
+      "predicate": "se cruza con",
+      "object": "traición"
+    },
+    {
+      "subject": "poder",
+      "predicate": "se ejerce sobre",
+      "object": "palabra"
+    },
+    {
+      "subject": "Horacio",
+      "predicate": "condensó en",
+      "object": "ut pictura poesis"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "trasciende oposición entre",
+      "object": "saber"
+    },
+    {
+      "subject": "Pound",
+      "predicate": "es",
+      "object": "fascistas"
+    },
+    {
+      "subject": "Céline",
+      "predicate": "es",
+      "object": "fascistas"
+    },
+    {
+      "subject": "Simónides",
+      "predicate": "igualó métodos de",
+      "object": "pintura"
+    },
+    {
+      "subject": "sujetos",
+      "predicate": "soportan",
+      "object": "práctica"
+    },
+    {
+      "subject": "arte",
+      "predicate": "es reverso de",
+      "object": "ideología"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "cree que representa",
+      "object": "real"
+    },
+    {
+      "subject": "Valéry",
+      "predicate": "caracterizó",
+      "object": "literatura"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "grita en",
+      "object": "Nada"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se define por",
+      "object": "literariedad"
+    },
+    {
+      "subject": "preguntas",
+      "predicate": "se formulan en",
+      "object": "sitio"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "insistencia"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "habló de",
+      "object": "cucaracha"
+    },
+    {
+      "subject": "identificaciones",
+      "predicate": "afirman",
+      "object": "tierra"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "seducción"
+    },
+    {
+      "subject": "goce",
+      "predicate": "requiere defensa mediante",
+      "object": "preguntas"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "es autor de",
+      "object": "Entredichos"
+    },
+    {
+      "subject": "compromiso",
+      "predicate": "crea",
+      "object": "obligación"
+    },
+    {
+      "subject": "Faulkner",
+      "predicate": "compromete en culpabilidad",
+      "object": "escritura"
+    },
+    {
+      "subject": "contradicción",
+      "predicate": "genera",
+      "object": "paradoja"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "tiene distancia con",
+      "object": "pintura"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "no puede hacer",
+      "object": "experiencia"
+    },
+    {
+      "subject": "Joyce",
+      "predicate": "compromete en culpabilidad",
+      "object": "escritura"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "amalgama"
+    },
+    {
+      "subject": "Nietzsche",
+      "predicate": "dijo sobre",
+      "object": "Dios"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "da cuenta de",
+      "object": "real"
+    }
+  ],
+  "stats": {
+    "num_entities": 63,
+    "num_edge_types": 41,
+    "num_relations": 63
+  }
+}

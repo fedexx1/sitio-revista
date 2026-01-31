@@ -1,0 +1,912 @@
+{
+  "source_file": "gruner_entredichos_1.txt",
+  "text_id": "gruner_entredichos",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:59.707877",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 8507,
+  "entities": [
+    "M. Blanchot",
+    "forma",
+    "autoexclusión",
+    "negación",
+    "aporía",
+    "compromiso",
+    "inocencia",
+    "prácticas comunitarias",
+    "cucaracha",
+    "transgresión",
+    "amo",
+    "cielo encapotado",
+    "trascendencia",
+    "componenda",
+    "saber de lo real",
+    "Valéry",
+    "belleza",
+    "rapsodas",
+    "palabra",
+    "deseo",
+    "razón",
+    "interrogación",
+    "instancia de lo escrito",
+    "vicio circular",
+    "ventarrones",
+    "corriente",
+    "Borges",
+    "ut pictura poesis",
+    "poesía",
+    "equívocos",
+    "cuerda floja",
+    "traidor",
+    "utilidad social",
+    "lazo",
+    "mundo",
+    "legalidad epistemológica",
+    "Kafka",
+    "goce estético",
+    "Beckett",
+    "intercambio",
+    "Saber",
+    "ausencia de origen",
+    "contradicción",
+    "interpelación",
+    "imagen",
+    "letra",
+    "lugar de lo imposible",
+    "imaginería progresista",
+    "hechizo",
+    "literatura",
+    "estrategia",
+    "fascistas",
+    "imaginario",
+    "ideologías",
+    "estado de sitio",
+    "preguntas",
+    "atadura",
+    "Dios",
+    "destino",
+    "narcisista",
+    "transgresor",
+    "musicalidad",
+    "cuerpo",
+    "géneros",
+    "razón de Estado",
+    "pintura",
+    "unidad",
+    "dinero",
+    "ética del goce",
+    "horror",
+    "mal decir",
+    "Muerte",
+    "lenguaje",
+    "obligaciones",
+    "sentido",
+    "causa",
+    "esclavitud",
+    "Simónides",
+    "certidumbres",
+    "poder decir",
+    "fidelidad",
+    "abismo",
+    "significado",
+    "Pound",
+    "Céline",
+    "violencia amorosa",
+    "herencia",
+    "oposición",
+    "poder",
+    "nombres",
+    "criminal",
+    "paradoja",
+    "culpabilidad",
+    "territorio",
+    "experiencia",
+    "antagonistas",
+    "Mal",
+    "conformidad",
+    "sonido",
+    "práctica",
+    "Nietzsche",
+    "heroico",
+    "riesgo perpetuo",
+    "Faulkner",
+    "círculo vicioso",
+    "costa",
+    "escándalo trágico",
+    "lengua",
+    "sujetos",
+    "Eduardo Grüner",
+    "Joyce",
+    "identificaciones",
+    "moneda",
+    "oscuridad",
+    "cartografías",
+    "malestar",
+    "mercados",
+    "traición",
+    "negativo",
+    "arte por el arte",
+    "esperanza",
+    "sitio",
+    "literariedad",
+    "límites",
+    "tierra",
+    "ímpetus parricidas",
+    "timón roto",
+    "renuncia",
+    "intenciones",
+    "totalitario",
+    "magia",
+    "gramática",
+    "escritura",
+    "comunicabilidad",
+    "servidumbre",
+    "Horacio",
+    "escucha culpabilizada",
+    "Nada",
+    "ley"
+  ],
+  "edges": [
+    "da cuenta de",
+    "no coincide con",
+    "se resuelve en",
+    "busca",
+    "dijo sobre",
+    "es lugar de",
+    "se busca mordiendo contra",
+    "debe ser",
+    "está acosada por",
+    "está entre",
+    "se instala en",
+    "produce",
+    "mantienen",
+    "no existe",
+    "se relaciona con",
+    "se definen porque",
+    "es de",
+    "es desmedido para",
+    "hace esclava a",
+    "no es suficiente para defenderse del",
+    "es pasión por",
+    "es imaginado como",
+    "revela",
+    "tiene abierto",
+    "es de haber encontrado",
+    "está comprometido en",
+    "se caracteriza por",
+    "es",
+    "caracterizó",
+    "no interroga",
+    "aleja de",
+    "se intercambia por",
+    "pierde",
+    "igualó métodos de",
+    "no podría ser",
+    "tiene distancia con",
+    "han cambiado desde",
+    "causa",
+    "rechaza",
+    "se formulan en",
+    "compromete en",
+    "se hurta al asedio de",
+    "grita en",
+    "se transforma de",
+    "se busca bajo",
+    "flexibiliza",
+    "no tiene",
+    "se opone a",
+    "se hizo pagar por",
+    "crea",
+    "es reverso de",
+    "se codifica en",
+    "se busca lejos de",
+    "no puede hacer",
+    "habla de",
+    "se incluye en",
+    "es esclava de",
+    "abre",
+    "está acobardada por",
+    "se invoca su",
+    "trasciende",
+    "afirman",
+    "se define por lo que obliga a decir",
+    "tiene",
+    "es deudora de",
+    "cree que representa",
+    "se busca con",
+    "se transforma en",
+    "es con",
+    "cruza",
+    "se convoca",
+    "es autor de",
+    "pertenece a",
+    "es al",
+    "donan",
+    "condensó en",
+    "hace del",
+    "se resuelve con",
+    "soportan"
+  ],
+  "relations": [
+    {
+      "subject": "práctica",
+      "predicate": "es",
+      "object": "traición"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "habla de",
+      "object": "cucaracha"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "se busca bajo",
+      "object": "cielo encapotado"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "negativo"
+    },
+    {
+      "subject": "autoexclusión",
+      "predicate": "es de",
+      "object": "esperanza"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "es",
+      "object": "narcisista"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "traición"
+    },
+    {
+      "subject": "compromiso",
+      "predicate": "es",
+      "object": "componenda"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "compromete en",
+      "object": "culpabilidad"
+    },
+    {
+      "subject": "territorio",
+      "predicate": "es desmedido para",
+      "object": "cartografías"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "se transforma de",
+      "object": "legalidad epistemológica"
+    },
+    {
+      "subject": "ausencia de origen",
+      "predicate": "causa",
+      "object": "autoexclusión"
+    },
+    {
+      "subject": "Eduardo Grüner",
+      "predicate": "es autor de",
+      "object": "escritura"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "interpelación"
+    },
+    {
+      "subject": "destino",
+      "predicate": "pertenece a",
+      "object": "lengua"
+    },
+    {
+      "subject": "Horacio",
+      "predicate": "condensó en",
+      "object": "ut pictura poesis"
+    },
+    {
+      "subject": "Pound",
+      "predicate": "es",
+      "object": "fascistas"
+    },
+    {
+      "subject": "M. Blanchot",
+      "predicate": "habla de",
+      "object": "lenguaje"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "equívocos"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "se transforma en",
+      "object": "escándalo trágico"
+    },
+    {
+      "subject": "atadura",
+      "predicate": "es de",
+      "object": "escucha culpabilizada"
+    },
+    {
+      "subject": "Mal",
+      "predicate": "es",
+      "object": "mal decir"
+    },
+    {
+      "subject": "poder decir",
+      "predicate": "crea",
+      "object": "lazo"
+    },
+    {
+      "subject": "arte por el arte",
+      "predicate": "es reverso de",
+      "object": "imaginario"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "no podría ser",
+      "object": "inocencia"
+    },
+    {
+      "subject": "imaginería progresista",
+      "predicate": "está acobardada por",
+      "object": "ímpetus parricidas"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "da cuenta de",
+      "object": "malestar"
+    },
+    {
+      "subject": "Muerte",
+      "predicate": "es",
+      "object": "amo"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se caracteriza por",
+      "object": "forma"
+    },
+    {
+      "subject": "conformidad",
+      "predicate": "es con",
+      "object": "saber de lo real"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "se intercambia por",
+      "object": "sentido"
+    },
+    {
+      "subject": "Simónides",
+      "predicate": "se hizo pagar por",
+      "object": "rapsodas"
+    },
+    {
+      "subject": "Céline",
+      "predicate": "compromete en",
+      "object": "culpabilidad"
+    },
+    {
+      "subject": "mercados",
+      "predicate": "han cambiado desde",
+      "object": "rapsodas"
+    },
+    {
+      "subject": "Beckett",
+      "predicate": "compromete en",
+      "object": "culpabilidad"
+    },
+    {
+      "subject": "criminal",
+      "predicate": "pertenece a",
+      "object": "lengua"
+    },
+    {
+      "subject": "lenguaje",
+      "predicate": "tiene",
+      "object": "inocencia"
+    },
+    {
+      "subject": "componenda",
+      "predicate": "es deudora de",
+      "object": "imaginería progresista"
+    },
+    {
+      "subject": "paradoja",
+      "predicate": "se instala en",
+      "object": "cuerda floja"
+    },
+    {
+      "subject": "antagonistas",
+      "predicate": "mantienen",
+      "object": "estado de sitio"
+    },
+    {
+      "subject": "traidor",
+      "predicate": "es",
+      "object": "criminal"
+    },
+    {
+      "subject": "hechizo",
+      "predicate": "es de",
+      "object": "identificaciones"
+    },
+    {
+      "subject": "Borges",
+      "predicate": "compromete en",
+      "object": "culpabilidad"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "círculo vicioso"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "práctica"
+    },
+    {
+      "subject": "moneda",
+      "predicate": "hace esclava a",
+      "object": "literatura"
+    },
+    {
+      "subject": "literariedad",
+      "predicate": "es lugar de",
+      "object": "interrogación"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se convoca",
+      "object": "ideologías"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "rechaza",
+      "object": "poder"
+    },
+    {
+      "subject": "interrogación",
+      "predicate": "no coincide con",
+      "object": "Nada"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se invoca su",
+      "object": "utilidad social"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es esclava de",
+      "object": "intenciones"
+    },
+    {
+      "subject": "Simónides",
+      "predicate": "igualó métodos de",
+      "object": "pintura"
+    },
+    {
+      "subject": "inocencia",
+      "predicate": "cree que representa",
+      "object": "mundo"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "tiene distancia con",
+      "object": "imagen"
+    },
+    {
+      "subject": "poder",
+      "predicate": "es",
+      "object": "poder decir"
+    },
+    {
+      "subject": "Valéry",
+      "predicate": "caracterizó",
+      "object": "literatura"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "se busca lejos de",
+      "object": "costa"
+    },
+    {
+      "subject": "poder decir",
+      "predicate": "crea",
+      "object": "atadura"
+    },
+    {
+      "subject": "unidad",
+      "predicate": "abre",
+      "object": "instancia de lo escrito"
+    },
+    {
+      "subject": "oscuridad",
+      "predicate": "revela",
+      "object": "horror"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "insistencia"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "aporía"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "no tiene",
+      "object": "mundo"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "se busca con",
+      "object": "timón roto"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "no puede hacer",
+      "object": "experiencia"
+    },
+    {
+      "subject": "lugar de lo imposible",
+      "predicate": "cruza",
+      "object": "traición"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "rencor"
+    },
+    {
+      "subject": "experiencia",
+      "predicate": "tiene",
+      "object": "límites"
+    },
+    {
+      "subject": "Faulkner",
+      "predicate": "compromete en",
+      "object": "culpabilidad"
+    },
+    {
+      "subject": "Kafka",
+      "predicate": "grita en",
+      "object": "oscuridad"
+    },
+    {
+      "subject": "nombres",
+      "predicate": "afirman",
+      "object": "tierra"
+    },
+    {
+      "subject": "Joyce",
+      "predicate": "compromete en",
+      "object": "culpabilidad"
+    },
+    {
+      "subject": "traición",
+      "predicate": "es al",
+      "object": "destino"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "tiene",
+      "object": "causa"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "vicio circular"
+    },
+    {
+      "subject": "aporía",
+      "predicate": "es de",
+      "object": "ideologías"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "es imaginado como",
+      "object": "heroico"
+    },
+    {
+      "subject": "sonido",
+      "predicate": "se resuelve en",
+      "object": "musicalidad"
+    },
+    {
+      "subject": "razón de Estado",
+      "predicate": "busca",
+      "object": "amo"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "está comprometido en",
+      "object": "riesgo perpetuo"
+    },
+    {
+      "subject": "magia",
+      "predicate": "es de",
+      "object": "nombres"
+    },
+    {
+      "subject": "escucha culpabilizada",
+      "predicate": "hace del",
+      "object": "compromiso"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "rechaza",
+      "object": "esclavitud"
+    },
+    {
+      "subject": "transgresión",
+      "predicate": "no existe",
+      "object": "ley"
+    },
+    {
+      "subject": "transgresión",
+      "predicate": "flexibiliza",
+      "object": "límites"
+    },
+    {
+      "subject": "negación",
+      "predicate": "es de",
+      "object": "utilidad social"
+    },
+    {
+      "subject": "interrogación",
+      "predicate": "está acosada por",
+      "object": "antagonistas"
+    },
+    {
+      "subject": "sujetos",
+      "predicate": "soportan",
+      "object": "práctica"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "singularidad"
+    },
+    {
+      "subject": "preguntas",
+      "predicate": "se formulan en",
+      "object": "sitio"
+    },
+    {
+      "subject": "Beckett",
+      "predicate": "grita en",
+      "object": "oscuridad"
+    },
+    {
+      "subject": "riesgo perpetuo",
+      "predicate": "aleja de",
+      "object": "conformidad"
+    },
+    {
+      "subject": "Joyce",
+      "predicate": "grita en",
+      "object": "oscuridad"
+    },
+    {
+      "subject": "Dios",
+      "predicate": "se relaciona con",
+      "object": "gramática"
+    },
+    {
+      "subject": "significado",
+      "predicate": "pertenece a",
+      "object": "forma"
+    },
+    {
+      "subject": "compromiso",
+      "predicate": "es con",
+      "object": "obligaciones"
+    },
+    {
+      "subject": "renuncia",
+      "predicate": "es",
+      "object": "herencia"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "amalgama"
+    },
+    {
+      "subject": "lugar de lo imposible",
+      "predicate": "cruza",
+      "object": "renuncia"
+    },
+    {
+      "subject": "comunicabilidad",
+      "predicate": "tiene",
+      "object": "límites"
+    },
+    {
+      "subject": "belleza",
+      "predicate": "se busca mordiendo contra",
+      "object": "corriente"
+    },
+    {
+      "subject": "Simónides",
+      "predicate": "igualó métodos de",
+      "object": "poesía"
+    },
+    {
+      "subject": "sentido",
+      "predicate": "se codifica en",
+      "object": "Saber"
+    },
+    {
+      "subject": "forma",
+      "predicate": "produce",
+      "object": "sentido"
+    },
+    {
+      "subject": "contradicción",
+      "predicate": "se resuelve con",
+      "object": "paradoja"
+    },
+    {
+      "subject": "culpabilidad",
+      "predicate": "pertenece a",
+      "object": "territorio"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "se incluye en",
+      "object": "prácticas comunitarias"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "es",
+      "object": "negación"
+    },
+    {
+      "subject": "oposición",
+      "predicate": "está entre",
+      "object": "sentido"
+    },
+    {
+      "subject": "interpelación",
+      "predicate": "es de",
+      "object": "práctica"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "violencia amorosa"
+    },
+    {
+      "subject": "cuerpo",
+      "predicate": "se opone a",
+      "object": "ventarrones"
+    },
+    {
+      "subject": "estrategia",
+      "predicate": "no es suficiente para defenderse del",
+      "object": "goce estético"
+    },
+    {
+      "subject": "palabra",
+      "predicate": "se intercambia por",
+      "object": "dinero"
+    },
+    {
+      "subject": "imagen",
+      "predicate": "pierde",
+      "object": "unidad"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "trasciende",
+      "object": "oposición"
+    },
+    {
+      "subject": "intenciones",
+      "predicate": "donan",
+      "object": "certidumbres"
+    },
+    {
+      "subject": "literatura",
+      "predicate": "da cuenta de",
+      "object": "razón"
+    },
+    {
+      "subject": "cartografías",
+      "predicate": "pertenece a",
+      "object": "lengua"
+    },
+    {
+      "subject": "escritura",
+      "predicate": "es",
+      "object": "impureza"
+    },
+    {
+      "subject": "intercambio",
+      "predicate": "es pasión por",
+      "object": "palabra"
+    },
+    {
+      "subject": "fidelidad",
+      "predicate": "es al",
+      "object": "deseo"
+    },
+    {
+      "subject": "Céline",
+      "predicate": "es",
+      "object": "fascistas"
+    },
+    {
+      "subject": "interrogación",
+      "predicate": "no coincide con",
+      "object": "certidumbres"
+    },
+    {
+      "subject": "lugar de lo imposible",
+      "predicate": "cruza",
+      "object": "fidelidad"
+    },
+    {
+      "subject": "cuerda floja",
+      "predicate": "tiene abierto",
+      "object": "abismo"
+    },
+    {
+      "subject": "totalitario",
+      "predicate": "se define por lo que obliga a decir",
+      "object": "lenguaje"
+    },
+    {
+      "subject": "oposición",
+      "predicate": "está entre",
+      "object": "sonido"
+    },
+    {
+      "subject": "transgresor",
+      "predicate": "debe ser",
+      "object": "traidor"
+    },
+    {
+      "subject": "letra",
+      "predicate": "se hurta al asedio de",
+      "object": "razón de Estado"
+    },
+    {
+      "subject": "horror",
+      "predicate": "es de haber encontrado",
+      "object": "lugar de lo imposible"
+    },
+    {
+      "subject": "razón de Estado",
+      "predicate": "no interroga",
+      "object": "servidumbre"
+    },
+    {
+      "subject": "Nietzsche",
+      "predicate": "dijo sobre",
+      "object": "Dios"
+    },
+    {
+      "subject": "sujetos",
+      "predicate": "se definen porque",
+      "object": "palabra"
+    }
+  ],
+  "stats": {
+    "num_entities": 139,
+    "num_edge_types": 79,
+    "num_relations": 135
+  }
+}

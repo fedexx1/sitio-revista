@@ -1,0 +1,331 @@
+{
+  "source_file": "06_Graciela A. Lopez_El abanico o la muerte de la vieja.txt",
+  "text_id": "06_lopez_el_abanico_o_la_muerte_de_la_v",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:05:50.557575",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 2968,
+  "entities": [
+    "Graciela A. Lopez",
+    "anteojos",
+    "caderas",
+    "Rubén Torres",
+    "losa",
+    "camión",
+    "papeles",
+    "amigo del volante",
+    "diablo",
+    "oficial",
+    "lentes",
+    "canalla",
+    "mancha de sangre",
+    "máquina",
+    "clavícula",
+    "hombre",
+    "ceremonia",
+    "cigarrillo",
+    "Gladys Contreras",
+    "portafolios",
+    "hojas",
+    "agente de facción",
+    "calzada",
+    "mundo",
+    "Juez",
+    "ruta",
+    "Teresa Ysaurralde",
+    "fecha",
+    "cuatro testigos",
+    "círculo de la muerte",
+    "silla",
+    "testigos",
+    "lado contramano",
+    "María Ruiz",
+    "animal muerto",
+    "interrogatorio",
+    "González",
+    "miedo",
+    "alcohol",
+    "hijos",
+    "cuarto de prueba",
+    "la gente",
+    "Su Señoría",
+    "comisario",
+    "la ciudad",
+    "la muerte",
+    "mujer",
+    "destino",
+    "camionero",
+    "paisaje",
+    "vejez",
+    "planimetría",
+    "expediente",
+    "nombre",
+    "la vieja"
+  ],
+  "edges": [
+    "bajó de",
+    "inicia",
+    "es",
+    "se guarda en",
+    "no aparecieron para",
+    "operó",
+    "presenciaron",
+    "miró sobre",
+    "se convirtió en",
+    "salió de",
+    "abre",
+    "giró",
+    "ocurrió en",
+    "revisó",
+    "tenía",
+    "quedó sobre",
+    "aparece en",
+    "tenía nivel de",
+    "doblaba",
+    "tiene",
+    "pudo más que",
+    "se transformó en",
+    "comentan sobre",
+    "apagó",
+    "sufrió",
+    "apeló a",
+    "es autor de",
+    "pertenece a",
+    "vio",
+    "observaron",
+    "cruzó",
+    "sufrió golpe en",
+    "cruzaba",
+    "dicen sobre",
+    "estaba en",
+    "se desplomó por",
+    "mató a"
+  ],
+  "relations": [
+    {
+      "subject": "Gladys Contreras",
+      "predicate": "es",
+      "object": "testigos"
+    },
+    {
+      "subject": "la vieja",
+      "predicate": "cruzaba",
+      "object": "calzada"
+    },
+    {
+      "subject": "camión",
+      "predicate": "cruzó",
+      "object": "paisaje"
+    },
+    {
+      "subject": "hijos",
+      "predicate": "comentan sobre",
+      "object": "destino"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "bajó de",
+      "object": "camión"
+    },
+    {
+      "subject": "Juez",
+      "predicate": "apagó",
+      "object": "cigarrillo"
+    },
+    {
+      "subject": "Teresa Ysaurralde",
+      "predicate": "es",
+      "object": "testigos"
+    },
+    {
+      "subject": "la muerte",
+      "predicate": "ocurrió en",
+      "object": "la ciudad"
+    },
+    {
+      "subject": "la gente",
+      "predicate": "salió de",
+      "object": "la ciudad"
+    },
+    {
+      "subject": "canalla",
+      "predicate": "mató a",
+      "object": "la vieja"
+    },
+    {
+      "subject": "agente de facción",
+      "predicate": "vio",
+      "object": "la muerte"
+    },
+    {
+      "subject": "González",
+      "predicate": "es",
+      "object": "camionero"
+    },
+    {
+      "subject": "testigos",
+      "predicate": "presenciaron",
+      "object": "la muerte"
+    },
+    {
+      "subject": "María Ruiz",
+      "predicate": "es",
+      "object": "testigos"
+    },
+    {
+      "subject": "alcohol",
+      "predicate": "tenía nivel de",
+      "object": "1,80"
+    },
+    {
+      "subject": "la vieja",
+      "predicate": "sufrió golpe en",
+      "object": "clavícula"
+    },
+    {
+      "subject": "diablo",
+      "predicate": "pudo más que",
+      "object": "comisario"
+    },
+    {
+      "subject": "Rubén Torres",
+      "predicate": "es",
+      "object": "testigos"
+    },
+    {
+      "subject": "Juez",
+      "predicate": "revisó",
+      "object": "hojas"
+    },
+    {
+      "subject": "la vieja",
+      "predicate": "sufrió",
+      "object": "la muerte"
+    },
+    {
+      "subject": "mancha de sangre",
+      "predicate": "estaba en",
+      "object": "lado contramano"
+    },
+    {
+      "subject": "camión",
+      "predicate": "aparece en",
+      "object": "planimetría"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "apeló a",
+      "object": "mundo"
+    },
+    {
+      "subject": "fecha",
+      "predicate": "inicia",
+      "object": "ceremonia"
+    },
+    {
+      "subject": "Juez",
+      "predicate": "giró",
+      "object": "silla"
+    },
+    {
+      "subject": "animal muerto",
+      "predicate": "quedó sobre",
+      "object": "ruta"
+    },
+    {
+      "subject": "lentes",
+      "predicate": "observaron",
+      "object": "camión"
+    },
+    {
+      "subject": "Su Señoría",
+      "predicate": "miró sobre",
+      "object": "anteojos"
+    },
+    {
+      "subject": "la vieja",
+      "predicate": "doblaba",
+      "object": "caderas"
+    },
+    {
+      "subject": "cuarto de prueba",
+      "predicate": "estaba en",
+      "object": "círculo de la muerte"
+    },
+    {
+      "subject": "cuatro testigos",
+      "predicate": "no aparecieron para",
+      "object": "cuarto de prueba"
+    },
+    {
+      "subject": "oficial",
+      "predicate": "operó",
+      "object": "máquina"
+    },
+    {
+      "subject": "losa",
+      "predicate": "abre",
+      "object": "fecha"
+    },
+    {
+      "subject": "la vieja",
+      "predicate": "se convirtió en",
+      "object": "animal muerto"
+    },
+    {
+      "subject": "hombre",
+      "predicate": "se transformó en",
+      "object": "canalla"
+    },
+    {
+      "subject": "la vieja",
+      "predicate": "tenía",
+      "object": "miedo"
+    },
+    {
+      "subject": "losa",
+      "predicate": "tiene",
+      "object": "nombre"
+    },
+    {
+      "subject": "vejez",
+      "predicate": "se desplomó por",
+      "object": "la muerte"
+    },
+    {
+      "subject": "González",
+      "predicate": "es",
+      "object": "amigo del volante"
+    },
+    {
+      "subject": "expediente",
+      "predicate": "se guarda en",
+      "object": "portafolios"
+    },
+    {
+      "subject": "González",
+      "predicate": "apeló a",
+      "object": "diablo"
+    },
+    {
+      "subject": "papeles",
+      "predicate": "dicen sobre",
+      "object": "la vieja"
+    },
+    {
+      "subject": "Graciela A. Lopez",
+      "predicate": "es autor de",
+      "object": "El abanico o la muerte de la vieja"
+    },
+    {
+      "subject": "lado contramano",
+      "predicate": "pertenece a",
+      "object": "González"
+    }
+  ],
+  "stats": {
+    "num_entities": 55,
+    "num_edge_types": 37,
+    "num_relations": 44
+  }
+}

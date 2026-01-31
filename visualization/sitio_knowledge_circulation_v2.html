@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>SITIO Knowledge Circulation v2</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            background: #1a1a2e;
+            color: #eee;
+        }
+        #container {
+            display: flex;
+            height: 100vh;
+        }
+        #graph {
+            flex: 1;
+        }
+        #sidebar {
+            width: 300px;
+            padding: 20px;
+            background: #16213e;
+            overflow-y: auto;
+        }
+        h1 {
+            font-size: 18px;
+            margin: 0 0 8px 0;
+            color: #fff;
+        }
+        h2 {
+            font-size: 14px;
+            margin: 20px 0 10px 0;
+            color: #aaa;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .subtitle {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        .stat {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0;
+            border-bottom: 1px solid #2a2a4a;
+        }
+        .stat-label { color: #888; }
+        .stat-value { color: #fff; font-weight: bold; }
+
+        #tooltip {
+            position: absolute;
+            background: #16213e;
+            border: 1px solid #3a3a5a;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            pointer-events: none;
+            max-width: 300px;
+            z-index: 1000;
+        }
+        .tooltip-title {
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+        .tooltip-row {
+            margin: 4px 0;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <svg id="graph"></svg>
+        <div id="sidebar">
+            <h1>SITIO Knowledge Circulation</h1>
+            <div class="subtitle">
+                How SITIO contributors engage with intellectual figures
+                and what conceptual vocabulary they mobilize.
+                <br><br>
+                <strong>Only teoria/critica texts</strong> (cuentos and poemas excluded)
+            </div>
+
+            <h2>Statistics</h2>
+            <div class="stat">
+                <span class="stat-label">SITIO Contributors</span>
+                <span class="stat-value">13</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Intellectual Figures</span>
+                <span class="stat-value">31</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Concepts</span>
+                <span class="stat-value">79</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Connections</span>
+                <span class="stat-value">174</span>
+            </div>
+
+            <h2>Legend</h2>
+            
+        <div style="margin-bottom:15px;">
+            <div style="font-weight:bold;margin-bottom:8px;">Node Types</div>
+            <div style="display:flex;align-items:center;margin:4px 0;">
+                <div style="width:20px;height:20px;background:#e74c3c;margin-right:8px;border-radius:10px;"></div>
+                <span>Core Editor (4)</span>
+            </div>
+            <div style="display:flex;align-items:center;margin:4px 0;">
+                <div style="width:20px;height:20px;background:#3498db;margin-right:8px;border-radius:10px;"></div>
+                <span>Collaborator (5)</span>
+            </div>
+            <div style="display:flex;align-items:center;margin:4px 0;">
+                <div style="width:20px;height:20px;background:#9b59b6;margin-right:8px;border-radius:10px;"></div>
+                <span>Translated (4)</span>
+            </div>
+            <div style="display:flex;align-items:center;margin:4px 0;">
+                <div style="width:20px;height:20px;background:#2ecc71;margin-right:8px;border-radius:10px;"></div>
+                <span>Intellectual Figure (31)</span>
+            </div>
+            <div style="display:flex;align-items:center;margin:4px 0;">
+                <div style="width:16px;height:16px;background:#f39c12;margin-right:10px;border-radius:3px;"></div>
+                <span>Concept (79)</span>
+            </div>
+        </div>
+    
+
+            <h2>Reading the Graph</h2>
+            <div style="font-size:12px;color:#888;line-height:1.6;">
+                <p><strong>SITIO contributors</strong> (large colored circles) are connected to the <strong>intellectual figures</strong> (green) they discuss.</p>
+                <p><strong>Figures</strong> are connected to <strong>concepts</strong> (orange squares) mobilized in their discussion.</p>
+                <p>Contributors who discuss the same figures will cluster together, revealing intellectual affinities.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="tooltip" style="display:none;"></div>
+
+    <script>
+        const nodes = [{"id": "jorge_jinkis", "label": "Jorge Jinkis", "type": "contributor", "category": "core_editor", "figure_count": 12}, {"id": "eduardo_gruner", "label": "Eduardo Gr\u00fcner", "type": "contributor", "category": "core_editor", "figure_count": 14}, {"id": "luis_gusman", "label": "Luis Gusm\u00e1n", "type": "contributor", "category": "core_editor", "figure_count": 5}, {"id": "pascal_bonitzer", "label": "Pascal Bonitzer", "type": "contributor", "category": "translated", "figure_count": 1}, {"id": "ana_maria_barrenechea", "label": "Ana Mar\u00eda Barrenechea", "type": "contributor", "category": "collaborator", "figure_count": 2}, {"id": "traductores_(ferdydurke)", "label": "Traductores (Ferdydurke)", "type": "contributor", "category": "translated", "figure_count": 1}, {"id": "luis_thonis", "label": "Luis Thonis", "type": "contributor", "category": "core_editor", "figure_count": 7}, {"id": "luis_chitarroni", "label": "Luis Chitarroni", "type": "contributor", "category": "collaborator", "figure_count": 3}, {"id": "enrique_pezzoni", "label": "Enrique Pezzoni", "type": "contributor", "category": "collaborator", "figure_count": 3}, {"id": "omar_borre", "label": "Omar Borr\u00e9", "type": "contributor", "category": "collaborator", "figure_count": 0}, {"id": "sylvia_molloy", "label": "Sylvia Molloy", "type": "contributor", "category": "collaborator", "figure_count": 4}, {"id": "antoine_berman", "label": "Antoine Berman", "type": "contributor", "category": "translated", "figure_count": 7}, {"id": "leo_strauss", "label": "Leo Strauss", "type": "contributor", "category": "translated", "figure_count": 6}, {"id": "martin_lutero", "label": "Mart\u00edn Lutero", "type": "figure", "contributor_count": 1}, {"id": "leon_bloy", "label": "L\u00e9on Bloy", "type": "figure", "contributor_count": 1}, {"id": "samuel_beckett", "label": "Samuel Beckett", "type": "figure", "contributor_count": 4}, {"id": "paul_valery", "label": "Paul Val\u00e9ry", "type": "figure", "contributor_count": 5}, {"id": "ernest_renan", "label": "Ernest Renan", "type": "figure", "contributor_count": 2}, {"id": "leopoldo_lugones", "label": "Leopoldo Lugones", "type": "figure", "contributor_count": 1}, {"id": "jacques_lacan", "label": "Jacques Lacan", "type": "figure", "contributor_count": 1}, {"id": "socrates", "label": "S\u00f3crates", "type": "figure", "contributor_count": 2}, {"id": "jenofonte", "label": "Jenofonte", "type": "figure", "contributor_count": 2}, {"id": "platon", "label": "Plat\u00f3n", "type": "figure", "contributor_count": 4}, {"id": "jorge_luis_borges", "label": "Jorge Luis Borges", "type": "figure", "contributor_count": 8}, {"id": "simonides", "label": "Sim\u00f3nides", "type": "figure", "contributor_count": 1}, {"id": "louis-ferdinand_celine", "label": "Louis-Ferdinand C\u00e9line", "type": "figure", "contributor_count": 1}, {"id": "friedrich_nietzsche", "label": "Friedrich Nietzsche", "type": "figure", "contributor_count": 1}, {"id": "franz_kafka", "label": "Franz Kafka", "type": "figure", "contributor_count": 2}, {"id": "james_joyce", "label": "James Joyce", "type": "figure", "contributor_count": 4}, {"id": "horacio", "label": "Horacio", "type": "figure", "contributor_count": 1}, {"id": "ezra_pound", "label": "Ezra Pound", "type": "figure", "contributor_count": 2}, {"id": "william_faulkner", "label": "William Faulkner", "type": "figure", "contributor_count": 1}, {"id": "gunter_grass", "label": "G\u00fcnter Grass", "type": "figure", "contributor_count": 1}, {"id": "maurice_blanchot", "label": "Maurice Blanchot", "type": "figure", "contributor_count": 1}, {"id": "andre_gide", "label": "Andr\u00e9 Gide", "type": "figure", "contributor_count": 1}, {"id": "stephane_mallarme", "label": "St\u00e9phane Mallarm\u00e9", "type": "figure", "contributor_count": 2}, {"id": "witold_gombrowicz", "label": "Witold Gombrowicz", "type": "figure", "contributor_count": 2}, {"id": "esteban_echeverria", "label": "Esteban Echeverr\u00eda", "type": "figure", "contributor_count": 1}, {"id": "michel_foucault", "label": "Michel Foucault", "type": "figure", "contributor_count": 2}, {"id": "sigmund_freud", "label": "Sigmund Freud", "type": "figure", "contributor_count": 2}, {"id": "ruben_dario", "label": "Rub\u00e9n Dar\u00edo", "type": "figure", "contributor_count": 2}, {"id": "guillermo_cabrera_infante", "label": "Guillermo Cabrera Infante", "type": "figure", "contributor_count": 1}, {"id": "silvina_ocampo", "label": "Silvina Ocampo", "type": "figure", "contributor_count": 1}, {"id": "charles_baudelaire", "label": "Charles Baudelaire", "type": "figure", "contributor_count": 2}, {"id": "esp\u00edritu_santo", "label": "Esp\u00edritu Santo", "type": "concept", "figure_count": 2}, {"id": "retrete", "label": "Retrete", "type": "concept", "figure_count": 1}, {"id": "dinero", "label": "Dinero", "type": "concept", "figure_count": 1}, {"id": "cr\u00edtica", "label": "Cr\u00edtica", "type": "concept", "figure_count": 1}, {"id": "escritura", "label": "Escritura", "type": "concept", "figure_count": 7}, {"id": "felisberto_hern\u00e1ndez", "label": "Felisberto Hern\u00e1ndez", "type": "concept", "figure_count": 3}, {"id": "lengua_extranjera", "label": "Lengua Extranjera", "type": "concept", "figure_count": 1}, {"id": "lazo", "label": "Lazo", "type": "concept", "figure_count": 5}, {"id": "culpabilidad", "label": "Culpabilidad", "type": "concept", "figure_count": 6}, {"id": "oscuridad", "label": "Oscuridad", "type": "concept", "figure_count": 3}, {"id": "cr\u00edtica_literaria", "label": "Cr\u00edtica Literaria", "type": "concept", "figure_count": 2}, {"id": "apreciaci\u00f3n", "label": "Apreciaci\u00f3n", "type": "concept", "figure_count": 1}, {"id": "literatura", "label": "Literatura", "type": "concept", "figure_count": 2}, {"id": "bergson", "label": "Bergson", "type": "concept", "figure_count": 1}, {"id": "memoria", "label": "Memoria", "type": "concept", "figure_count": 1}, {"id": "umbral_del_yo", "label": "Umbral Del Yo", "type": "concept", "figure_count": 1}, {"id": "sexual", "label": "Sexual", "type": "concept", "figure_count": 1}, {"id": "escritor", "label": "Escritor", "type": "concept", "figure_count": 1}, {"id": "libertad", "label": "Libertad", "type": "concept", "figure_count": 1}, {"id": "averroes", "label": "Averroes", "type": "concept", "figure_count": 1}, {"id": "libertad_de_pensamiento", "label": "Libertad De Pensamiento", "type": "concept", "figure_count": 1}, {"id": "luna", "label": "Luna", "type": "concept", "figure_count": 1}, {"id": "moneda", "label": "Moneda", "type": "concept", "figure_count": 1}, {"id": "cient\u00edfico", "label": "Cient\u00edfico", "type": "concept", "figure_count": 1}, {"id": "poes\u00eda", "label": "Poes\u00eda", "type": "concept", "figure_count": 1}, {"id": "pintura", "label": "Pintura", "type": "concept", "figure_count": 1}, {"id": "rapsodas", "label": "Rapsodas", "type": "concept", "figure_count": 1}, {"id": "fascistas", "label": "Fascistas", "type": "concept", "figure_count": 2}, {"id": "gram\u00e1tica", "label": "Gram\u00e1tica", "type": "concept", "figure_count": 1}, {"id": "dios", "label": "Dios", "type": "concept", "figure_count": 1}, {"id": "biathanatos", "label": "Biathanatos", "type": "concept", "figure_count": 1}, {"id": "abanico_de_explicaciones_posibles", "label": "Abanico De Explicaciones Posibles", "type": "concept", "figure_count": 1}, {"id": "ensayos", "label": "Ensayos", "type": "concept", "figure_count": 1}, {"id": "leyenda", "label": "Leyenda", "type": "concept", "figure_count": 1}, {"id": "las_ruinas_circulares", "label": "Las Ruinas Circulares", "type": "concept", "figure_count": 1}, {"id": "ficciones", "label": "Ficciones", "type": "concept", "figure_count": 1}, {"id": "el_zahir", "label": "El Zahir", "type": "concept", "figure_count": 1}, {"id": "anagrama", "label": "Anagrama", "type": "concept", "figure_count": 1}, {"id": "juan_garc\u00eda_ponce", "label": "Juan Garc\u00eda Ponce", "type": "concept", "figure_count": 1}, {"id": "banda_oriental", "label": "Banda Oriental", "type": "concept", "figure_count": 1}, {"id": "biblioteca", "label": "Biblioteca", "type": "concept", "figure_count": 1}, {"id": "caos", "label": "Caos", "type": "concept", "figure_count": 1}, {"id": "libros", "label": "Libros", "type": "concept", "figure_count": 1}, {"id": "narrador", "label": "Narrador", "type": "concept", "figure_count": 1}, {"id": "proust", "label": "Proust", "type": "concept", "figure_count": 1}, {"id": "el_aleph", "label": "El Aleph", "type": "concept", "figure_count": 1}, {"id": "olvido", "label": "Olvido", "type": "concept", "figure_count": 1}, {"id": "el_sur", "label": "El Sur", "type": "concept", "figure_count": 1}, {"id": "pierre_menard,_autor_del_quijote", "label": "Pierre Menard, Autor Del Quijote", "type": "concept", "figure_count": 1}, {"id": "faits_divers_de_la_terre_et_du_ciel", "label": "Faits Divers De La Terre Et Du Ciel", "type": "concept", "figure_count": 1}, {"id": "el_inmortal", "label": "El Inmortal", "type": "concept", "figure_count": 1}, {"id": "cucaracha", "label": "Cucaracha", "type": "concept", "figure_count": 1}, {"id": "ut_pictura_poesis", "label": "Ut Pictura Poesis", "type": "concept", "figure_count": 1}, {"id": "la_habana_para_un_infante_difunto", "label": "La Habana Para Un Infante Difunto", "type": "concept", "figure_count": 2}, {"id": "utop\u00eda", "label": "Utop\u00eda", "type": "concept", "figure_count": 1}, {"id": "parodia", "label": "Parodia", "type": "concept", "figure_count": 1}, {"id": "picaresca", "label": "Picaresca", "type": "concept", "figure_count": 1}, {"id": "the_argument_and_the_action_of_plato's_laws", "label": "The Argument And The Action Of Plato'S Laws", "type": "concept", "figure_count": 2}, {"id": "banquete", "label": "Banquete", "type": "concept", "figure_count": 2}, {"id": "atenas", "label": "Atenas", "type": "concept", "figure_count": 2}, {"id": "teatro_de_m\u00e1scaras", "label": "Teatro De M\u00e1scaras", "type": "concept", "figure_count": 1}, {"id": "letra_y_el_deseo", "label": "Letra Y El Deseo", "type": "concept", "figure_count": 1}, {"id": "hobbes", "label": "Hobbes", "type": "concept", "figure_count": 1}, {"id": "alemania", "label": "Alemania", "type": "concept", "figure_count": 1}, {"id": "estados_unidos", "label": "Estados Unidos", "type": "concept", "figure_count": 1}, {"id": "arist\u00f3teles", "label": "Arist\u00f3teles", "type": "concept", "figure_count": 1}, {"id": "hilail_gildin", "label": "Hilail Gildin", "type": "concept", "figure_count": 1}, {"id": "spinoza", "label": "Spinoza", "type": "concept", "figure_count": 1}, {"id": "maquiavelo", "label": "Maquiavelo", "type": "concept", "figure_count": 1}, {"id": "tuc\u00eddides", "label": "Tuc\u00eddides", "type": "concept", "figure_count": 1}, {"id": "nueva_york", "label": "Nueva York", "type": "concept", "figure_count": 3}, {"id": "basic_books", "label": "Basic Books", "type": "concept", "figure_count": 1}, {"id": "political_science", "label": "Political Science", "type": "concept", "figure_count": 1}, {"id": "pr\u00f3logo", "label": "Pr\u00f3logo", "type": "concept", "figure_count": 1}, {"id": "g\u00e9nero", "label": "G\u00e9nero", "type": "concept", "figure_count": 1}, {"id": "prosas_profanas", "label": "Prosas Profanas", "type": "concept", "figure_count": 1}, {"id": "modernismo", "label": "Modernismo", "type": "concept", "figure_count": 1}, {"id": "divagaci\u00f3n", "label": "Divagaci\u00f3n", "type": "concept", "figure_count": 1}, {"id": "hugo", "label": "Hugo", "type": "concept", "figure_count": 1}];
+        const edges = [{"source": "jorge_jinkis", "target": "martin_lutero", "type": "discusses", "predicate_count": 3}, {"source": "jorge_jinkis", "target": "leon_bloy", "type": "discusses", "predicate_count": 3}, {"source": "jorge_jinkis", "target": "samuel_beckett", "type": "discusses", "predicate_count": 2}, {"source": "jorge_jinkis", "target": "paul_valery", "type": "discusses", "predicate_count": 2}, {"source": "jorge_jinkis", "target": "ernest_renan", "type": "discusses", "predicate_count": 2}, {"source": "jorge_jinkis", "target": "leo_strauss", "type": "discusses", "predicate_count": 27}, {"source": "jorge_jinkis", "target": "leopoldo_lugones", "type": "discusses", "predicate_count": 2}, {"source": "jorge_jinkis", "target": "jacques_lacan", "type": "discusses", "predicate_count": 2}, {"source": "jorge_jinkis", "target": "socrates", "type": "discusses", "predicate_count": 6}, {"source": "jorge_jinkis", "target": "jenofonte", "type": "discusses", "predicate_count": 5}, {"source": "jorge_jinkis", "target": "platon", "type": "discusses", "predicate_count": 2}, {"source": "jorge_jinkis", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 1}, {"source": "eduardo_gruner", "target": "samuel_beckett", "type": "discusses", "predicate_count": 5}, {"source": "eduardo_gruner", "target": "simonides", "type": "discusses", "predicate_count": 7}, {"source": "eduardo_gruner", "target": "louis-ferdinand_celine", "type": "discusses", "predicate_count": 5}, {"source": "eduardo_gruner", "target": "friedrich_nietzsche", "type": "discusses", "predicate_count": 4}, {"source": "eduardo_gruner", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 3}, {"source": "eduardo_gruner", "target": "franz_kafka", "type": "discusses", "predicate_count": 7}, {"source": "eduardo_gruner", "target": "james_joyce", "type": "discusses", "predicate_count": 5}, {"source": "eduardo_gruner", "target": "horacio", "type": "discusses", "predicate_count": 3}, {"source": "eduardo_gruner", "target": "ezra_pound", "type": "discusses", "predicate_count": 3}, {"source": "eduardo_gruner", "target": "paul_valery", "type": "discusses", "predicate_count": 3}, {"source": "eduardo_gruner", "target": "william_faulkner", "type": "discusses", "predicate_count": 3}, {"source": "eduardo_gruner", "target": "gunter_grass", "type": "discusses", "predicate_count": 1}, {"source": "eduardo_gruner", "target": "leo_strauss", "type": "discusses", "predicate_count": 1}, {"source": "eduardo_gruner", "target": "maurice_blanchot", "type": "discusses", "predicate_count": 2}, {"source": "luis_gusman", "target": "platon", "type": "discusses", "predicate_count": 6}, {"source": "luis_gusman", "target": "andre_gide", "type": "discusses", "predicate_count": 4}, {"source": "luis_gusman", "target": "stephane_mallarme", "type": "discusses", "predicate_count": 2}, {"source": "luis_gusman", "target": "witold_gombrowicz", "type": "discusses", "predicate_count": 5}, {"source": "luis_gusman", "target": "esteban_echeverria", "type": "discusses", "predicate_count": 8}, {"source": "pascal_bonitzer", "target": "michel_foucault", "type": "discusses", "predicate_count": 2}, {"source": "ana_maria_barrenechea", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 5}, {"source": "ana_maria_barrenechea", "target": "sigmund_freud", "type": "discusses", "predicate_count": 1}, {"source": "traductores_(ferdydurke)", "target": "witold_gombrowicz", "type": "discusses", "predicate_count": 8}, {"source": "luis_thonis", "target": "franz_kafka", "type": "discusses", "predicate_count": 2}, {"source": "luis_thonis", "target": "samuel_beckett", "type": "discusses", "predicate_count": 2}, {"source": "luis_thonis", "target": "paul_valery", "type": "discusses", "predicate_count": 3}, {"source": "luis_thonis", "target": "ruben_dario", "type": "discusses", "predicate_count": 1}, {"source": "luis_thonis", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 13}, {"source": "luis_thonis", "target": "james_joyce", "type": "discusses", "predicate_count": 3}, {"source": "luis_thonis", "target": "sigmund_freud", "type": "discusses", "predicate_count": 1}, {"source": "luis_chitarroni", "target": "guillermo_cabrera_infante", "type": "discusses", "predicate_count": 13}, {"source": "luis_chitarroni", "target": "james_joyce", "type": "discusses", "predicate_count": 1}, {"source": "luis_chitarroni", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 2}, {"source": "enrique_pezzoni", "target": "silvina_ocampo", "type": "discusses", "predicate_count": 24}, {"source": "enrique_pezzoni", "target": "michel_foucault", "type": "discusses", "predicate_count": 1}, {"source": "enrique_pezzoni", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 2}, {"source": "sylvia_molloy", "target": "charles_baudelaire", "type": "discusses", "predicate_count": 3}, {"source": "sylvia_molloy", "target": "ruben_dario", "type": "discusses", "predicate_count": 32}, {"source": "sylvia_molloy", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 1}, {"source": "sylvia_molloy", "target": "paul_valery", "type": "discusses", "predicate_count": 1}, {"source": "antoine_berman", "target": "james_joyce", "type": "discusses", "predicate_count": 1}, {"source": "antoine_berman", "target": "paul_valery", "type": "discusses", "predicate_count": 1}, {"source": "antoine_berman", "target": "samuel_beckett", "type": "discusses", "predicate_count": 2}, {"source": "antoine_berman", "target": "stephane_mallarme", "type": "discusses", "predicate_count": 1}, {"source": "antoine_berman", "target": "charles_baudelaire", "type": "discusses", "predicate_count": 1}, {"source": "antoine_berman", "target": "ezra_pound", "type": "discusses", "predicate_count": 1}, {"source": "antoine_berman", "target": "platon", "type": "discusses", "predicate_count": 1}, {"source": "leo_strauss", "target": "platon", "type": "discusses", "predicate_count": 4}, {"source": "leo_strauss", "target": "leo_strauss", "type": "discusses", "predicate_count": 18}, {"source": "leo_strauss", "target": "jenofonte", "type": "discusses", "predicate_count": 3}, {"source": "leo_strauss", "target": "ernest_renan", "type": "discusses", "predicate_count": 1}, {"source": "leo_strauss", "target": "socrates", "type": "discusses", "predicate_count": 7}, {"source": "leo_strauss", "target": "jorge_luis_borges", "type": "discusses", "predicate_count": 1}, {"source": "martin_lutero", "target": "esp\u00edritu_santo", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "martin_lutero", "target": "retrete", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "leon_bloy", "target": "dinero", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "leon_bloy", "target": "esp\u00edritu_santo", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "samuel_beckett", "target": "cr\u00edtica", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "samuel_beckett", "target": "escritura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "samuel_beckett", "target": "felisberto_hern\u00e1ndez", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "samuel_beckett", "target": "lengua_extranjera", "type": "associated_with", "contributors": ["Antoine Berman"]}, {"source": "samuel_beckett", "target": "lazo", "type": "associated_with", "contributors": ["Antoine Berman"]}, {"source": "samuel_beckett", "target": "culpabilidad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "samuel_beckett", "target": "oscuridad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "samuel_beckett", "target": "cr\u00edtica_literaria", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "paul_valery", "target": "apreciaci\u00f3n", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "paul_valery", "target": "literatura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "paul_valery", "target": "bergson", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "paul_valery", "target": "memoria", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "paul_valery", "target": "umbral_del_yo", "type": "associated_with", "contributors": ["Sylvia Molloy"]}, {"source": "paul_valery", "target": "sexual", "type": "associated_with", "contributors": ["Antoine Berman"]}, {"source": "paul_valery", "target": "escritor", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "ernest_renan", "target": "libertad", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "ernest_renan", "target": "averroes", "type": "associated_with", "contributors": ["Leo Strauss"]}, {"source": "ernest_renan", "target": "libertad_de_pensamiento", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "leopoldo_lugones", "target": "luna", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "leopoldo_lugones", "target": "moneda", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "jacques_lacan", "target": "cient\u00edfico", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "jacques_lacan", "target": "cr\u00edtica_literaria", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "simonides", "target": "poes\u00eda", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "simonides", "target": "pintura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "simonides", "target": "rapsodas", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "louis-ferdinand_celine", "target": "escritura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "louis-ferdinand_celine", "target": "fascistas", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "louis-ferdinand_celine", "target": "culpabilidad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "friedrich_nietzsche", "target": "gram\u00e1tica", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "friedrich_nietzsche", "target": "dios", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "jorge_luis_borges", "target": "escritura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "jorge_luis_borges", "target": "biathanatos", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "jorge_luis_borges", "target": "abanico_de_explicaciones_posibles", "type": "associated_with", "contributors": ["Ana Mar\u00eda Barrenechea"]}, {"source": "jorge_luis_borges", "target": "ensayos", "type": "associated_with", "contributors": ["Ana Mar\u00eda Barrenechea"]}, {"source": "jorge_luis_borges", "target": "leyenda", "type": "associated_with", "contributors": ["Ana Mar\u00eda Barrenechea"]}, {"source": "jorge_luis_borges", "target": "las_ruinas_circulares", "type": "associated_with", "contributors": ["Ana Mar\u00eda Barrenechea"]}, {"source": "jorge_luis_borges", "target": "ficciones", "type": "associated_with", "contributors": ["Ana Mar\u00eda Barrenechea"]}, {"source": "jorge_luis_borges", "target": "el_zahir", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "anagrama", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "juan_garc\u00eda_ponce", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "banda_oriental", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "biblioteca", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "caos", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "libros", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "narrador", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "proust", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "el_aleph", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "felisberto_hern\u00e1ndez", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "olvido", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "jorge_luis_borges", "target": "el_sur", "type": "associated_with", "contributors": ["Luis Chitarroni"]}, {"source": "jorge_luis_borges", "target": "pierre_menard,_autor_del_quijote", "type": "associated_with", "contributors": ["Luis Chitarroni"]}, {"source": "jorge_luis_borges", "target": "faits_divers_de_la_terre_et_du_ciel", "type": "associated_with", "contributors": ["Enrique Pezzoni"]}, {"source": "jorge_luis_borges", "target": "el_inmortal", "type": "associated_with", "contributors": ["Sylvia Molloy"]}, {"source": "jorge_luis_borges", "target": "culpabilidad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "franz_kafka", "target": "escritura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "franz_kafka", "target": "cucaracha", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "franz_kafka", "target": "culpabilidad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "franz_kafka", "target": "oscuridad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "horacio", "target": "ut_pictura_poesis", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "ezra_pound", "target": "fascistas", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "ezra_pound", "target": "lazo", "type": "associated_with", "contributors": ["Antoine Berman"]}, {"source": "william_faulkner", "target": "escritura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "william_faulkner", "target": "culpabilidad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "james_joyce", "target": "escritura", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "james_joyce", "target": "felisberto_hern\u00e1ndez", "type": "associated_with", "contributors": ["Luis Thonis"]}, {"source": "james_joyce", "target": "la_habana_para_un_infante_difunto", "type": "associated_with", "contributors": ["Luis Chitarroni"]}, {"source": "james_joyce", "target": "lazo", "type": "associated_with", "contributors": ["Antoine Berman"]}, {"source": "james_joyce", "target": "culpabilidad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "james_joyce", "target": "oscuridad", "type": "associated_with", "contributors": ["Eduardo Gr\u00fcner"]}, {"source": "platon", "target": "utop\u00eda", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "platon", "target": "parodia", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "platon", "target": "picaresca", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "platon", "target": "the_argument_and_the_action_of_plato's_laws", "type": "associated_with", "contributors": ["Jorge Jinkis"]}, {"source": "platon", "target": "banquete", "type": "associated_with", "contributors": ["Leo Strauss"]}, {"source": "platon", "target": "atenas", "type": "associated_with", "contributors": ["Leo Strauss"]}, {"source": "andre_gide", "target": "teatro_de_m\u00e1scaras", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "andre_gide", "target": "letra_y_el_deseo", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "stephane_mallarme", "target": "literatura", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "stephane_mallarme", "target": "lazo", "type": "associated_with", "contributors": ["Antoine Berman"]}, {"source": "leo_strauss", "target": "hobbes", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "alemania", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "estados_unidos", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "arist\u00f3teles", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "hilail_gildin", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "spinoza", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "maquiavelo", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "tuc\u00eddides", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "nueva_york", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "leo_strauss", "target": "the_argument_and_the_action_of_plato's_laws", "type": "associated_with", "contributors": ["Leo Strauss"]}, {"source": "socrates", "target": "nueva_york", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "socrates", "target": "basic_books", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "socrates", "target": "banquete", "type": "associated_with", "contributors": ["Leo Strauss"]}, {"source": "socrates", "target": "atenas", "type": "associated_with", "contributors": ["Leo Strauss"]}, {"source": "jenofonte", "target": "political_science", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "jenofonte", "target": "nueva_york", "type": "associated_with", "contributors": ["Leo Strauss", "Jorge Jinkis"]}, {"source": "witold_gombrowicz", "target": "escritura", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "witold_gombrowicz", "target": "pr\u00f3logo", "type": "associated_with", "contributors": ["Luis Gusm\u00e1n"]}, {"source": "witold_gombrowicz", "target": "g\u00e9nero", "type": "associated_with", "contributors": ["Traductores (Ferdydurke)"]}, {"source": "ruben_dario", "target": "prosas_profanas", "type": "associated_with", "contributors": ["Sylvia Molloy"]}, {"source": "ruben_dario", "target": "modernismo", "type": "associated_with", "contributors": ["Sylvia Molloy"]}, {"source": "ruben_dario", "target": "divagaci\u00f3n", "type": "associated_with", "contributors": ["Sylvia Molloy"]}, {"source": "guillermo_cabrera_infante", "target": "la_habana_para_un_infante_difunto", "type": "associated_with", "contributors": ["Luis Chitarroni"]}, {"source": "silvina_ocampo", "target": "enrique_pezzoni", "type": "associated_with", "contributors": ["Enrique Pezzoni"]}, {"source": "charles_baudelaire", "target": "hugo", "type": "associated_with", "contributors": ["Sylvia Molloy"]}, {"source": "charles_baudelaire", "target": "lazo", "type": "associated_with", "contributors": ["Antoine Berman"]}];
+
+        const colors = {"core_editor": "#e74c3c", "collaborator": "#3498db", "translated": "#9b59b6", "figure": "#2ecc71", "concept": "#f39c12"};
+
+        const width = window.innerWidth - 300;
+        const height = window.innerHeight;
+
+        const svg = d3.select('#graph')
+            .attr('width', width)
+            .attr('height', height);
+
+        const g = svg.append('g');
+
+        // Zoom
+        svg.call(d3.zoom()
+            .scaleExtent([0.1, 4])
+            .on('zoom', (e) => g.attr('transform', e.transform)));
+
+        // Force simulation with stronger separation
+        const simulation = d3.forceSimulation(nodes)
+            .force('link', d3.forceLink(edges).id(d => d.id).distance(d => {
+                if (d.type === 'discusses') return 120;
+                return 80;
+            }))
+            .force('charge', d3.forceManyBody().strength(d => {
+                if (d.type === 'contributor') return -500;
+                if (d.type === 'figure') return -300;
+                return -100;
+            }))
+            .force('center', d3.forceCenter(width/2, height/2))
+            .force('collision', d3.forceCollide(d => {
+                if (d.type === 'contributor') return 50;
+                if (d.type === 'figure') return 30;
+                return 15;
+            }));
+
+        // Draw edges
+        const link = g.append('g').selectAll('line').data(edges).join('line')
+            .attr('stroke', d => d.type === 'discusses' ? '#666' : '#444')
+            .attr('stroke-width', d => d.type === 'discusses' ? 2 : 1)
+            .attr('stroke-opacity', 0.6);
+
+        // Draw nodes
+        const node = g.append('g').selectAll('g').data(nodes).join('g')
+            .call(d3.drag()
+                .on('start', dragstarted)
+                .on('drag', dragged)
+                .on('end', dragended));
+
+        // Contributor nodes (circles)
+        node.filter(d => d.type === 'contributor')
+            .append('circle')
+            .attr('r', d => 20 + d.figure_count * 2)
+            .attr('fill', d => colors[d.category] || '#666')
+            .attr('stroke', '#fff')
+            .attr('stroke-width', 2);
+
+        // Figure nodes (circles)
+        node.filter(d => d.type === 'figure')
+            .append('circle')
+            .attr('r', d => 12 + d.contributor_count * 3)
+            .attr('fill', colors.figure)
+            .attr('stroke', '#fff')
+            .attr('stroke-width', 1.5);
+
+        // Concept nodes (squares)
+        node.filter(d => d.type === 'concept')
+            .append('rect')
+            .attr('width', d => 10 + d.figure_count * 3)
+            .attr('height', d => 10 + d.figure_count * 3)
+            .attr('x', d => -(10 + d.figure_count * 3) / 2)
+            .attr('y', d => -(10 + d.figure_count * 3) / 2)
+            .attr('fill', colors.concept)
+            .attr('stroke', '#fff')
+            .attr('stroke-width', 1);
+
+        // Labels
+        node.append('text')
+            .text(d => d.label)
+            .attr('x', d => {
+                if (d.type === 'contributor') return 25 + d.figure_count * 2;
+                if (d.type === 'figure') return 15 + d.contributor_count * 3;
+                return 10 + d.figure_count * 2;
+            })
+            .attr('y', 4)
+            .attr('font-size', d => d.type === 'contributor' ? '13px' : d.type === 'figure' ? '11px' : '10px')
+            .attr('fill', '#fff')
+            .attr('font-weight', d => d.type === 'contributor' ? 'bold' : 'normal');
+
+        // Tooltip
+        const tooltip = d3.select('#tooltip');
+
+        node.on('mouseover', (event, d) => {
+            let content = `<div class="tooltip-title">${d.label}</div>`;
+
+            if (d.type === 'contributor') {
+                content += `<div class="tooltip-row"><strong>Role:</strong> ${d.category.replace('_', ' ')}</div>`;
+                content += `<div class="tooltip-row"><strong>Figures discussed:</strong> ${d.figure_count}</div>`;
+            } else if (d.type === 'figure') {
+                content += `<div class="tooltip-row"><strong>Type:</strong> Intellectual Figure</div>`;
+                content += `<div class="tooltip-row"><strong>Discussed by:</strong> ${d.contributor_count} contributors</div>`;
+            } else {
+                content += `<div class="tooltip-row"><strong>Type:</strong> Concept</div>`;
+                content += `<div class="tooltip-row"><strong>Associated with:</strong> ${d.figure_count} figures</div>`;
+            }
+
+            tooltip.style('display', 'block')
+                .style('left', (event.pageX + 15) + 'px')
+                .style('top', (event.pageY + 15) + 'px')
+                .html(content);
+        }).on('mouseout', () => tooltip.style('display', 'none'));
+
+        // Simulation tick
+        simulation.on('tick', () => {
+            link
+                .attr('x1', d => d.source.x)
+                .attr('y1', d => d.source.y)
+                .attr('x2', d => d.target.x)
+                .attr('y2', d => d.target.y);
+            node.attr('transform', d => `translate(${d.x},${d.y})`);
+        });
+
+        function dragstarted(event) {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            event.subject.fx = event.subject.x;
+            event.subject.fy = event.subject.y;
+        }
+
+        function dragged(event) {
+            event.subject.fx = event.x;
+            event.subject.fy = event.y;
+        }
+
+        function dragended(event) {
+            if (!event.active) simulation.alphaTarget(0);
+            event.subject.fx = null;
+            event.subject.fy = null;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,922 @@
+{
+  "source_file": "14_Luis Gusmán_El hombre de los gansos.txt",
+  "text_id": "14_gusmán_el_hombre_de_los_gansos",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:09:46.818575",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 12028,
+  "entities": [
+    "plumas",
+    "cuello",
+    "pollo",
+    "madre",
+    "trampa de juego",
+    "graznidos",
+    "videncia",
+    "ventanilla",
+    "espejo",
+    "donante",
+    "pavo",
+    "patos",
+    "vino",
+    "grasa",
+    "ojos acamaronados",
+    "camisa",
+    "Luis Gusmán",
+    "buche",
+    "morador",
+    "oro",
+    "sueño",
+    "partida de cartas",
+    "reloj",
+    "mitología",
+    "pétalos",
+    "jamón",
+    "maíz",
+    "insecto",
+    "nieve",
+    "damas de encajes",
+    "iglesia",
+    "latas de conserva",
+    "aves de corral",
+    "piel",
+    "latidos",
+    "restaurant",
+    "anciana",
+    "cortejo fúnebre",
+    "mujer",
+    "palacio",
+    "baño de damas",
+    "bahía",
+    "garzas",
+    "gansos",
+    "papeles",
+    "perla",
+    "Corazón Sencillo",
+    "medicina",
+    "fracs",
+    "marinos",
+    "hombre del gaznate",
+    "faroles",
+    "buches",
+    "vicio",
+    "caballo",
+    "selva",
+    "laberinto",
+    "corazón",
+    "hombre servil",
+    "deudos",
+    "olvido",
+    "adoquines",
+    "estanque",
+    "trasplante",
+    "pesadilla",
+    "fábulas",
+    "alma",
+    "aves",
+    "ventana",
+    "médico",
+    "tratamiento",
+    "calles",
+    "espada",
+    "aro collar",
+    "brumas",
+    "estación",
+    "virtud",
+    "sombras",
+    "repisa",
+    "tranvía",
+    "garguero",
+    "orejas",
+    "cogote",
+    "botes de goma",
+    "órgano",
+    "almanaque",
+    "tumor inoperable",
+    "centauro",
+    "granja",
+    "Cuentos de la Selva",
+    "granos",
+    "labios carnosos",
+    "pecado",
+    "animal de lodo",
+    "cabeza",
+    "sangre",
+    "gotas vidriosas",
+    "pingüinos",
+    "espejo estancado",
+    "choclo",
+    "afrenta",
+    "caballeros",
+    "arrabales",
+    "cristal nocturno",
+    "cabeza archimboldesca",
+    "agua",
+    "difunto",
+    "muerte",
+    "lago",
+    "bailarinas",
+    "fiambres",
+    "baile",
+    "montañas",
+    "secreto",
+    "bolsa plástica",
+    "negocio",
+    "mesas blancas",
+    "hígado",
+    "medias de seda",
+    "brazo",
+    "transpiración",
+    "oprobio",
+    "dama judía",
+    "torso",
+    "damas",
+    "cisnes",
+    "alas mortales",
+    "pecho",
+    "ave congelada",
+    "alimentos",
+    "naipe",
+    "patas rojizas",
+    "jinete",
+    "cobardía",
+    "tierra",
+    "heladeras",
+    "geografía",
+    "ave chillona",
+    "habitación",
+    "cartas españolas",
+    "intrigante",
+    "sábanas",
+    "ganso asado",
+    "cementerio",
+    "garganta",
+    "curandero",
+    "familia",
+    "edificios",
+    "compañeros de trabajo",
+    "carne",
+    "matarife"
+  ],
+  "edges": [
+    "vendía",
+    "usan",
+    "estaba junto al",
+    "respetaban",
+    "apareció detrás de",
+    "se confundían con",
+    "se encontró con",
+    "tenía",
+    "ocurrió en",
+    "fingían",
+    "era como",
+    "se esparcirían en",
+    "se interesaba por",
+    "era",
+    "vivían en",
+    "cayó en",
+    "puede tener sombra de",
+    "comía",
+    "agitan",
+    "vigilan",
+    "temía que tuviera",
+    "desabotonó",
+    "pudo haber tenido",
+    "sumergen",
+    "se agitaba en",
+    "está acompañada por",
+    "podrían atravesar",
+    "fue",
+    "están en",
+    "palpó",
+    "recordaba",
+    "fue lugar de",
+    "prescribía",
+    "no era",
+    "puede alcanzar brillo de",
+    "marcaba fecha en",
+    "se alimentaban con",
+    "monta",
+    "pertenecía a",
+    "se llevó",
+    "tuvo",
+    "encierra",
+    "morirían en",
+    "es",
+    "iluminaban",
+    "visten",
+    "recogían",
+    "comienzan al",
+    "se transforman en",
+    "colgaba de",
+    "caminaba por",
+    "representan",
+    "designó el hecho como",
+    "tienen valioso",
+    "se confunden con",
+    "se estrellarían como",
+    "recibió",
+    "eran",
+    "caían entre",
+    "estaba en",
+    "no pertenecía del todo a",
+    "mencionó",
+    "llevaba",
+    "murió en",
+    "tienen figura de",
+    "pertenecían a",
+    "tenían",
+    "era de",
+    "latía en",
+    "se convirtió en",
+    "entró al",
+    "tanteaba",
+    "comenzó a latir",
+    "volaban en",
+    "tiene",
+    "reunió",
+    "emergió en",
+    "oficiarán de",
+    "buscaba",
+    "caminaba hacia",
+    "corrió a",
+    "encontró al hombre en",
+    "es autor de",
+    "pertenece a",
+    "debía asistir a",
+    "tenía en",
+    "estalló en",
+    "tocó",
+    "arrojaban",
+    "habló de",
+    "buscó",
+    "se sumerge en",
+    "habría encontrado muerte en",
+    "adornaba",
+    "fue entre",
+    "producen",
+    "decidió por"
+  ],
+  "relations": [
+    {
+      "subject": "alma",
+      "predicate": "encierra",
+      "object": "pecado"
+    },
+    {
+      "subject": "ave congelada",
+      "predicate": "estaba en",
+      "object": "bolsa plástica"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "emergió en",
+      "object": "laberinto"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "recibió",
+      "object": "corazón"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "pertenecía a",
+      "object": "donante"
+    },
+    {
+      "subject": "secreto",
+      "predicate": "pertenece a",
+      "object": "familia"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "representan",
+      "object": "vicio"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "latía en",
+      "object": "manos"
+    },
+    {
+      "subject": "aves",
+      "predicate": "tenían",
+      "object": "patas rojizas"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "se encontró con",
+      "object": "morador"
+    },
+    {
+      "subject": "dama judía",
+      "predicate": "comía",
+      "object": "ganso asado"
+    },
+    {
+      "subject": "morador",
+      "predicate": "designó el hecho como",
+      "object": "tumor inoperable"
+    },
+    {
+      "subject": "donante",
+      "predicate": "era",
+      "object": "intrigante"
+    },
+    {
+      "subject": "restaurant",
+      "predicate": "tenía",
+      "object": "mesas blancas"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "se alimentaban con",
+      "object": "vino"
+    },
+    {
+      "subject": "deudos",
+      "predicate": "fingían",
+      "object": "indiferencias"
+    },
+    {
+      "subject": "alas mortales",
+      "predicate": "se estrellarían como",
+      "object": "insecto"
+    },
+    {
+      "subject": "naipe",
+      "predicate": "puede tener sombra de",
+      "object": "espada"
+    },
+    {
+      "subject": "alas mortales",
+      "predicate": "podrían atravesar",
+      "object": "cristal nocturno"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía",
+      "object": "torso"
+    },
+    {
+      "subject": "laberinto",
+      "predicate": "tenía",
+      "object": "fiambres"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "eran",
+      "object": "aves de corral"
+    },
+    {
+      "subject": "morador",
+      "predicate": "recordaba",
+      "object": "fábulas"
+    },
+    {
+      "subject": "relatos",
+      "predicate": "representan",
+      "object": "virtud"
+    },
+    {
+      "subject": "morador",
+      "predicate": "estaba en",
+      "object": "restaurant"
+    },
+    {
+      "subject": "madre",
+      "predicate": "decidió por",
+      "object": "protagonista"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "producen",
+      "object": "graznidos"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "están en",
+      "object": "habitación"
+    },
+    {
+      "subject": "difunto",
+      "predicate": "se llevó",
+      "object": "secreto"
+    },
+    {
+      "subject": "donante",
+      "predicate": "era",
+      "object": "hombre servil"
+    },
+    {
+      "subject": "Cuentos de la Selva",
+      "predicate": "tiene",
+      "object": "selva"
+    },
+    {
+      "subject": "naipe",
+      "predicate": "puede alcanzar brillo de",
+      "object": "oro"
+    },
+    {
+      "subject": "cartas españolas",
+      "predicate": "tienen figura de",
+      "object": "caballo"
+    },
+    {
+      "subject": "baile",
+      "predicate": "tenía",
+      "object": "damas"
+    },
+    {
+      "subject": "morador",
+      "predicate": "mencionó",
+      "object": "Cuentos de la Selva"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "buscaba",
+      "object": "maíz"
+    },
+    {
+      "subject": "graznidos",
+      "predicate": "comienzan al",
+      "object": "anochecer"
+    },
+    {
+      "subject": "matarife",
+      "predicate": "tanteaba",
+      "object": "garguero"
+    },
+    {
+      "subject": "aves",
+      "predicate": "oficiarán de",
+      "object": "cortejo fúnebre"
+    },
+    {
+      "subject": "garzas",
+      "predicate": "usan",
+      "object": "medias de seda"
+    },
+    {
+      "subject": "morador",
+      "predicate": "habló de",
+      "object": "cartas españolas"
+    },
+    {
+      "subject": "Luis Gusmán",
+      "predicate": "es autor de",
+      "object": "El hombre de los gansos"
+    },
+    {
+      "subject": "mujer",
+      "predicate": "decidió por",
+      "object": "protagonista"
+    },
+    {
+      "subject": "selva",
+      "predicate": "tiene",
+      "object": "geografía"
+    },
+    {
+      "subject": "ave congelada",
+      "predicate": "no era",
+      "object": "pavo"
+    },
+    {
+      "subject": "cementerio",
+      "predicate": "fue lugar de",
+      "object": "acceso de ira"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "debía asistir a",
+      "object": "médico"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía",
+      "object": "labios carnosos"
+    },
+    {
+      "subject": "ave",
+      "predicate": "no pertenecía del todo a",
+      "object": "tierra"
+    },
+    {
+      "subject": "donante",
+      "predicate": "tenía",
+      "object": "carne"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía en",
+      "object": "orejas"
+    },
+    {
+      "subject": "cisnes",
+      "predicate": "se transforman en",
+      "object": "damas de encajes"
+    },
+    {
+      "subject": "patos",
+      "predicate": "tienen valioso",
+      "object": "hígado"
+    },
+    {
+      "subject": "fiambres",
+      "predicate": "estaba en",
+      "object": "heladeras"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía",
+      "object": "cabeza"
+    },
+    {
+      "subject": "buche",
+      "predicate": "era de",
+      "object": "grasa"
+    },
+    {
+      "subject": "brazo",
+      "predicate": "era",
+      "object": "choclo"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía",
+      "object": "buche"
+    },
+    {
+      "subject": "cabeza archimboldesca",
+      "predicate": "apareció detrás de",
+      "object": "jamón"
+    },
+    {
+      "subject": "granos",
+      "predicate": "pertenecían a",
+      "object": "buches"
+    },
+    {
+      "subject": "animal de lodo",
+      "predicate": "se agitaba en",
+      "object": "pecho"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía",
+      "object": "transpiración"
+    },
+    {
+      "subject": "afrenta",
+      "predicate": "fue",
+      "object": "oprobio"
+    },
+    {
+      "subject": "corazón",
+      "predicate": "comenzó a latir",
+      "object": "precipitadamente"
+    },
+    {
+      "subject": "aves",
+      "predicate": "morirían en",
+      "object": "agua"
+    },
+    {
+      "subject": "jinete",
+      "predicate": "monta",
+      "object": "caballo"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "vivían en",
+      "object": "brumas"
+    },
+    {
+      "subject": "negocio",
+      "predicate": "vendía",
+      "object": "alimentos"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "temía que tuviera",
+      "object": "alas mortales"
+    },
+    {
+      "subject": "anciana",
+      "predicate": "es",
+      "object": "madre"
+    },
+    {
+      "subject": "pingüinos",
+      "predicate": "visten",
+      "object": "fracs"
+    },
+    {
+      "subject": "plumas",
+      "predicate": "se esparcirían en",
+      "object": "estanque"
+    },
+    {
+      "subject": "lago",
+      "predicate": "era como",
+      "object": "espejo estancado"
+    },
+    {
+      "subject": "deudos",
+      "predicate": "respetaban",
+      "object": "secreto"
+    },
+    {
+      "subject": "espejo estancado",
+      "predicate": "estalló en",
+      "object": "gotas vidriosas"
+    },
+    {
+      "subject": "hecho",
+      "predicate": "cayó en",
+      "object": "olvido"
+    },
+    {
+      "subject": "negocio",
+      "predicate": "tenía",
+      "object": "sábanas"
+    },
+    {
+      "subject": "buche",
+      "predicate": "colgaba de",
+      "object": "cuello"
+    },
+    {
+      "subject": "matarife",
+      "predicate": "marcaba fecha en",
+      "object": "almanaque"
+    },
+    {
+      "subject": "médico",
+      "predicate": "prescribía",
+      "object": "tratamiento"
+    },
+    {
+      "subject": "curandero",
+      "predicate": "adornaba",
+      "object": "repisa"
+    },
+    {
+      "subject": "ave chillona",
+      "predicate": "murió en",
+      "object": "baño de damas"
+    },
+    {
+      "subject": "aves",
+      "predicate": "volaban en",
+      "object": "bahía"
+    },
+    {
+      "subject": "pétalos",
+      "predicate": "caían entre",
+      "object": "adoquines"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "se interesaba por",
+      "object": "mitología"
+    },
+    {
+      "subject": "hombre del gaznate",
+      "predicate": "tenía",
+      "object": "ojos acamaronados"
+    },
+    {
+      "subject": "orejas",
+      "predicate": "tenían",
+      "object": "aro collar"
+    },
+    {
+      "subject": "tranvía",
+      "predicate": "tenía",
+      "object": "ventanilla"
+    },
+    {
+      "subject": "cuello",
+      "predicate": "se sumerge en",
+      "object": "agua"
+    },
+    {
+      "subject": "aves",
+      "predicate": "vigilan",
+      "object": "muerte"
+    },
+    {
+      "subject": "mujer",
+      "predicate": "está acompañada por",
+      "object": "anciana"
+    },
+    {
+      "subject": "dama",
+      "predicate": "caminaba hacia",
+      "object": "iglesia"
+    },
+    {
+      "subject": "faroles",
+      "predicate": "iluminaban",
+      "object": "sueño"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "se confunden con",
+      "object": "patos"
+    },
+    {
+      "subject": "cisne",
+      "predicate": "habría encontrado muerte en",
+      "object": "nieve"
+    },
+    {
+      "subject": "donante",
+      "predicate": "pudo haber tenido",
+      "object": "trampa de juego"
+    },
+    {
+      "subject": "edificios",
+      "predicate": "arrojaban",
+      "object": "sombras"
+    },
+    {
+      "subject": "trampa de juego",
+      "predicate": "ocurrió en",
+      "object": "partida de cartas"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "caminaba por",
+      "object": "calles"
+    },
+    {
+      "subject": "aro collar",
+      "predicate": "tenía",
+      "object": "perla"
+    },
+    {
+      "subject": "sueño",
+      "predicate": "era",
+      "object": "pesadilla"
+    },
+    {
+      "subject": "ave",
+      "predicate": "no pertenecía del todo a",
+      "object": "agua"
+    },
+    {
+      "subject": "partida de cartas",
+      "predicate": "fue entre",
+      "object": "compañeros de trabajo"
+    },
+    {
+      "subject": "choclo",
+      "predicate": "tenía",
+      "object": "granos"
+    },
+    {
+      "subject": "bailarinas",
+      "predicate": "tenían",
+      "object": "brazo"
+    },
+    {
+      "subject": "dama",
+      "predicate": "llevaba",
+      "object": "corazón"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "corrió a",
+      "object": "ventana"
+    },
+    {
+      "subject": "morador",
+      "predicate": "desabotonó",
+      "object": "camisa"
+    },
+    {
+      "subject": "iglesia",
+      "predicate": "estaba en",
+      "object": "montañas"
+    },
+    {
+      "subject": "damas",
+      "predicate": "recogían",
+      "object": "pétalos"
+    },
+    {
+      "subject": "torso",
+      "predicate": "tenía",
+      "object": "piel"
+    },
+    {
+      "subject": "morador",
+      "predicate": "buscó",
+      "object": "garganta"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "reunió",
+      "object": "papeles"
+    },
+    {
+      "subject": "ave congelada",
+      "predicate": "era",
+      "object": "pollo"
+    },
+    {
+      "subject": "restaurant",
+      "predicate": "estaba junto al",
+      "object": "lago"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "tuvo",
+      "object": "sueño"
+    },
+    {
+      "subject": "negocio",
+      "predicate": "tenía",
+      "object": "latas de conserva"
+    },
+    {
+      "subject": "baile",
+      "predicate": "tenía",
+      "object": "caballeros"
+    },
+    {
+      "subject": "trampa",
+      "predicate": "se convirtió en",
+      "object": "afrenta"
+    },
+    {
+      "subject": "reloj",
+      "predicate": "estaba en",
+      "object": "estación"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "agitan",
+      "object": "plumas"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "palpó",
+      "object": "cogote"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "tocó",
+      "object": "ave congelada"
+    },
+    {
+      "subject": "carne",
+      "predicate": "encierra",
+      "object": "pecado"
+    },
+    {
+      "subject": "palacio",
+      "predicate": "tenía",
+      "object": "espejo"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "entró al",
+      "object": "palacio"
+    },
+    {
+      "subject": "patas rojizas",
+      "predicate": "se confundían con",
+      "object": "sangre"
+    },
+    {
+      "subject": "donante",
+      "predicate": "tenía",
+      "object": "alma"
+    },
+    {
+      "subject": "gansos",
+      "predicate": "sumergen",
+      "object": "cuello"
+    },
+    {
+      "subject": "protagonista",
+      "predicate": "encontró al hombre en",
+      "object": "negocio"
+    },
+    {
+      "subject": "negocio",
+      "predicate": "tenía",
+      "object": "botes de goma"
+    }
+  ],
+  "stats": {
+    "num_entities": 151,
+    "num_edge_types": 97,
+    "num_relations": 131
+  }
+}

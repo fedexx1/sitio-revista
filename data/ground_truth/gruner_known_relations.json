@@ -1,0 +1,141 @@
+{
+  "source_text": "gruner_entredichos_1.txt",
+  "source_issue": "SITIO 1 (1981)",
+  "author": "Eduardo Grüner",
+  
+  "known_relations": [
+    {
+      "subject": "Grüner",
+      "predicate": "uses_as_epigraph",
+      "object": "Blanchot",
+      "evidence": "Opens with Blanchot quote on literary speech",
+      "relation_type": "theoretical_framing"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "mobilizes_concept_from",
+      "object": "Blanchot",
+      "concept": "errar/errancia",
+      "evidence": "terror al error se disuelve en la pasión del errar",
+      "relation_type": "conceptual_borrowing"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "mobilizes_concept_from",
+      "object": "Blanchot",
+      "concept": "ausencia",
+      "evidence": "espesor de una ausencia",
+      "relation_type": "conceptual_borrowing"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "influenced_by",
+      "object": "Nietzsche",
+      "evidence": "TEI annotation ana=#ana_nietzsche; critique of language as representation",
+      "relation_type": "theoretical_influence"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "cites_as_canonical",
+      "object": "Kafka",
+      "evidence": "Listed in canon of non-innocent writing",
+      "relation_type": "canon_construction"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "cites_as_canonical",
+      "object": "Joyce",
+      "evidence": "Listed in canon of non-innocent writing",
+      "relation_type": "canon_construction"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "cites_as_canonical",
+      "object": "Céline",
+      "evidence": "Listed in canon; also discussed re: fascism",
+      "relation_type": "canon_construction"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "cites_as_canonical",
+      "object": "Beckett",
+      "evidence": "Listed in canon of non-innocent writing",
+      "relation_type": "canon_construction"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "cites_as_canonical",
+      "object": "Faulkner",
+      "evidence": "Listed in canon of non-innocent writing",
+      "relation_type": "canon_construction"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "cites_as_canonical",
+      "object": "Borges",
+      "evidence": "Listed in canon of non-innocent writing",
+      "relation_type": "canon_construction"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "positions_against",
+      "object": "Tel Quel (optimismo telqueliano)",
+      "evidence": "Critique of transgression as insufficient",
+      "relation_type": "polemic"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "engages_with",
+      "object": "Valéry",
+      "evidence": "Discussion of form producing meaning",
+      "relation_type": "theoretical_engagement"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "references",
+      "object": "Simónides",
+      "evidence": "On poetry and painting comparison",
+      "relation_type": "historical_reference"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "references",
+      "object": "Horace",
+      "evidence": "ut pictura poesis",
+      "relation_type": "historical_reference"
+    },
+    {
+      "subject": "Grüner",
+      "predicate": "mentions",
+      "object": "Pound",
+      "evidence": "As example of 'fascist' writer alongside Céline",
+      "relation_type": "illustrative_mention"
+    }
+  ],
+  
+  "key_concepts_to_extract": [
+    "escritura",
+    "traición (vs transgresión)",
+    "errar/error",
+    "ausencia",
+    "deseo",
+    "goce"
+  ],
+  
+  "evaluation_notes": {
+    "must_capture": [
+      "Blanchot as theoretical frame",
+      "Canon list (Kafka, Joyce, Céline, Beckett, Faulkner, Borges)",
+      "Nietzsche influence"
+    ],
+    "should_capture": [
+      "Distinction traición vs transgresión",
+      "Polemic against Tel Quel",
+      "Valéry on form/meaning"
+    ],
+    "bonus": [
+      "error → errar transformation",
+      "ausencia as constitutive"
+    ]
+  }
+}

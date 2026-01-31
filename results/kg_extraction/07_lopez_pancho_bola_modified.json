@@ -1,0 +1,345 @@
+{
+  "source_file": "07_Graciela A. Lopez_Pancho bola.txt",
+  "text_id": "07_lopez_pancho_bola",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:05:51.850376",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 2439,
+  "entities": [
+    "Graciela A. Lopez",
+    "pata",
+    "mesa",
+    "suelo",
+    "cola de cerda amarilla",
+    "jagüel",
+    "tenedor",
+    "abuelo",
+    "pelo blanco",
+    "años",
+    "barro blanco",
+    "cuerpo",
+    "catre",
+    "lechuga",
+    "luto",
+    "casa",
+    "crines",
+    "silencio",
+    "dueños de casa",
+    "cocina",
+    "campo",
+    "tarea",
+    "bolso",
+    "mundo",
+    "recuerdo",
+    "nostalgia",
+    "techo",
+    "dedos",
+    "ángulos",
+    "mate",
+    "mejillas rosas",
+    "monte",
+    "distancia",
+    "Pancho Bola",
+    "madero",
+    "palo",
+    "cabeza",
+    "tinajas",
+    "portón",
+    "perros",
+    "charla",
+    "mujeres",
+    "barba mora",
+    "vieja",
+    "tala",
+    "cama",
+    "olor",
+    "peines",
+    "ojos fuertes",
+    "apero",
+    "represa",
+    "auto",
+    "peso",
+    "paredes",
+    "corredor",
+    "voces",
+    "Dios",
+    "fuente",
+    "ventana",
+    "carne",
+    "rebenque",
+    "rancho",
+    "Jaime"
+  ],
+  "edges": [
+    "está detrás de",
+    "usa",
+    "está bajo",
+    "realizan",
+    "está en",
+    "marca con",
+    "se apoya en",
+    "marca",
+    "están en",
+    "duerme en",
+    "tiene",
+    "golpea con",
+    "se posa en",
+    "sirve para picar",
+    "duermen entre",
+    "recorre",
+    "picotea",
+    "pertenece a",
+    "arrastran",
+    "llegan hasta",
+    "se cuelgan en",
+    "son de",
+    "golpea",
+    "goza",
+    "le dio",
+    "se abre al",
+    "están",
+    "nació con"
+  ],
+  "relations": [
+    {
+      "subject": "Pancho Bola",
+      "predicate": "tiene",
+      "object": "cuerpo"
+    },
+    {
+      "subject": "pata",
+      "predicate": "marca",
+      "object": "suelo"
+    },
+    {
+      "subject": "perros",
+      "predicate": "duermen entre",
+      "object": "dueños de casa"
+    },
+    {
+      "subject": "dedos",
+      "predicate": "están",
+      "object": "doblados"
+    },
+    {
+      "subject": "techo",
+      "predicate": "pertenece a",
+      "object": "rancho"
+    },
+    {
+      "subject": "rancho",
+      "predicate": "tiene",
+      "object": "olor"
+    },
+    {
+      "subject": "casa",
+      "predicate": "tiene",
+      "object": "ventana"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "golpea",
+      "object": "fuente"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "tiene",
+      "object": "ojos fuertes"
+    },
+    {
+      "subject": "corredor",
+      "predicate": "pertenece a",
+      "object": "Pancho Bola"
+    },
+    {
+      "subject": "techo",
+      "predicate": "tiene",
+      "object": "crines"
+    },
+    {
+      "subject": "voces",
+      "predicate": "llegan hasta",
+      "object": "represa"
+    },
+    {
+      "subject": "casa",
+      "predicate": "pertenece a",
+      "object": "abuelo"
+    },
+    {
+      "subject": "mujeres",
+      "predicate": "arrastran",
+      "object": "luto"
+    },
+    {
+      "subject": "casa",
+      "predicate": "tiene",
+      "object": "cama"
+    },
+    {
+      "subject": "casa",
+      "predicate": "tiene",
+      "object": "jagüel"
+    },
+    {
+      "subject": "palo",
+      "predicate": "están en",
+      "object": "cocina"
+    },
+    {
+      "subject": "casa",
+      "predicate": "tiene",
+      "object": "paredes"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "goza",
+      "object": "lechuga"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "tiene",
+      "object": "barba mora"
+    },
+    {
+      "subject": "madero",
+      "predicate": "está bajo",
+      "object": "tala"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "tiene",
+      "object": "pelo blanco"
+    },
+    {
+      "subject": "catre",
+      "predicate": "está en",
+      "object": "corredor"
+    },
+    {
+      "subject": "tenedor",
+      "predicate": "picotea",
+      "object": "lechuga"
+    },
+    {
+      "subject": "madero",
+      "predicate": "sirve para picar",
+      "object": "carne"
+    },
+    {
+      "subject": "casa",
+      "predicate": "tiene",
+      "object": "mate"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "marca con",
+      "object": "pata"
+    },
+    {
+      "subject": "casa",
+      "predicate": "tiene",
+      "object": "cola de cerda amarilla"
+    },
+    {
+      "subject": "paredes",
+      "predicate": "son de",
+      "object": "barro blanco"
+    },
+    {
+      "subject": "ojos fuertes",
+      "predicate": "recorre",
+      "object": "distancia"
+    },
+    {
+      "subject": "lechuga",
+      "predicate": "está en",
+      "object": "bolso"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "tiene",
+      "object": "mejillas rosas"
+    },
+    {
+      "subject": "ojos fuertes",
+      "predicate": "se posa en",
+      "object": "monte"
+    },
+    {
+      "subject": "Dios",
+      "predicate": "le dio",
+      "object": "pata"
+    },
+    {
+      "subject": "ventana",
+      "predicate": "se abre al",
+      "object": "mundo"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "nació con",
+      "object": "dedos"
+    },
+    {
+      "subject": "nostalgia",
+      "predicate": "está detrás de",
+      "object": "tinajas"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "usa",
+      "object": "tenedor"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "golpea con",
+      "object": "rebenque"
+    },
+    {
+      "subject": "apero",
+      "predicate": "pertenece a",
+      "object": "Jaime"
+    },
+    {
+      "subject": "rancho",
+      "predicate": "tiene",
+      "object": "ángulos"
+    },
+    {
+      "subject": "peines",
+      "predicate": "se cuelgan en",
+      "object": "cola de cerda amarilla"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "duerme en",
+      "object": "catre"
+    },
+    {
+      "subject": "rebenque",
+      "predicate": "golpea",
+      "object": "suelo"
+    },
+    {
+      "subject": "perros",
+      "predicate": "duermen entre",
+      "object": "portón"
+    },
+    {
+      "subject": "mujeres",
+      "predicate": "realizan",
+      "object": "tarea"
+    },
+    {
+      "subject": "Pancho Bola",
+      "predicate": "se apoya en",
+      "object": "palo"
+    }
+  ],
+  "stats": {
+    "num_entities": 63,
+    "num_edge_types": 28,
+    "num_relations": 47
+  }
+}

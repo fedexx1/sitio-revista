@@ -1,0 +1,478 @@
+{
+  "source_file": "05_Oscar Perez_El responso del rezante.txt",
+  "text_id": "05_perez_el_responso_del_rezante",
+  "run_name": "modified_kggen",
+  "timestamp": "2026-01-11T18:05:49.300935",
+  "extraction_method": "kg-gen with modified prompts",
+  "text_length": 10691,
+  "entities": [
+    "penitencia",
+    "suelo",
+    "sillas",
+    "rosario",
+    "lluvia",
+    "madre",
+    "penitente",
+    "ginebra",
+    "puñalada",
+    "putas",
+    "mártir",
+    "cadáveres",
+    "féretro",
+    "plegaria",
+    "patio",
+    "evangelio",
+    "quijadas",
+    "macetas",
+    "tarros",
+    "pecho",
+    "difunta",
+    "pueblo",
+    "novenarios",
+    "cocina",
+    "bastón",
+    "milagro",
+    "cuentas oscuras",
+    "ollas",
+    "flores",
+    "misterios del rosario",
+    "begonias",
+    "biblioteca",
+    "rezante",
+    "jazmines",
+    "velas",
+    "trapo amarillo",
+    "letanías",
+    "sangre",
+    "El responso del rezante",
+    "responsos",
+    "beato",
+    "tía Rosa",
+    "pueblos vecinos",
+    "mujeres",
+    "cuchillo",
+    "falsario",
+    "lentejas",
+    "sopa de crema de arvejas",
+    "vieja",
+    "muertos",
+    "claveles",
+    "mecheros de aceite",
+    "meretrices",
+    "virgen",
+    "ánima",
+    "enredadera",
+    "padre",
+    "boliches",
+    "velorios",
+    "manicomio",
+    "moribundo",
+    "mala hora",
+    "prostíbulo",
+    "celda",
+    "papel crepé",
+    "señor",
+    "Oscar Perez"
+  ],
+  "edges": [
+    "gimoteaba sobre",
+    "es",
+    "echaba mano al",
+    "arrastró a",
+    "se apoyaba en",
+    "ofrecería sangre de",
+    "penetró en",
+    "dijo que cuentas parecían",
+    "se sentaba en",
+    "utilizaba como",
+    "gritaba sobre",
+    "cayó al",
+    "está en",
+    "sollozaba a",
+    "tenía",
+    "enseñaba",
+    "cayó entre",
+    "mataría",
+    "salían a recorrer",
+    "oficiaba servicio de",
+    "agitaba",
+    "estaba atado a",
+    "era",
+    "se arrodilló al lado de",
+    "se arrodilló frente a",
+    "preparó",
+    "contenían",
+    "enfrentó a",
+    "hablaba de",
+    "guardó",
+    "recibió",
+    "fue arrojado sobre",
+    "es autor de",
+    "fue en",
+    "apareció con",
+    "repetía intención de acuchillar",
+    "recitaba del",
+    "hacía cruces con",
+    "intentó matar",
+    "eran",
+    "cumple",
+    "continuó con",
+    "tenía atado",
+    "eran de",
+    "gritaba por encargo de",
+    "inició amistad con",
+    "recitaba",
+    "recitó",
+    "se sentaba a los pies del",
+    "desgranaba",
+    "se refería a",
+    "tenían"
+  ],
+  "relations": [
+    {
+      "subject": "macetas",
+      "predicate": "contenían",
+      "object": "claveles"
+    },
+    {
+      "subject": "vieja",
+      "predicate": "tenía atado",
+      "object": "trapo amarillo"
+    },
+    {
+      "subject": "macetas",
+      "predicate": "contenían",
+      "object": "begonias"
+    },
+    {
+      "subject": "padre",
+      "predicate": "apareció con",
+      "object": "cuchillo"
+    },
+    {
+      "subject": "beato",
+      "predicate": "enseñaba",
+      "object": "responsos"
+    },
+    {
+      "subject": "cuentas oscuras",
+      "predicate": "eran",
+      "object": "lentejas"
+    },
+    {
+      "subject": "padre",
+      "predicate": "ofrecería sangre de",
+      "object": "falsario"
+    },
+    {
+      "subject": "mala hora",
+      "predicate": "se refería a",
+      "object": "muertos"
+    },
+    {
+      "subject": "tía Rosa",
+      "predicate": "dijo que cuentas parecían",
+      "object": "sangre"
+    },
+    {
+      "subject": "padre",
+      "predicate": "salían a recorrer",
+      "object": "velorios"
+    },
+    {
+      "subject": "padre",
+      "predicate": "hablaba de",
+      "object": "mala hora"
+    },
+    {
+      "subject": "beato",
+      "predicate": "oficiaba servicio de",
+      "object": "rezante"
+    },
+    {
+      "subject": "Oscar Perez",
+      "predicate": "es autor de",
+      "object": "El responso del rezante"
+    },
+    {
+      "subject": "beato",
+      "predicate": "echaba mano al",
+      "object": "evangelio"
+    },
+    {
+      "subject": "beato",
+      "predicate": "recitaba",
+      "object": "plegaria"
+    },
+    {
+      "subject": "beato",
+      "predicate": "hablaba de",
+      "object": "mala hora"
+    },
+    {
+      "subject": "padre",
+      "predicate": "gritaba por encargo de",
+      "object": "virgen"
+    },
+    {
+      "subject": "beato",
+      "predicate": "enseñaba",
+      "object": "letanías"
+    },
+    {
+      "subject": "beato",
+      "predicate": "recitó",
+      "object": "plegaria"
+    },
+    {
+      "subject": "padre",
+      "predicate": "hacía cruces con",
+      "object": "cuchillo"
+    },
+    {
+      "subject": "padre",
+      "predicate": "está en",
+      "object": "celda"
+    },
+    {
+      "subject": "padre",
+      "predicate": "cumple",
+      "object": "penitencia"
+    },
+    {
+      "subject": "macetas",
+      "predicate": "contenían",
+      "object": "jazmines"
+    },
+    {
+      "subject": "padre",
+      "predicate": "era",
+      "object": "mártir"
+    },
+    {
+      "subject": "padre",
+      "predicate": "gritaba sobre",
+      "object": "penitencia"
+    },
+    {
+      "subject": "padre",
+      "predicate": "mataría",
+      "object": "beato"
+    },
+    {
+      "subject": "trapo amarillo",
+      "predicate": "estaba atado a",
+      "object": "quijadas"
+    },
+    {
+      "subject": "beato",
+      "predicate": "cayó al",
+      "object": "suelo"
+    },
+    {
+      "subject": "padre",
+      "predicate": "está en",
+      "object": "manicomio"
+    },
+    {
+      "subject": "velorios",
+      "predicate": "tenían",
+      "object": "mecheros de aceite"
+    },
+    {
+      "subject": "beato",
+      "predicate": "recitaba del",
+      "object": "evangelio"
+    },
+    {
+      "subject": "beato",
+      "predicate": "se arrodilló frente a",
+      "object": "tarros"
+    },
+    {
+      "subject": "beato",
+      "predicate": "se arrodilló frente a",
+      "object": "macetas"
+    },
+    {
+      "subject": "velorios",
+      "predicate": "tenían",
+      "object": "flores"
+    },
+    {
+      "subject": "beato",
+      "predicate": "tenía",
+      "object": "rosario"
+    },
+    {
+      "subject": "beato",
+      "predicate": "se arrodilló frente a",
+      "object": "ollas"
+    },
+    {
+      "subject": "beato",
+      "predicate": "era",
+      "object": "mártir"
+    },
+    {
+      "subject": "padre",
+      "predicate": "penetró en",
+      "object": "cocina"
+    },
+    {
+      "subject": "padre",
+      "predicate": "tenía",
+      "object": "cuchillo"
+    },
+    {
+      "subject": "padre",
+      "predicate": "agitaba",
+      "object": "cuchillo"
+    },
+    {
+      "subject": "beato",
+      "predicate": "cayó entre",
+      "object": "sillas"
+    },
+    {
+      "subject": "beato",
+      "predicate": "continuó con",
+      "object": "rosario"
+    },
+    {
+      "subject": "beato",
+      "predicate": "se apoyaba en",
+      "object": "bastón"
+    },
+    {
+      "subject": "padre",
+      "predicate": "sollozaba a",
+      "object": "madre"
+    },
+    {
+      "subject": "flores",
+      "predicate": "eran de",
+      "object": "papel crepé"
+    },
+    {
+      "subject": "padre",
+      "predicate": "salían a recorrer",
+      "object": "novenarios"
+    },
+    {
+      "subject": "padre",
+      "predicate": "guardó",
+      "object": "cuchillo"
+    },
+    {
+      "subject": "beato",
+      "predicate": "recibió",
+      "object": "puñalada"
+    },
+    {
+      "subject": "padre",
+      "predicate": "utilizaba como",
+      "object": "biblioteca"
+    },
+    {
+      "subject": "beato",
+      "predicate": "se sentaba en",
+      "object": "cocina"
+    },
+    {
+      "subject": "puñalada",
+      "predicate": "fue en",
+      "object": "pecho"
+    },
+    {
+      "subject": "padre",
+      "predicate": "intentó matar",
+      "object": "beato"
+    },
+    {
+      "subject": "beato",
+      "predicate": "enfrentó a",
+      "object": "padre"
+    },
+    {
+      "subject": "beato",
+      "predicate": "es",
+      "object": "rezante"
+    },
+    {
+      "subject": "velorios",
+      "predicate": "tenían",
+      "object": "velas"
+    },
+    {
+      "subject": "padre",
+      "predicate": "era",
+      "object": "penitente"
+    },
+    {
+      "subject": "beato",
+      "predicate": "desgranaba",
+      "object": "misterios del rosario"
+    },
+    {
+      "subject": "tía Rosa",
+      "predicate": "arrastró a",
+      "object": "padre"
+    },
+    {
+      "subject": "padre",
+      "predicate": "gimoteaba sobre",
+      "object": "beato"
+    },
+    {
+      "subject": "padre",
+      "predicate": "inició amistad con",
+      "object": "beato"
+    },
+    {
+      "subject": "padre",
+      "predicate": "se arrodilló al lado de",
+      "object": "beato"
+    },
+    {
+      "subject": "padre",
+      "predicate": "salían a recorrer",
+      "object": "boliches"
+    },
+    {
+      "subject": "beato",
+      "predicate": "era",
+      "object": "penitente"
+    },
+    {
+      "subject": "tía Rosa",
+      "predicate": "preparó",
+      "object": "sopa de crema de arvejas"
+    },
+    {
+      "subject": "padre",
+      "predicate": "repetía intención de acuchillar",
+      "object": "beato"
+    },
+    {
+      "subject": "padre",
+      "predicate": "fue arrojado sobre",
+      "object": "moribundo"
+    },
+    {
+      "subject": "beato",
+      "predicate": "se sentaba a los pies del",
+      "object": "féretro"
+    },
+    {
+      "subject": "rosario",
+      "predicate": "tenía",
+      "object": "cuentas oscuras"
+    }
+  ],
+  "stats": {
+    "num_entities": 67,
+    "num_edge_types": 52,
+    "num_relations": 68
+  }
+}
